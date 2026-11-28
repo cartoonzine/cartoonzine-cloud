@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-28T00:52:41.841Z",
+  "geradoEm": "2026-11-28T14:46:59.962Z",
   "modo": "relatorio",
   "aviso": "ok = a nuvem conseguiu abrir o começo do conteúdo a partir de um servidor nos EUA. Não garante que toca em todo aparelho/região.",
   "cicloSuspeito": false,
@@ -34,10 +34,10 @@
     "limiteLinks": 3000
   },
   "links": {
-    "links": 871,
+    "links": 559,
     "testados": 0,
     "doCache": 1,
-    "pulados": 870,
+    "pulados": 558,
     "ok": 0,
     "falhou": 0,
     "protegido": 0,
@@ -51,9 +51,9 @@
     "duracaoS": 0
   },
   "itens": {
-    "avaliados": 260,
-    "ok": 178,
-    "semTeste": 80,
+    "avaliados": 231,
+    "ok": 176,
+    "semTeste": 53,
     "principalTrocado": 0,
     "indisponiveis": 0,
     "removidos": 0,
