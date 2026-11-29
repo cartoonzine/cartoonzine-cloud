@@ -1,5 +1,17 @@
 [
  {
+  "titulo": "a Aranha",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/888",
+   "tv/93588"
+  ],
+  "ids": [
+   "VOD_CRT_SC_8BV42AZKXQ",
+   "VOD_CRT_SC_8BV42AZKXQ_1DQW0E"
+  ]
+ },
+ {
   "titulo": "Amor²",
   "ano": 2021,
   "comoCard": "Amor",
@@ -366,18 +378,6 @@
   "tmdb": "movie/5915"
  },
  {
-  "titulo": "Girls Dorm",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/214961",
-   "tv/199315"
-  ],
-  "ids": [
-   "VOD_SER_SC_108YHLRPDSA",
-   "VOD_SER_SC_108YHLRPDSA_1WV3CN"
-  ]
- },
- {
   "titulo": "Kingdom",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -495,6 +495,18 @@
   "ids": [
    "VOD_SER_SC_B1N2GZXJRF",
    "VOD_SER_SC_B1N2GZXJRF_1VGJKN"
+  ]
+ },
+ {
+  "titulo": "Vizinhos",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/80587",
+   "tv/136192"
+  ],
+  "ids": [
+   "VOD_SER_SC_MJY7YSSKNJ",
+   "VOD_SER_SC_MJY7YSSKNJ_128QE8"
   ]
  },
  {
@@ -627,18 +639,6 @@
   "ids": [
    "VOD_SER_SC_1MRBXHXRZBG",
    "VOD_SER_SC_1MRBXHXRZBG_AL94FK"
-  ]
- },
- {
-  "titulo": "As Novas Aventuras do Superman",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/4515",
-   "tv/10786"
-  ],
-  "ids": [
-   "VOD_SER_SC_H39IXRSJTG",
-   "VOD_SER_SC_H39IXRSJTG_2FUXG6"
   ]
  },
  {
@@ -822,18 +822,6 @@
   ]
  },
  {
-  "titulo": "MAD",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/1104",
-   "tv/33428"
-  ],
-  "ids": [
-   "VOD_SER_SC_NLCXFUMP8J",
-   "VOD_SER_SC_NLCXFUMP8J_1M3EBL"
-  ]
- },
- {
   "titulo": "Marcada",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -915,18 +903,6 @@
   "ids": [
    "VOD_SER_SC_1YWU87VM8KL",
    "VOD_SER_SC_1YWU87VM8KL_SHSMQ6"
-  ]
- },
- {
-  "titulo": "Os",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/31581",
-   "tv/456"
-  ],
-  "ids": [
-   "VOD_SER_SC_1RF5MNEVLFJ",
-   "VOD_SER_SC_1RF5MNEVLFJ_1C81W3"
   ]
  },
  {
@@ -1233,6 +1209,18 @@
   "ids": [
    "VOD_SER_SC_EXP9BHKMU1",
    "VOD_SER_SC_EXP9BHKMU1_6YG8GS"
+  ]
+ },
+ {
+  "titulo": "MasterChef Brasil",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/205212",
+   "tv/64203"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UHA3IOL06F",
+   "VOD_SER_SC_1UHA3IOL06F_1C9PV0"
   ]
  }
 ]
