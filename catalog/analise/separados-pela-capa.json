@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Hana Kimi",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/254492",
+   "tv/7030"
+  ],
+  "ids": [
+   "LIV_ANI_SC_199AAI48EH3",
+   "LIV_ANI_SC_199AAI48EH3_2GNTVF"
+  ]
+ },
+ {
+  "titulo": "Orange",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/66958",
+   "tv/1424"
+  ],
+  "ids": [
+   "LIV_ANI_SC_25PDF4XNW91",
+   "LIV_ANI_SC_25PDF4XNW91_2BN374"
+  ]
+ },
+ {
   "titulo": "a Aranha",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -10,6 +34,12 @@
    "VOD_CRT_SC_8BV42AZKXQ",
    "VOD_CRT_SC_8BV42AZKXQ_1DQW0E"
   ]
+ },
+ {
+  "titulo": "A Luta pela Esperança",
+  "comoCard": "A Luta",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/921"
  },
  {
   "titulo": "Amor²",
@@ -43,7 +73,7 @@
   "comoCard": "Pinóquio",
   "motivo": "TMDB diferente",
   "links": [
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58086.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785708.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/532639.mp4"
   ],
   "ids": [
@@ -119,10 +149,22 @@
   "tmdb": "movie/101299"
  },
  {
+  "titulo": "Man Down - A Guerra",
+  "comoCard": "Man Down: O Terror da Guerra",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/296523"
+ },
+ {
   "titulo": "MIB Homens de Preto II",
   "comoCard": "MIB Homens de Preto 2",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/608"
+ },
+ {
+  "titulo": "Mortal Kombat 1",
+  "comoCard": "Mortal Kombat 1 - Kenshi VS Kitana",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1414045"
  },
  {
   "titulo": "O Retorno da Múmia",
@@ -378,6 +420,18 @@
   "tmdb": "movie/5915"
  },
  {
+  "titulo": "A Criatura",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/135238",
+   "tv/214081"
+  ],
+  "ids": [
+   "VOD_SER_SC_NGUP2WMBNR",
+   "VOD_SER_SC_NGUP2WMBNR_IO0QQ8"
+  ]
+ },
+ {
   "titulo": "Kingdom",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -387,6 +441,18 @@
   "ids": [
    "VOD_SER_SC_19XTWHVONF9",
    "VOD_SER_SC_19XTWHVONF9_1U8XQP"
+  ]
+ },
+ {
+  "titulo": "Meu Amor",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/206693",
+   "tv/35015"
+  ],
+  "ids": [
+   "VOD_SER_SC_18WR68ZDRTI",
+   "VOD_SER_SC_18WR68ZDRTI_1V3UD8"
   ]
  },
  {
@@ -414,6 +480,18 @@
   ]
  },
  {
+  "titulo": "Realeza",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/213439",
+   "tv/261545"
+  ],
+  "ids": [
+   "VOD_SER_SC_1B860K4A00U",
+   "VOD_SER_SC_1B860K4A00U_11ZIJE"
+  ]
+ },
+ {
   "titulo": "Traição",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -423,6 +501,18 @@
   "ids": [
    "VOD_SER_SC_M941QNVN7E",
    "VOD_SER_SC_M941QNVN7E_1RDBQN"
+  ]
+ },
+ {
+  "titulo": "Trillion Game",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/229302",
+   "tv/240125"
+  ],
+  "ids": [
+   "VOD_SER_SC_AUPCQUHEGV",
+   "VOD_SER_SC_AUPCQUHEGV_29X6DV"
   ]
  },
  {
@@ -447,6 +537,30 @@
   "ids": [
    "VOD_SER_SC_U8JDN0TDOJ",
    "VOD_SER_SC_U8JDN0TDOJ_1NGZ3X"
+  ]
+ },
+ {
+  "titulo": "Clube do Terror",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/2913",
+   "tv/93693"
+  ],
+  "ids": [
+   "VOD_SER_SC_1BS8M9WYBNY",
+   "VOD_SER_SC_1BS8M9WYBNY_HYDI7R"
+  ]
+ },
+ {
+  "titulo": "DORA",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/79",
+   "tv/236234"
+  ],
+  "ids": [
+   "VOD_SER_SC_7H61UM4RHP",
+   "VOD_SER_SC_7H61UM4RHP_19C84V"
   ]
  },
  {
@@ -534,15 +648,15 @@
   ]
  },
  {
-  "titulo": "A Missao",
+  "titulo": "A Princesa Guerreira",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/580",
-   "tv/276505"
+   "tv/4616",
+   "tv/136506"
   ],
   "ids": [
-   "VOD_SER_SC_1D9U4TF2GBC",
-   "VOD_SER_SC_1D9U4TF2GBC_1BU413"
+   "VOD_SER_SC_4D7JKWSQTQ",
+   "VOD_SER_SC_4D7JKWSQTQ_20R60G"
   ]
  },
  {
@@ -606,6 +720,18 @@
   ]
  },
  {
+  "titulo": "Amor e Honra",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/238711",
+   "tv/88521"
+  ],
+  "ids": [
+   "VOD_SER_SC_1VNCBIMDVCV",
+   "VOD_SER_SC_1VNCBIMDVCV_291UXA"
+  ]
+ },
+ {
   "titulo": "Amsterdam",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -639,6 +765,18 @@
   "ids": [
    "VOD_SER_SC_1MRBXHXRZBG",
    "VOD_SER_SC_1MRBXHXRZBG_AL94FK"
+  ]
+ },
+ {
+  "titulo": "As Aventuras do Batman",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/4625",
+   "tv/31749"
+  ],
+  "ids": [
+   "VOD_SER_SC_1ONSRHTBWBU",
+   "VOD_SER_SC_1ONSRHTBWBU_2GFETI"
   ]
  },
  {
@@ -726,6 +864,30 @@
   ]
  },
  {
+  "titulo": "COBRA",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/77169",
+   "tv/96567"
+  ],
+  "ids": [
+   "VOD_SER_SC_1KF2VFGQOEU",
+   "VOD_SER_SC_1KF2VFGQOEU_1PW8KE"
+  ]
+ },
+ {
+  "titulo": "Contos",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/39351",
+   "tv/213359"
+  ],
+  "ids": [
+   "VOD_SER_SC_1KOEDH5P2MN",
+   "VOD_SER_SC_1KOEDH5P2MN_5KWCWZ"
+  ]
+ },
+ {
   "titulo": "Doctor Who",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -735,6 +897,18 @@
   "ids": [
    "VOD_SER_SC_1CD2O1WL9WG",
    "VOD_SER_SC_1CD2O1WL9WG_20XR83"
+  ]
+ },
+ {
+  "titulo": "Dope",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/209876",
+   "tv/75892"
+  ],
+  "ids": [
+   "VOD_SER_SC_1WEHVI5Z1JC",
+   "VOD_SER_SC_1WEHVI5Z1JC_1S4QN2"
   ]
  },
  {
@@ -759,18 +933,6 @@
   "ids": [
    "VOD_SER_SC_20T00JGTFN5",
    "VOD_SER_SC_20T00JGTFN5_237D5B"
-  ]
- },
- {
-  "titulo": "Heartbreak High Onde Tudo Acontece",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/158154",
-   "tv/12998"
-  ],
-  "ids": [
-   "VOD_SER_SC_1VHB11GNB1U",
-   "VOD_SER_SC_1VHB11GNB1U_5Q4ATS"
   ]
  },
  {
@@ -930,6 +1092,18 @@
   ]
  },
  {
+  "titulo": "Pure",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/66545",
+   "tv/69329"
+  ],
+  "ids": [
+   "VOD_SER_SC_NFD54MUO7M",
+   "VOD_SER_SC_NFD54MUO7M_APOCTX"
+  ]
+ },
+ {
   "titulo": "Queens",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -942,6 +1116,30 @@
   ]
  },
  {
+  "titulo": "Reino",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/130364",
+   "tv/301991"
+  ],
+  "ids": [
+   "VOD_SER_SC_6XUP4FURFV",
+   "VOD_SER_SC_6XUP4FURFV_3PZ0HU"
+  ]
+ },
+ {
+  "titulo": "Ressurreição",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/259909",
+   "tv/51370"
+  ],
+  "ids": [
+   "VOD_SER_SC_KPPMBROP6G",
+   "VOD_SER_SC_KPPMBROP6G_F2V2IG"
+  ]
+ },
+ {
   "titulo": "Somebody",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -951,6 +1149,18 @@
   "ids": [
    "VOD_SER_SC_2CZKZM35RGC",
    "VOD_SER_SC_2CZKZM35RGC_1WBUZT"
+  ]
+ },
+ {
+  "titulo": "Special",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/2734",
+   "tv/87194"
+  ],
+  "ids": [
+   "VOD_SER_SC_SZTUDOSDPG",
+   "VOD_SER_SC_SZTUDOSDPG_WBJRXN"
   ]
  },
  {
@@ -975,6 +1185,18 @@
   "ids": [
    "VOD_SER_SC_YE8ODE9X0G",
    "VOD_SER_SC_YE8ODE9X0G_2J6ZJ8"
+  ]
+ },
+ {
+  "titulo": "The Traitors",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/215307",
+   "tv/215943"
+  ],
+  "ids": [
+   "VOD_SER_SC_RCOFZWEIFC",
+   "VOD_SER_SC_RCOFZWEIFC_QGZ11S"
   ]
  },
  {
@@ -1026,6 +1248,18 @@
   ]
  },
  {
+  "titulo": "Vampiros",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/95",
+   "tv/99935"
+  ],
+  "ids": [
+   "VOD_SER_SC_AL04S810L1",
+   "VOD_SER_SC_AL04S810L1_2285RQ"
+  ]
+ },
+ {
   "titulo": "Verônica",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -1035,6 +1269,18 @@
   "ids": [
    "VOD_SER_SC_1THUCUVRBYF",
    "VOD_SER_SC_1THUCUVRBYF_28ZKB8"
+  ]
+ },
+ {
+  "titulo": "Vida",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/269",
+   "tv/205018"
+  ],
+  "ids": [
+   "VOD_SER_SC_BLUK292QO2",
+   "VOD_SER_SC_BLUK292QO2_16KBQW"
   ]
  },
  {
@@ -1059,6 +1305,18 @@
   "ids": [
    "VOD_SER_SC_MVZVRTVL1K",
    "VOD_SER_SC_MVZVRTVL1K_ZZRR8E"
+  ]
+ },
+ {
+  "titulo": "Zero",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/32798",
+   "tv/103377"
+  ],
+  "ids": [
+   "VOD_SER_SC_8X15KC3R77",
+   "VOD_SER_SC_8X15KC3R77_29B6II"
   ]
  },
  {
@@ -1188,18 +1446,6 @@
   "tmdb": "tv/209303"
  },
  {
-  "titulo": "Mistérios Animais",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/195408",
-   "tv/195407"
-  ],
-  "ids": [
-   "VOD_SER_SC_247ICQ2Y7SB",
-   "VOD_SER_SC_247ICQ2Y7SB_C5MPRJ"
-  ]
- },
- {
   "titulo": "PJ Masks Herois de Pijama",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -1212,15 +1458,15 @@
   ]
  },
  {
-  "titulo": "MasterChef Brasil",
+  "titulo": "Magnum P.I",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/205212",
-   "tv/64203"
+   "tv/734",
+   "tv/79593"
   ],
   "ids": [
-   "VOD_SER_SC_1UHA3IOL06F",
-   "VOD_SER_SC_1UHA3IOL06F_1C9PV0"
+   "VOD_SER_SC_WXA0ZGJRUM",
+   "VOD_SER_SC_WXA0ZGJRUM_1DA3CG"
   ]
  }
 ]
