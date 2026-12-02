@@ -36,6 +36,45 @@
   ]
  },
  {
+  "titulo": "A Aparicao",
+  "ano": 2012,
+  "comoCard": "A Aparição",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/10017.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/79694.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_164O99WF5HH"
+  ]
+ },
+ {
+  "titulo": "A Despedida",
+  "ano": 2019,
+  "comoCard": "A Despedida",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/565310.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/536396.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_25TBSN0LXNC"
+  ]
+ },
+ {
+  "titulo": "A Escuridão",
+  "ano": 2016,
+  "comoCard": "A Escuridao",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/257345.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/363579.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_265MYH68GL6"
+  ]
+ },
+ {
   "titulo": "A Luta pela Esperança",
   "comoCard": "A Luta",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -55,16 +94,133 @@
   ]
  },
  {
-  "titulo": "Contagem Regressiva",
+  "titulo": "Coragem para Vencer",
   "ano": 2016,
-  "comoCard": "Contagem Regressiva",
+  "comoCard": "Coragem Para Vencer",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/388862.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/472760.mp4"
+   "https://nixplay.lat/movie/saimo-vods/221097/500244.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/410259.mp4"
   ],
   "ids": [
-   "VOD_STU_SC_1T6UDPQGG88"
+   "VOD_STU_SC_T14BDGTA7N"
+  ]
+ },
+ {
+  "titulo": "Distúrbio",
+  "ano": 2018,
+  "comoCard": "Disturbio",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/962278.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/467660.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_AW0X4K2S0X"
+  ]
+ },
+ {
+  "titulo": "Eden",
+  "ano": 2025,
+  "comoCard": "Éden",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1455674.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1042834.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1D7LL8HEW4C"
+  ]
+ },
+ {
+  "titulo": "Emergencia",
+  "ano": 2022,
+  "comoCard": "Emergência",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/819309.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1028884.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1MIGJDW38G6"
+  ]
+ },
+ {
+  "titulo": "Fanatico",
+  "ano": 2019,
+  "comoCard": "Fanático",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/509853.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/731339.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_QN82C0N7ZN"
+  ]
+ },
+ {
+  "titulo": "Filhas, Deu Ruim!",
+  "ano": 2026,
+  "comoCard": "Filhas Deu Ruim",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1628448.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1363988.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_3O5X825I0G"
+  ]
+ },
+ {
+  "titulo": "Histeria",
+  "ano": 2011,
+  "comoCard": "Histeria",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/4226.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/75802.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_UFJDXSY6RC"
+  ]
+ },
+ {
+  "titulo": "Mamãe!",
+  "ano": 2022,
+  "comoCard": "Mamãe",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/751237.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/914036.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_K2M4IQ6AAI"
+  ]
+ },
+ {
+  "titulo": "O Chamado 2",
+  "ano": 2005,
+  "comoCard": "O Chamado 2",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/10320.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/9669.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1GXLAZHPTSU"
+  ]
+ },
+ {
+  "titulo": "O Último Herói",
+  "ano": 2019,
+  "comoCard": "O Ultimo Heroi",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/11621.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/575075.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1T5VQ3Y8HSS"
   ]
  },
  {
@@ -74,7 +230,7 @@
   "motivo": "TMDB diferente",
   "links": [
    "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785708.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/532639.mp4"
+   "https://nixplay.lat/movie/saimo-vods/221097/1248723.mp4"
   ],
   "ids": [
    "VOD_STU_SC_1DDPRGHPYCG"
@@ -86,7 +242,7 @@
   "comoCard": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4"
   ],
   "ids": [
@@ -94,29 +250,48 @@
   ]
  },
  {
-  "titulo": "Renegados",
-  "ano": 2022,
-  "comoCard": "Renegados",
+  "titulo": "Ruidos",
+  "ano": 2025,
+  "comoCard": "Ruídos",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/913604.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/581644.mp4"
+   "https://nixplay.lat/movie/saimo-vods/221097/1500337.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1194963.mp4"
   ],
   "ids": [
-   "VOD_STU_SC_OH6F35OTK8"
+   "VOD_STU_SC_15H9K1OVXAJ"
   ]
- },
- {
-  "titulo": "Ate O Ultimo Homem",
-  "comoCard": "O Ultimo Homem",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/324786"
  },
  {
   "titulo": "Ingresso Para o Paraíso",
   "comoCard": "Paraíso",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/800939"
+ },
+ {
+  "titulo": "June",
+  "comoCard": "June [1207731]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1207731"
+ },
+ {
+  "titulo": "Mamãe!",
+  "ano": 2022,
+  "comoCard": "Mamãe",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/751237.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56760.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_K2M4IQ6AAI"
+  ]
+ },
+ {
+  "titulo": "Ajuste de Contas",
+  "comoCard": "Ajuste de Contas [1449400]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1449400"
  },
  {
   "titulo": "Brothers by Blood",
@@ -149,22 +324,10 @@
   "tmdb": "movie/101299"
  },
  {
-  "titulo": "Man Down - A Guerra",
-  "comoCard": "Man Down: O Terror da Guerra",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/296523"
- },
- {
   "titulo": "MIB Homens de Preto II",
   "comoCard": "MIB Homens de Preto 2",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/608"
- },
- {
-  "titulo": "Mortal Kombat 1",
-  "comoCard": "Mortal Kombat 1 - Kenshi VS Kitana",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/1414045"
  },
  {
   "titulo": "O Retorno da Múmia",
@@ -173,10 +336,29 @@
   "tmdb": "movie/1734"
  },
  {
+  "titulo": "O Último Herói",
+  "ano": 2019,
+  "comoCard": "O Ultimo Heroi",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/11621.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6176.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1T5VQ3Y8HSS"
+  ]
+ },
+ {
   "titulo": "Os Renegados",
   "comoCard": "Renegados",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/581644"
+ },
+ {
+  "titulo": "Sem Saída",
+  "comoCard": "Sem Saída [13510]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/13510"
  },
  {
   "titulo": "Sequestro Internacional",
@@ -185,10 +367,10 @@
   "tmdb": "movie/649401"
  },
  {
-  "titulo": "Thelma & Louise",
-  "comoCard": "Thelma",
+  "titulo": "Porco Rosso O Último Herói Romântico",
+  "comoCard": "O Ultimo Heroi",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/1541"
+  "tmdb": "movie/11621"
  },
  {
   "titulo": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
@@ -196,7 +378,7 @@
   "comoCard": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4",
    "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4"
   ],
   "ids": [
@@ -204,10 +386,23 @@
   ]
  },
  {
-  "titulo": "Encontros e Desencontros",
-  "comoCard": "Encontros",
+  "titulo": "A Última Viagem",
+  "comoCard": "A Última Viagem [1356017]",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/153"
+  "tmdb": "movie/1356017"
+ },
+ {
+  "titulo": "Histeria",
+  "ano": 2011,
+  "comoCard": "Histeria",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/4226.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15533.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_UFJDXSY6RC"
+  ]
  },
  {
   "titulo": "Limbo Entre O Ceu E O Inferno",
@@ -216,16 +411,16 @@
   "tmdb": "movie/583755"
  },
  {
-  "titulo": "A Garota do Abrigo",
-  "comoCard": "Bunker",
+  "titulo": "Amor Proibido",
+  "comoCard": "Amor Proibido [399956]",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/501624"
+  "tmdb": "movie/399956"
  },
  {
-  "titulo": "Dirty Dancing 3",
-  "comoCard": "Dirty Dancing 3: Capoeira Nights",
+  "titulo": "Desejo Fatal",
+  "comoCard": "Desejo Fatal [34750]",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/159410"
+  "tmdb": "movie/34750"
  },
  {
   "titulo": "Lendas da Paixao",
@@ -294,16 +489,29 @@
   "tmdb": "movie/28510"
  },
  {
-  "titulo": "Busca Sem Limites",
-  "comoCard": "Collide",
+  "titulo": "Buddy",
+  "comoCard": "Buddy [1514026]",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/195590"
+  "tmdb": "movie/1514026"
  },
  {
   "titulo": "Infidel",
   "comoCard": "Sequestro",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/649401"
+ },
+ {
+  "titulo": "Ruídos",
+  "ano": 2025,
+  "comoCard": "Ruídos",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1500337.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99648.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_15H9K1OVXAJ"
+  ]
  },
  {
   "titulo": "The Professor",
@@ -324,12 +532,6 @@
   "tmdb": "movie/505707"
  },
  {
-  "titulo": "Wonder Woman",
-  "comoCard": "Mulher Maravilha",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/297762"
- },
- {
   "titulo": "A Noite das Vampiras",
   "comoCard": "Noite das Vampiras",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -342,10 +544,23 @@
   "tmdb": "movie/15602"
  },
  {
-  "titulo": "A Bruxa",
-  "comoCard": "Witch",
+  "titulo": "Caçadores",
+  "comoCard": "Ternos Caçadores",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/310131"
+  "tmdb": "movie/389188"
+ },
+ {
+  "titulo": "Éden",
+  "ano": 2025,
+  "comoCard": "Éden",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1455674.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46488.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1D7LL8HEW4C"
+  ]
  },
  {
   "titulo": "A Caçadora de Auschwitz",
@@ -360,6 +575,19 @@
   "tmdb": "movie/9711"
  },
  {
+  "titulo": "Distúrbio",
+  "ano": 2018,
+  "comoCard": "Disturbio",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/962278.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48532.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_AW0X4K2S0X"
+  ]
+ },
+ {
   "titulo": "Halloween - A Noite do Terror",
   "comoCard": "Halloween",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -370,6 +598,12 @@
   "comoCard": "Halloween",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/948"
+ },
+ {
+  "titulo": "O Massacre da Serra Elétrica",
+  "comoCard": "O Massacre da Serra Elétrica [30497]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/30497"
  },
  {
   "titulo": "Predadores Assassinos",
@@ -408,10 +642,49 @@
   "tmdb": "movie/81188"
  },
  {
+  "titulo": "Horácio",
+  "ano": 2019,
+  "comoCard": "Horácio",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38337.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/253671.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_19GPBDE0JK7"
+  ]
+ },
+ {
+  "titulo": "Leo",
+  "ano": 2023,
+  "comoCard": "Leo",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9854.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/758330.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_2AN30Z0EZQ8"
+  ]
+ },
+ {
   "titulo": "O Rei",
   "comoCard": "O Rei Leão",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/8587"
+ },
+ {
+  "titulo": "Selvagem",
+  "ano": 2006,
+  "comoCard": "Selvagem",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/9904.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774905.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_2EGRCSZ3F7H"
+  ]
  },
  {
   "titulo": "Selvagem",
@@ -420,15 +693,39 @@
   "tmdb": "movie/5915"
  },
  {
-  "titulo": "A Criatura",
+  "titulo": "Alma Gêmea",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/135238",
-   "tv/214081"
+   "tv/258063",
+   "tv/16120"
   ],
   "ids": [
-   "VOD_SER_SC_NGUP2WMBNR",
-   "VOD_SER_SC_NGUP2WMBNR_IO0QQ8"
+   "VOD_SER_SC_1RE5MYJD97W",
+   "VOD_SER_SC_1RE5MYJD97W_2C086N"
+  ]
+ },
+ {
+  "titulo": "Fall in You",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/156637",
+   "tv/258680"
+  ],
+  "ids": [
+   "VOD_SER_SC_O5GEGQKQPC",
+   "VOD_SER_SC_O5GEGQKQPC_TR7HDL"
+  ]
+ },
+ {
+  "titulo": "Felicidade",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/135340",
+   "tv/88070"
+  ],
+  "ids": [
+   "VOD_SER_SC_1NKULFN9KWW",
+   "VOD_SER_SC_1NKULFN9KWW_16EEJX"
   ]
  },
  {
@@ -444,63 +741,27 @@
   ]
  },
  {
-  "titulo": "Meu Amor",
+  "titulo": "My Boss",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/206693",
-   "tv/35015"
+   "tv/234147",
+   "tv/315165"
   ],
   "ids": [
-   "VOD_SER_SC_18WR68ZDRTI",
-   "VOD_SER_SC_18WR68ZDRTI_1V3UD8"
+   "VOD_SER_SC_ITK6XARSAR",
+   "VOD_SER_SC_ITK6XARSAR_QCSQFO"
   ]
  },
  {
-  "titulo": "Our Skyy",
+  "titulo": "The Missing Piece",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/219038",
-   "tv/84351"
+   "tv/317308",
+   "tv/327005"
   ],
   "ids": [
-   "VOD_SER_SC_27F1NLS3ZGE",
-   "VOD_SER_SC_27F1NLS3ZGE_IC898B"
-  ]
- },
- {
-  "titulo": "Pit Babe",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/235199",
-   "tv/341842"
-  ],
-  "ids": [
-   "VOD_SER_SC_1OYEBG7B9CD",
-   "VOD_SER_SC_1OYEBG7B9CD_VGJEBE"
-  ]
- },
- {
-  "titulo": "Realeza",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/213439",
-   "tv/261545"
-  ],
-  "ids": [
-   "VOD_SER_SC_1B860K4A00U",
-   "VOD_SER_SC_1B860K4A00U_11ZIJE"
-  ]
- },
- {
-  "titulo": "Traição",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/301418",
-   "tv/157080"
-  ],
-  "ids": [
-   "VOD_SER_SC_M941QNVN7E",
-   "VOD_SER_SC_M941QNVN7E_1RDBQN"
+   "VOD_SER_SC_1TJE1Z1NB7E",
+   "VOD_SER_SC_1TJE1Z1NB7E_IZJNMP"
   ]
  },
  {
@@ -516,22 +777,22 @@
   ]
  },
  {
-  "titulo": "百日成王",
+  "titulo": "Yu Yu Hakusho",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/323569",
-   "tv/201887"
+   "tv/121659",
+   "tv/30669"
   ],
   "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_FMECLF"
+   "VOD_SER_SC_2FADQSBNU7Z",
+   "VOD_SER_SC_2FADQSBNU7Z_1X7TS1"
   ]
  },
  {
   "titulo": "Arnold",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/537",
+   "tv/2410",
    "tv/226135"
   ],
   "ids": [
@@ -540,291 +801,63 @@
   ]
  },
  {
-  "titulo": "Clube do Terror",
+  "titulo": "Monster High",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/2913",
-   "tv/93693"
+   "tv/131532",
+   "tv/41974"
   ],
   "ids": [
-   "VOD_SER_SC_1BS8M9WYBNY",
-   "VOD_SER_SC_1BS8M9WYBNY_HYDI7R"
+   "VOD_SER_SC_1EOTQGUZSRS",
+   "VOD_SER_SC_1EOTQGUZSRS_2DQAK4"
   ]
  },
  {
-  "titulo": "DORA",
+  "titulo": "Shine",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/79",
-   "tv/236234"
+   "tv/67098",
+   "tv/245159"
   ],
   "ids": [
-   "VOD_SER_SC_7H61UM4RHP",
-   "VOD_SER_SC_7H61UM4RHP_19C84V"
+   "VOD_SER_SC_I2A0SN06UF",
+   "VOD_SER_SC_I2A0SN06UF_QK9UPO"
   ]
  },
  {
-  "titulo": "Go",
+  "titulo": "Teletubbies",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/45140",
-   "tv/62569"
+   "tv/200900",
+   "tv/1682"
   ],
   "ids": [
-   "VOD_SER_SC_16CUMA24CRZ",
-   "VOD_SER_SC_16CUMA24CRZ_FFBFDF"
+   "VOD_SER_SC_1URDBQXQP58",
+   "VOD_SER_SC_1URDBQXQP58_2E6LLE"
   ]
  },
  {
-  "titulo": "Kenan",
+  "titulo": "A Vida dos Santos",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/1835",
-   "tv/116609"
+   "tv/103731",
+   "tv/312919"
   ],
   "ids": [
-   "VOD_SER_SC_2CH7RXVWU0J",
-   "VOD_SER_SC_2CH7RXVWU0J_1XC67L"
+   "VOD_SER_SC_8100VNQL50",
+   "VOD_SER_SC_8100VNQL50_ET86OE"
   ]
  },
  {
-  "titulo": "Kick Kick Kick Kick",
+  "titulo": "Action",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/17572",
-   "tv/255697"
+   "tv/252748",
+   "tv/2812"
   ],
   "ids": [
-   "VOD_SER_SC_GPQCIOC03A",
-   "VOD_SER_SC_GPQCIOC03A_13L6M1"
-  ]
- },
- {
-  "titulo": "Tintin",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/1570",
-   "tv/218430"
-  ],
-  "ids": [
-   "VOD_SER_SC_B1N2GZXJRF",
-   "VOD_SER_SC_B1N2GZXJRF_1VGJKN"
-  ]
- },
- {
-  "titulo": "Vizinhos",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/80587",
-   "tv/136192"
-  ],
-  "ids": [
-   "VOD_SER_SC_MJY7YSSKNJ",
-   "VOD_SER_SC_MJY7YSSKNJ_128QE8"
-  ]
- },
- {
-  "titulo": "3%",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/62102",
-   "tv/71922"
-  ],
-  "ids": [
-   "VOD_SER_SC_17NMS8LJ9C",
-   "VOD_SER_SC_17NMS8LJ9C_ECM064"
-  ]
- },
- {
-  "titulo": "A Acusação",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/74447",
-   "tv/110886"
-  ],
-  "ids": [
-   "VOD_SER_SC_23UUAP2NT3I",
-   "VOD_SER_SC_23UUAP2NT3I_VALLL3"
-  ]
- },
- {
-  "titulo": "A Princesa Guerreira",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/4616",
-   "tv/136506"
-  ],
-  "ids": [
-   "VOD_SER_SC_4D7JKWSQTQ",
-   "VOD_SER_SC_4D7JKWSQTQ_20R60G"
-  ]
- },
- {
-  "titulo": "À Prova de Tudo",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/61120",
-   "tv/4709"
-  ],
-  "ids": [
-   "VOD_SER_SC_1USDLIJMOTR",
-   "VOD_SER_SC_1USDLIJMOTR_1YI2JG"
-  ]
- },
- {
-  "titulo": "Agência",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/219971",
-   "tv/195819"
-  ],
-  "ids": [
-   "VOD_SER_SC_28Y2BEQHHVR",
-   "VOD_SER_SC_28Y2BEQHHVR_HUUBFN"
-  ]
- },
- {
-  "titulo": "Agency",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/219971",
-   "tv/203698"
-  ],
-  "ids": [
-   "VOD_SER_SC_2FQPF2HV5V0",
-   "VOD_SER_SC_2FQPF2HV5V0_6T4OJ2"
-  ]
- },
- {
-  "titulo": "Almas Perdidas",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/60003",
-   "tv/68432"
-  ],
-  "ids": [
-   "VOD_SER_SC_21BH7VVU2WP",
-   "VOD_SER_SC_21BH7VVU2WP_DR6CTV"
-  ]
- },
- {
-  "titulo": "Amanhã",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/62643",
-   "tv/136369"
-  ],
-  "ids": [
-   "VOD_SER_SC_10T838UVBVE",
-   "VOD_SER_SC_10T838UVBVE_2CJFCQ"
-  ]
- },
- {
-  "titulo": "Amor e Honra",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/238711",
-   "tv/88521"
-  ],
-  "ids": [
-   "VOD_SER_SC_1VNCBIMDVCV",
-   "VOD_SER_SC_1VNCBIMDVCV_291UXA"
-  ]
- },
- {
-  "titulo": "Amsterdam",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/80350",
-   "tv/158336"
-  ],
-  "ids": [
-   "VOD_SER_SC_1NFOCG56OPW",
-   "VOD_SER_SC_1NFOCG56OPW_18LJJC"
-  ]
- },
- {
-  "titulo": "Animal",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/66025",
-   "tv/243200"
-  ],
-  "ids": [
-   "VOD_SER_SC_VW8IN6UOGT",
-   "VOD_SER_SC_VW8IN6UOGT_C08YO1"
-  ]
- },
- {
-  "titulo": "Anna",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/291350",
-   "tv/196268"
-  ],
-  "ids": [
-   "VOD_SER_SC_1MRBXHXRZBG",
-   "VOD_SER_SC_1MRBXHXRZBG_AL94FK"
-  ]
- },
- {
-  "titulo": "As Aventuras do Batman",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/4625",
-   "tv/31749"
-  ],
-  "ids": [
-   "VOD_SER_SC_1ONSRHTBWBU",
-   "VOD_SER_SC_1ONSRHTBWBU_2GFETI"
-  ]
- },
- {
-  "titulo": "Bang Bang",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/1418",
-   "tv/28577"
-  ],
-  "ids": [
-   "VOD_SER_SC_HHMZOJ7L6Q",
-   "VOD_SER_SC_HHMZOJ7L6Q_1U677K"
-  ]
- },
- {
-  "titulo": "Canibal",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/113988",
-   "tv/210213"
-  ],
-  "ids": [
-   "VOD_SER_SC_U0FK2B82TL",
-   "VOD_SER_SC_U0FK2B82TL_2ET8C7"
-  ]
- },
- {
-  "titulo": "Case",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/2171",
-   "tv/69871"
-  ],
-  "ids": [
-   "VOD_SER_SC_10EADGWCNU5",
-   "VOD_SER_SC_10EADGWCNU5_NWZNCT"
-  ]
- },
- {
-  "titulo": "Chad",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/247168",
-   "tv/89578"
-  ],
-  "ids": [
-   "VOD_SER_SC_6IPZ16FXCZ",
-   "VOD_SER_SC_6IPZ16FXCZ_BVPES5"
+   "VOD_SER_SC_27O5NHGYOCJ",
+   "VOD_SER_SC_27O5NHGYOCJ_QRJM20"
   ]
  },
  {
@@ -840,51 +873,15 @@
   ]
  },
  {
-  "titulo": "Chosen",
+  "titulo": "Criminal",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/85077",
-   "tv/26777"
+   "tv/4057",
+   "tv/330139"
   ],
   "ids": [
-   "VOD_SER_SC_12CHWC1R4WX",
-   "VOD_SER_SC_12CHWC1R4WX_1O9XII"
-  ]
- },
- {
-  "titulo": "Clark",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/4515",
-   "tv/157008"
-  ],
-  "ids": [
-   "VOD_SER_SC_2APW61A0O7Y",
-   "VOD_SER_SC_2APW61A0O7Y_JLWVFZ"
-  ]
- },
- {
-  "titulo": "COBRA",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/77169",
-   "tv/96567"
-  ],
-  "ids": [
-   "VOD_SER_SC_1KF2VFGQOEU",
-   "VOD_SER_SC_1KF2VFGQOEU_1PW8KE"
-  ]
- },
- {
-  "titulo": "Contos",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/39351",
-   "tv/213359"
-  ],
-  "ids": [
-   "VOD_SER_SC_1KOEDH5P2MN",
-   "VOD_SER_SC_1KOEDH5P2MN_5KWCWZ"
+   "VOD_SER_SC_1SGN39GD2QO",
+   "VOD_SER_SC_1SGN39GD2QO_701FK7"
   ]
  },
  {
@@ -900,435 +897,135 @@
   ]
  },
  {
-  "titulo": "Dope",
+  "titulo": "Filthy Rich",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/209876",
-   "tv/75892"
+   "tv/6310",
+   "tv/89499"
   ],
   "ids": [
-   "VOD_SER_SC_1WEHVI5Z1JC",
-   "VOD_SER_SC_1WEHVI5Z1JC_1S4QN2"
+   "VOD_SER_SC_2F8TQUY1QMV",
+   "VOD_SER_SC_2F8TQUY1QMV_1DGPW5"
   ]
  },
  {
-  "titulo": "Garotas",
+  "titulo": "Forever Love",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/39340",
-   "tv/12704"
+   "tv/207924",
+   "tv/204617"
   ],
   "ids": [
-   "VOD_SER_SC_1U3NPCEOAW1",
-   "VOD_SER_SC_1U3NPCEOAW1_U9B5WM"
+   "VOD_SER_SC_ZKD77IMM6B",
+   "VOD_SER_SC_ZKD77IMM6B_22TS10"
   ]
  },
  {
-  "titulo": "Harlem",
+  "titulo": "Fúria",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/79086",
-   "tv/138089"
+   "tv/287238",
+   "tv/280880"
   ],
   "ids": [
-   "VOD_SER_SC_20T00JGTFN5",
-   "VOD_SER_SC_20T00JGTFN5_237D5B"
+   "VOD_SER_SC_YJ8FKM3LNK",
+   "VOD_SER_SC_YJ8FKM3LNK_12MWK9"
   ]
  },
  {
-  "titulo": "Inside Man",
+  "titulo": "He-Man e os Mestres do Universo",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/245312",
-   "tv/121710"
+   "tv/276340",
+   "tv/3035"
   ],
   "ids": [
-   "VOD_SER_SC_2E7SCGQIEE9",
-   "VOD_SER_SC_2E7SCGQIEE9_1VIVW9"
+   "VOD_SER_SC_1TLIQNSACD4",
+   "VOD_SER_SC_1TLIQNSACD4_1MD6TC"
   ]
  },
  {
-  "titulo": "Intelligence",
+  "titulo": "Mistérios Animais",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/50628",
-   "tv/5232"
+   "tv/195408",
+   "tv/195407"
   ],
   "ids": [
-   "VOD_SER_SC_178DD9JR5QO",
-   "VOD_SER_SC_178DD9JR5QO_WOJNV5"
+   "VOD_SER_SC_247ICQ2Y7SB",
+   "VOD_SER_SC_247ICQ2Y7SB_C5MPRJ"
   ]
  },
  {
-  "titulo": "Investigacao Criminal",
+  "titulo": "Promised Land",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/1431",
-   "tv/25181"
+   "tv/130980",
+   "tv/9929"
   ],
   "ids": [
-   "VOD_SER_SC_YXODO28JTS",
-   "VOD_SER_SC_YXODO28JTS_XTOQPV"
+   "VOD_SER_SC_NIL787YPZU",
+   "VOD_SER_SC_NIL787YPZU_21F31E"
   ]
  },
  {
-  "titulo": "Jane",
+  "titulo": "Restaurantes no Fim do Mundo",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/61418",
-   "tv/118534"
+   "tv/202140",
+   "tv/202139"
   ],
   "ids": [
-   "VOD_SER_SC_16M99PGB9FK",
-   "VOD_SER_SC_16M99PGB9FK_26882A"
+   "VOD_SER_SC_1AY7QX2MNQE",
+   "VOD_SER_SC_1AY7QX2MNQE_SMHNWE"
   ]
  },
  {
-  "titulo": "Marcada",
+  "titulo": "Scream",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/95175",
-   "tv/293808"
+   "tv/62823",
+   "tv/62046"
   ],
   "ids": [
-   "VOD_SER_SC_YZ982JCUB5",
-   "VOD_SER_SC_YZ982JCUB5_IDV79T"
+   "VOD_SER_SC_1X7HP8RE9Q4",
+   "VOD_SER_SC_1X7HP8RE9Q4_138S3F"
   ]
  },
  {
-  "titulo": "Meu Nome é",
+  "titulo": "The Air",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/2317",
-   "tv/91605"
+   "tv/46518",
+   "tv/286069"
   ],
   "ids": [
-   "VOD_SER_SC_WHVSTDXWCS",
-   "VOD_SER_SC_WHVSTDXWCS_DNQ6O0"
+   "VOD_SER_SC_2BCA3JIVW0G",
+   "VOD_SER_SC_2BCA3JIVW0G_1PVHUJ"
   ]
  },
  {
-  "titulo": "Montecristo",
+  "titulo": "The One",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/240456",
-   "tv/17998"
+   "tv/1514",
+   "tv/119284"
   ],
   "ids": [
-   "VOD_SER_SC_2GFZ2SDREJI",
-   "VOD_SER_SC_2GFZ2SDREJI_86Z6J9"
-  ]
- },
- {
-  "titulo": "O Bom Doutor",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/71712",
-   "tv/79983"
-  ],
-  "ids": [
-   "VOD_SER_SC_1GIO7720YG4",
-   "VOD_SER_SC_1GIO7720YG4_1FFM6P"
-  ]
- },
- {
-  "titulo": "O Golpe do Amor",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/83251",
-   "tv/95373"
-  ],
-  "ids": [
-   "VOD_SER_SC_1QPFNCXTL7L",
-   "VOD_SER_SC_1QPFNCXTL7L_1CDFCZ"
-  ]
- },
- {
-  "titulo": "O Poder",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/116799",
-   "tv/95558"
-  ],
-  "ids": [
-   "VOD_SER_SC_N6R95BKNYE",
-   "VOD_SER_SC_N6R95BKNYE_IGTC8A"
-  ]
- },
- {
-  "titulo": "O Refugio",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/245648",
-   "tv/201697"
-  ],
-  "ids": [
-   "VOD_SER_SC_1YWU87VM8KL",
-   "VOD_SER_SC_1YWU87VM8KL_SHSMQ6"
-  ]
- },
- {
-  "titulo": "Paraíso",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/41956",
-   "tv/282339"
-  ],
-  "ids": [
-   "VOD_SER_SC_29ZKWSONSWU",
-   "VOD_SER_SC_29ZKWSONSWU_1ULWLA"
-  ]
- },
- {
-  "titulo": "Passado",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/32608",
-   "tv/240920"
-  ],
-  "ids": [
-   "VOD_SER_SC_1Q3N8F6D14D",
-   "VOD_SER_SC_1Q3N8F6D14D_GCUNVN"
-  ]
- },
- {
-  "titulo": "Pure",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/66545",
-   "tv/69329"
-  ],
-  "ids": [
-   "VOD_SER_SC_NFD54MUO7M",
-   "VOD_SER_SC_NFD54MUO7M_APOCTX"
-  ]
- },
- {
-  "titulo": "Queens",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/4238",
-   "tv/127390"
-  ],
-  "ids": [
-   "VOD_SER_SC_14F0Q8RPMQ",
-   "VOD_SER_SC_14F0Q8RPMQ_4GQN6B"
-  ]
- },
- {
-  "titulo": "Reino",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/130364",
-   "tv/301991"
-  ],
-  "ids": [
-   "VOD_SER_SC_6XUP4FURFV",
-   "VOD_SER_SC_6XUP4FURFV_3PZ0HU"
-  ]
- },
- {
-  "titulo": "Ressurreição",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/259909",
-   "tv/51370"
-  ],
-  "ids": [
-   "VOD_SER_SC_KPPMBROP6G",
-   "VOD_SER_SC_KPPMBROP6G_F2V2IG"
-  ]
- },
- {
-  "titulo": "Somebody",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/106308",
-   "tv/112837"
-  ],
-  "ids": [
-   "VOD_SER_SC_2CZKZM35RGC",
-   "VOD_SER_SC_2CZKZM35RGC_1WBUZT"
-  ]
- },
- {
-  "titulo": "Special",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/2734",
-   "tv/87194"
-  ],
-  "ids": [
-   "VOD_SER_SC_SZTUDOSDPG",
-   "VOD_SER_SC_SZTUDOSDPG_WBJRXN"
-  ]
- },
- {
-  "titulo": "Stranger",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/66732",
-   "tv/70626"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UBKVUYMKGO",
-   "VOD_SER_SC_1UBKVUYMKGO_234925"
-  ]
- },
- {
-  "titulo": "The Curse",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/60603",
-   "tv/114655"
-  ],
-  "ids": [
-   "VOD_SER_SC_YE8ODE9X0G",
-   "VOD_SER_SC_YE8ODE9X0G_2J6ZJ8"
-  ]
- },
- {
-  "titulo": "The Traitors",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/215307",
-   "tv/215943"
-  ],
-  "ids": [
-   "VOD_SER_SC_RCOFZWEIFC",
-   "VOD_SER_SC_RCOFZWEIFC_QGZ11S"
-  ]
- },
- {
-  "titulo": "Truques da Mente",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/39957",
-   "tv/54315"
-  ],
-  "ids": [
-   "VOD_SER_SC_VR4CB3VA2B",
-   "VOD_SER_SC_VR4CB3VA2B_13CWJ5"
-  ]
- },
- {
-  "titulo": "Unknown",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/61833",
-   "tv/222371"
-  ],
-  "ids": [
-   "VOD_SER_SC_8X900PAKZE",
-   "VOD_SER_SC_8X900PAKZE_TWYPH0"
-  ]
- },
- {
-  "titulo": "Us",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/67136",
-   "tv/252621"
-  ],
-  "ids": [
-   "VOD_SER_SC_2BVD9EVPSNU",
-   "VOD_SER_SC_2BVD9EVPSNU_I8VA8G"
-  ]
- },
- {
-  "titulo": "Vai!",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/64503",
-   "tv/117162"
-  ],
-  "ids": [
-   "VOD_SER_SC_ECQN0JHFVY",
-   "VOD_SER_SC_ECQN0JHFVY_1LIQ84"
-  ]
- },
- {
-  "titulo": "Vampiros",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/95",
-   "tv/99935"
-  ],
-  "ids": [
-   "VOD_SER_SC_AL04S810L1",
-   "VOD_SER_SC_AL04S810L1_2285RQ"
-  ]
- },
- {
-  "titulo": "Verônica",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/1432",
-   "tv/314801"
-  ],
-  "ids": [
-   "VOD_SER_SC_1THUCUVRBYF",
-   "VOD_SER_SC_1THUCUVRBYF_28ZKB8"
-  ]
- },
- {
-  "titulo": "Vida",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/269",
-   "tv/205018"
-  ],
-  "ids": [
-   "VOD_SER_SC_BLUK292QO2",
-   "VOD_SER_SC_BLUK292QO2_16KBQW"
-  ]
- },
- {
-  "titulo": "Wanted",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/94372",
-   "tv/65628"
-  ],
-  "ids": [
-   "VOD_SER_SC_1MXQO31Y8AH",
-   "VOD_SER_SC_1MXQO31Y8AH_MO8LD4"
-  ]
- },
- {
-  "titulo": "Wolf",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/34524",
-   "tv/222117"
-  ],
-  "ids": [
-   "VOD_SER_SC_MVZVRTVL1K",
-   "VOD_SER_SC_MVZVRTVL1K_ZZRR8E"
+   "VOD_SER_SC_W2R7VC5TZ",
+   "VOD_SER_SC_W2R7VC5TZ_VG2IJY"
   ]
  },
  {
   "titulo": "Zero",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/32798",
+   "tv/119861",
    "tv/103377"
   ],
   "ids": [
    "VOD_SER_SC_8X15KC3R77",
    "VOD_SER_SC_8X15KC3R77_29B6II"
-  ]
- },
- {
-  "titulo": "Six",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/93405",
-   "tv/66871"
-  ],
-  "ids": [
-   "VOD_SER_SC_1DTXS1BIRFB",
-   "VOD_SER_SC_1DTXS1BIRFB_J240TS"
   ]
  },
  {
@@ -1446,6 +1143,30 @@
   "tmdb": "tv/209303"
  },
  {
+  "titulo": "Heartbreak High Onde Tudo Acontece",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/158154",
+   "tv/12998"
+  ],
+  "ids": [
+   "VOD_SER_SC_1VHB11GNB1U",
+   "VOD_SER_SC_1VHB11GNB1U_5Q4ATS"
+  ]
+ },
+ {
+  "titulo": "Homicidio",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/248126",
+   "tv/4464"
+  ],
+  "ids": [
+   "VOD_SER_SC_2BK25VEAKL1",
+   "VOD_SER_SC_2BK25VEAKL1_1T1V8Z"
+  ]
+ },
+ {
   "titulo": "PJ Masks Herois de Pijama",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -1455,18 +1176,6 @@
   "ids": [
    "VOD_SER_SC_EXP9BHKMU1",
    "VOD_SER_SC_EXP9BHKMU1_6YG8GS"
-  ]
- },
- {
-  "titulo": "Magnum P.I",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/734",
-   "tv/79593"
-  ],
-  "ids": [
-   "VOD_SER_SC_WXA0ZGJRUM",
-   "VOD_SER_SC_WXA0ZGJRUM_1DA3CG"
   ]
  }
 ]
