@@ -84,6 +84,20 @@
   }
  },
  {
+  "titulo": "A Febre [1380861]",
+  "ano": 2021,
+  "link": "https://nixplay.lat/movie/saimo-vods/221097/1380861.mp4",
+  "capa": "https://image.tmdb.org/t/p/w342/bcCcRhvmCIfP5BGYBwRkVE1uDKW.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_1WBYIAROS3U",
+   "titulo": "A Febre",
+   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777505.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/fSjEqdSvrrd0uOAH5l7iIKb649c.jpg"
+  }
+ },
+ {
   "titulo": "A Guerra dos Botões [10421]",
   "ano": 1962,
   "link": "https://nixplay.lat/movie/saimo-vods/221097/10421.mp4",
@@ -168,6 +182,34 @@
   }
  },
  {
+  "titulo": "Albatroz [72842]",
+  "ano": 2019,
+  "link": "https://nixplay.lat/movie/saimo-vods/221097/72842.mp4",
+  "capa": "https://image.tmdb.org/t/p/w342/1jtTbLNBIJ6XsmBNRRLZuDNcyoO.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_281CKF7LUCW",
+   "titulo": "Albatroz",
+   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781238.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/5t8UtFxxdf0QtwUZZ5vF3ei91mO.jpg"
+  }
+ },
+ {
+  "titulo": "Apesar de Tudo [785008]",
+  "ano": 2016,
+  "link": "https://nixplay.lat/movie/saimo-vods/221097/785008.mp4",
+  "capa": "https://image.tmdb.org/t/p/w342/wQVdvFw9SEfNdLpwdMS4MHbjtty.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_2CKRV7VREKJ",
+   "titulo": "Apesar de Tudo",
+   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777933.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/dmKJSpNsmtnF9YbBpNWtCP10vrc.jpg"
+  }
+ },
+ {
   "titulo": "Arma Secreta [683421]",
   "ano": 2019,
   "link": "https://nixplay.lat/movie/saimo-vods/221097/683421.mp4",
@@ -200,20 +242,6 @@
   "ano": 2026,
   "link": "https://nixplay.lat/movie/saimo-vods/221097/1760311.mp4",
   "capa": "https://image.tmdb.org/t/p/w342/kvNqTV9GKDKfPpbxZ7mgQPKElct.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_1SUVL9UP19N",
-   "titulo": "Barbie em O Qubera-Nozes",
-   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802725.mp4",
-   "capa": "https://image.tmdb.org/t/p/w500/qVtMMzazs31nTcD9UDtDqHAPGvg.jpg"
-  }
- },
- {
-  "titulo": "Barbie O Quebra-Nozes",
-  "ano": 2026,
-  "link": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801783.mp4",
-  "capa": "https://image.tmdb.org/t/p/w500/qVtMMzazs31nTcD9UDtDqHAPGvg.jpg",
   "origem": "Filmes (Studio) · Sidechain",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
@@ -756,20 +784,6 @@
   }
  },
  {
-  "titulo": "Instinto",
-  "ano": 1992,
-  "link": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778444.mp4",
-  "capa": "https://image.tmdb.org/t/p/w342/2is4I2PjBQ2CPd6w349vMxuSkji.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_FDB0E5AR24",
-   "titulo": "Instinct",
-   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778418.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/2is4I2PjBQ2CPd6w349vMxuSkji.jpg"
-  }
- },
- {
   "titulo": "Isca",
   "ano": 2000,
   "link": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783624.mp4",
@@ -921,6 +935,20 @@
    "titulo": "A Última Semana de Jesus",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1792069.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/ehadO77WjTU0R9jEkWU9bAejk6V.jpg"
+  }
+ },
+ {
+  "titulo": "Lacuna [602155]",
+  "ano": 2021,
+  "link": "https://nixplay.lat/movie/saimo-vods/221097/602155.mp4",
+  "capa": "https://image.tmdb.org/t/p/w342/qe1sB6fYCieSbWaSEa7ijf4oAp1.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_12JQX5LX7KH",
+   "titulo": "Lacuna",
+   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778692.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/SQyT5mmDfXiB9Ymiyhftjsh8LL.jpg"
   }
  },
  {
@@ -1901,20 +1929,6 @@
    "titulo": "Acampamento Miasma: Adolescência, Sexo e Morte",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1240889.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/mAwGTx2EOdiY6AiWauGICPUrELg.jpg"
-  }
- },
- {
-  "titulo": "Shaolin",
-  "ano": 1991,
-  "link": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804482.mp4",
-  "capa": "https://image.tmdb.org/t/p/w342/kf6377UW8x9fduizgwERk9ds4iD.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_M01PSMEAYN",
-   "titulo": "American Shaolin: Uma Nova Raça de Kickboxer",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/36934.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/cp04wbuMkBEn6nTUY8gp3hmgf8D.jpg"
   }
  },
  {
@@ -5810,6 +5824,20 @@
   }
  },
  {
+  "titulo": "Sem Misericórdia",
+  "ano": 2010,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7187.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/sago4xY1hAZunsJlnlg656ZMXaW.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_1XSLTDPM3JE",
+   "titulo": "Sem Misericórdia [50475]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/50475.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/iVfTyl5FV6GTFNVM8rmsecpRkX8.jpg"
+  }
+ },
+ {
   "titulo": "Sicário Dia do Soldado",
   "ano": 2018,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310651.mp4",
@@ -7070,6 +7098,20 @@
   }
  },
  {
+  "titulo": "A Grande Luta",
+  "ano": 2021,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/12483.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/kHu4DhathGTdrjoJHHdPEB1Oumi.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_1A44MBU80CA",
+   "titulo": "A Grande Luta [857278]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/857278.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/b43BGGWKiPzkAnqyz3mVV0YzZzq.jpg"
+  }
+ },
+ {
   "titulo": "A Megera Domada",
   "ano": 1967,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/12598.mp4",
@@ -7219,7 +7261,7 @@
   "juntadoEm": {
    "id": "VOD_STU_SC_1QK8I3891WK",
    "titulo": "The List",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/7350.mp4",
+   "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782210.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/ftlqKPFP9b5qeDo1Nj6YLpbP3mi.jpg"
   }
  },
@@ -8243,6 +8285,20 @@
    "titulo": "O Império Contra-Ataca Reboot",
    "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776235.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/hE7eBTSDoZ8tuv6ZZCorRLiRIWc.jpg"
+  }
+ },
+ {
+  "titulo": "O Maior Amor do Mundo",
+  "ano": 2006,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313338.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/spfHymhCUZxVL2AABJlBus3KyOU.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_24UOLVQJF55",
+   "titulo": "O Maior Amor do Mundo [258315]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/258315.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/6tlIPSj1S74DlFkjhXK5yaXx1jp.jpg"
   }
  },
  {
@@ -9366,6 +9422,20 @@
   }
  },
  {
+  "titulo": "Anjo Negro",
+  "ano": 2024,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23701.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/ld7TsuXCsulBD1WESwKnEJLHqCD.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_IDR2DA2424",
+   "titulo": "Anjo Negro [1361495]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1361495.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/17usk3QMG1wz115XIrUh4sj4d92.jpg"
+  }
+ },
+ {
   "titulo": "Anna",
   "ano": 2019,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23702.mp4",
@@ -10444,6 +10514,20 @@
   }
  },
  {
+  "titulo": "Limites",
+  "ano": 1995,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/27371.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/oE73Vh0mieYXolBd1nhr4AFZMfU.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_S3YGQ5SJV",
+   "titulo": "Limites [606153]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/606153.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/qGNaVQQ2v1AEyp6K07vdWRj0cxX.jpg"
+  }
+ },
+ {
   "titulo": "Mãe e Filha",
   "ano": 2012,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/28202.mp4",
@@ -10497,6 +10581,20 @@
    "titulo": "Mergulho [1176123]",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1176123.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/9ZBxUB88P1qQKywVCYxqGKbe75t.jpg"
+  }
+ },
+ {
+  "titulo": "Meu Amor de Verão",
+  "ano": 2005,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315673.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/xJ4cWMJaXuymBQg6NSqPU5Qylhl.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_1A5TYBHWK8X",
+   "titulo": "Meu Amor de Verão",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/9709.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/xJ4cWMJaXuymBQg6NSqPU5Qylhl.jpg"
   }
  },
  {
@@ -10651,6 +10749,20 @@
    "titulo": "O Impostor [255157]",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/255157.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/fq1MMkiKjCLUO0rZf8FL1JdjHAw.jpg"
+  }
+ },
+ {
+  "titulo": "O Lenhador",
+  "ano": 2023,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29181.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/jlFErqRElbtfqdjnMB4L4X8Qcpz.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_22934E7JI3E",
+   "titulo": "O Lenhador [1244563]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1244563.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/2HWvllzrtz0sdtoZRup2DUV7xzc.jpg"
   }
  },
  {
@@ -12642,6 +12754,20 @@
   }
  },
  {
+  "titulo": "Programada para Matar",
+  "ano": 1991,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36409.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/yuBJvJEqvNvjmFiuYdbOYjvyZzO.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_ST647FKJR3",
+   "titulo": "Programada para Matar [45437]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/45437.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/eXENORB2EAbO7OUE7CfZRSdYoua.jpg"
+  }
+ },
+ {
   "titulo": "RoboCop",
   "ano": 1987,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36475.mp4",
@@ -13857,20 +13983,6 @@
    "titulo": "Anjos da Noite 5",
    "linkPrincipal": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33597.mp4",
    "capa": "https://image.tmdb.org/t/p/w500/mM2D6fQFz3BjQaIHwqSniglD4iX.jpg"
-  }
- },
- {
-  "titulo": "Antebellum",
-  "ano": 2020,
-  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/64328.mp4",
-  "capa": "https://image.tmdb.org/t/p/w500/yjNvyKZ3T3nqkZJH9EGFTbRaUJH.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_1XH3AQH1ONU",
-   "titulo": "A Escolhida [627290]",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/627290.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/tDqeMpHL7k2oa9GtRmxyCv2b4hM.jpg"
   }
  },
  {
@@ -17175,6 +17287,20 @@
    "titulo": "Frankenstein Legacy",
    "linkPrincipal": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72944.mp4",
    "capa": "https://image.tmdb.org/t/p/w500/k8BJOKGlWqWECQhpyu70R0tHLnx.jpg"
+  }
+ },
+ {
+  "titulo": "O Lutador",
+  "ano": 2008,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82771.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/zGXvybw9N2KSLkJ6T6pKJpT6Gfc.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_DT6QXLO652",
+   "titulo": "O Lutador [12163]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/12163.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/7LcFTwAopY2RgO4y2MoeTfQrhFN.jpg"
   }
  },
  {
@@ -20678,6 +20804,20 @@
   }
  },
  {
+  "titulo": "Um Filme de Cinema",
+  "ano": 2015,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39509.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/pAa5mRyiZLaukORuF30rnkO6t7F.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_U9A70G89RA",
+   "titulo": "Um Filme de Cinema [360113]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/360113.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/3nHh4tR52CmcqPc50F8Ih8fOpu4.jpg"
+  }
+ },
+ {
   "titulo": "um Pouco de Nós",
   "ano": 2023,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39522.mp4",
@@ -20717,6 +20857,20 @@
    "titulo": "Amor de Natal [236417]",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/236417.mp4?lang=leg",
    "capa": "https://image.tmdb.org/t/p/w342/w3d7DdguO44aP3k4EDYfOPT0pjS.jpg"
+  }
+ },
+ {
+  "titulo": "Batalha de Natal",
+  "ano": 2010,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39723.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/fRED3K5dp5uZGfu97pcxVy6LBjy.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_13COZZ1YFY3",
+   "titulo": "Batalha de Natal [150308]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/150308.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/3CbQM3LoQXGWqN2HQYWy1gqWoRZ.jpg"
   }
  },
  {
@@ -22568,20 +22722,6 @@
   }
  },
  {
-  "titulo": "A Noite Das Brincadeiras Mortais - Killer Party",
-  "ano": 1986,
-  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47253.mp4",
-  "capa": "https://image.tmdb.org/t/p/w500/mm0ekEhz9V6yCrwNaOKtJyJrqa5.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_64E45O0BO9",
-   "titulo": "A Noite das Brincadeiras Mortais [74225]",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/74225.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/gw4H1ZRBkPUaCzj3Bk2gBXbrpZ4.jpg"
-  }
- },
- {
   "titulo": "A Noite dos Lobisomens",
   "ano": 2024,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47263.mp4",
@@ -22995,10 +23135,10 @@
   "origem": "Filmes (Studio) · Sidechain",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
-   "id": "VOD_STU_SC_1XH3AQH1ONU",
-   "titulo": "A Escolhida [627290]",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/627290.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/tDqeMpHL7k2oa9GtRmxyCv2b4hM.jpg"
+   "id": "VOD_STU_SC_24KC29IBNRK",
+   "titulo": "Antebellum",
+   "linkPrincipal": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/64328.mp4",
+   "capa": "https://image.tmdb.org/t/p/w500/yjNvyKZ3T3nqkZJH9EGFTbRaUJH.jpg"
   }
  },
  {
@@ -23027,6 +23167,20 @@
    "titulo": "Spiral From The Book Of Saw",
    "linkPrincipal": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/90163.mp4",
    "capa": "https://image.tmdb.org/t/p/w500/jJ7eIqsVLtRwLCX6KeJNeQYjPar.jpg"
+  }
+ },
+ {
+  "titulo": "Estrada da Morte",
+  "ano": 2006,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48732.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/5C8ef6xSxrcxpmJihoPVznJENAN.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_W1E6WV3V05",
+   "titulo": "Estrada da Morte [41393]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/41393.mp4?lang=leg",
+   "capa": "https://image.tmdb.org/t/p/w342/9grd4OCigNRhVvTiV3U5g5Kfeh1.jpg"
   }
  },
  {

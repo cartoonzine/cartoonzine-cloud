@@ -24,6 +24,54 @@
   ]
  },
  {
+  "titulo": "トランスフォーマー スーパーリンク",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/75911"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_17R0C1"
+  ]
+ },
+ {
+  "titulo": "坂本ですが？",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/65944"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_2AHA5A"
+  ]
+ },
+ {
+  "titulo": "百日成王",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/326844"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_1D78QT"
+  ]
+ },
+ {
+  "titulo": "隠の王",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/37529"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_2GJOT3"
+  ]
+ },
+ {
   "titulo": "a Aranha",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -392,6 +440,12 @@
   "tmdb": "movie/1356017"
  },
  {
+  "titulo": "Domingo de Páscoa",
+  "comoCard": "Domingo de Páscoa [1526936]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1526936"
+ },
+ {
   "titulo": "Histeria",
   "ano": 2011,
   "comoCard": "Histeria",
@@ -409,6 +463,18 @@
   "comoCard": "Limbo",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/583755"
+ },
+ {
+  "titulo": "Inocência",
+  "comoCard": "Inocência [194856]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/194856"
+ },
+ {
+  "titulo": "A Face da Verdade",
+  "comoCard": "A Face da Verdade [22067]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/22067"
  },
  {
   "titulo": "Amor Proibido",
@@ -573,6 +639,12 @@
   "comoCard": "A Experiencia 3",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/9711"
+ },
+ {
+  "titulo": "Caixa Preta",
+  "comoCard": "Caixa Preta [663260]",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/663260"
  },
  {
   "titulo": "Distúrbio",
@@ -786,6 +858,66 @@
   "ids": [
    "VOD_SER_SC_2FADQSBNU7Z",
    "VOD_SER_SC_2FADQSBNU7Z_1X7TS1"
+  ]
+ },
+ {
+  "titulo": "คุณแฟนบ้านนอก",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/312583"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_7O85MA"
+  ]
+ },
+ {
+  "titulo": "가족관계증명서",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/320406"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_2FNDAR"
+  ]
+ },
+ {
+  "titulo": "エイジハラスメント",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/67363"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_1N66E5"
+  ]
+ },
+ {
+  "titulo": "隐身的名字",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/270857"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_1CLR98"
+  ]
+ },
+ {
+  "titulo": "颜不由心",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/316675"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_117IVC"
   ]
  },
  {
@@ -1026,6 +1158,30 @@
   "ids": [
    "VOD_SER_SC_8X15KC3R77",
    "VOD_SER_SC_8X15KC3R77_29B6II"
+  ]
+ },
+ {
+  "titulo": "사이비 헌터",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/322922"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_7DNIL6"
+  ]
+ },
+ {
+  "titulo": "兰香如故·花胜秋宴",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/201887",
+   "tv/341851"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_1L8Y30"
   ]
  },
  {
