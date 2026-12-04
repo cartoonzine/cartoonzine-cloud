@@ -84,6 +84,18 @@
   ]
  },
  {
+  "titulo": "Ilha dos Desafios",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/224285",
+   "tv/6618"
+  ],
+  "ids": [
+   "VOD_CRT_SC_1BN610BOBYR",
+   "VOD_CRT_SC_1BN610BOBYR_23H7LO"
+  ]
+ },
+ {
   "titulo": "A Aparicao",
   "ano": 2012,
   "comoCard": "A Aparição",
@@ -220,19 +232,6 @@
   ]
  },
  {
-  "titulo": "Histeria",
-  "ano": 2011,
-  "comoCard": "Histeria",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/4226.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/75802.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_UFJDXSY6RC"
-  ]
- },
- {
   "titulo": "Mamãe!",
   "ano": 2022,
   "comoCard": "Mamãe",
@@ -256,6 +255,32 @@
   ],
   "ids": [
    "VOD_STU_SC_1GXLAZHPTSU"
+  ]
+ },
+ {
+  "titulo": "O Juramento",
+  "ano": 2018,
+  "comoCard": "O Juramento",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776539.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/346658.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1JN6HLMO6G8"
+  ]
+ },
+ {
+  "titulo": "O Resgate",
+  "ano": 2024,
+  "comoCard": "O Resgate",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785674.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/679.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_124YPPAGA76"
   ]
  },
  {
@@ -403,12 +428,6 @@
   "tmdb": "movie/581644"
  },
  {
-  "titulo": "Sem Saída",
-  "comoCard": "Sem Saída [13510]",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/13510"
- },
- {
   "titulo": "Sequestro Internacional",
   "comoCard": "Sequestro",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -434,29 +453,10 @@
   ]
  },
  {
-  "titulo": "A Última Viagem",
-  "comoCard": "A Última Viagem [1356017]",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/1356017"
- },
- {
   "titulo": "Domingo de Páscoa",
   "comoCard": "Domingo de Páscoa [1526936]",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/1526936"
- },
- {
-  "titulo": "Histeria",
-  "ano": 2011,
-  "comoCard": "Histeria",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/4226.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15533.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_UFJDXSY6RC"
-  ]
  },
  {
   "titulo": "Limbo Entre O Ceu E O Inferno",
@@ -469,12 +469,6 @@
   "comoCard": "Inocência [194856]",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/194856"
- },
- {
-  "titulo": "A Face da Verdade",
-  "comoCard": "A Face da Verdade [22067]",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/22067"
  },
  {
   "titulo": "Amor Proibido",
@@ -629,6 +623,12 @@
   ]
  },
  {
+  "titulo": "O Peso do Passado",
+  "comoCard": "O Passado",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/471507"
+ },
+ {
   "titulo": "A Caçadora de Auschwitz",
   "comoCard": "Huntress",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -639,12 +639,6 @@
   "comoCard": "A Experiencia 3",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/9711"
- },
- {
-  "titulo": "Caixa Preta",
-  "comoCard": "Caixa Preta [663260]",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/663260"
  },
  {
   "titulo": "Distúrbio",
@@ -670,12 +664,6 @@
   "comoCard": "Halloween",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/948"
- },
- {
-  "titulo": "O Massacre da Serra Elétrica",
-  "comoCard": "O Massacre da Serra Elétrica [30497]",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/30497"
  },
  {
   "titulo": "Predadores Assassinos",
@@ -801,18 +789,6 @@
   ]
  },
  {
-  "titulo": "Kingdom",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/70593",
-   "tv/46437"
-  ],
-  "ids": [
-   "VOD_SER_SC_19XTWHVONF9",
-   "VOD_SER_SC_19XTWHVONF9_1U8XQP"
-  ]
- },
- {
   "titulo": "My Boss",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -822,6 +798,18 @@
   "ids": [
    "VOD_SER_SC_ITK6XARSAR",
    "VOD_SER_SC_ITK6XARSAR_QCSQFO"
+  ]
+ },
+ {
+  "titulo": "O Sucessor",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/297263",
+   "tv/82516"
+  ],
+  "ids": [
+   "VOD_SER_SC_18CAVP3VU72",
+   "VOD_SER_SC_18CAVP3VU72_1QQ3PI"
   ]
  },
  {
@@ -945,30 +933,6 @@
   ]
  },
  {
-  "titulo": "Shine",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/67098",
-   "tv/245159"
-  ],
-  "ids": [
-   "VOD_SER_SC_I2A0SN06UF",
-   "VOD_SER_SC_I2A0SN06UF_QK9UPO"
-  ]
- },
- {
-  "titulo": "Teletubbies",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/200900",
-   "tv/1682"
-  ],
-  "ids": [
-   "VOD_SER_SC_1URDBQXQP58",
-   "VOD_SER_SC_1URDBQXQP58_2E6LLE"
-  ]
- },
- {
   "titulo": "A Vida dos Santos",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -981,15 +945,15 @@
   ]
  },
  {
-  "titulo": "Action",
+  "titulo": "Além da Imaginação",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/252748",
-   "tv/2812"
+   "tv/16399",
+   "tv/6357"
   ],
   "ids": [
-   "VOD_SER_SC_27O5NHGYOCJ",
-   "VOD_SER_SC_27O5NHGYOCJ_QRJM20"
+   "VOD_SER_SC_1K80XNUXWK2",
+   "VOD_SER_SC_1K80XNUXWK2_1SFC59"
   ]
  },
  {
@@ -1029,18 +993,6 @@
   ]
  },
  {
-  "titulo": "Filthy Rich",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/6310",
-   "tv/89499"
-  ],
-  "ids": [
-   "VOD_SER_SC_2F8TQUY1QMV",
-   "VOD_SER_SC_2F8TQUY1QMV_1DGPW5"
-  ]
- },
- {
   "titulo": "Forever Love",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -1065,18 +1017,6 @@
   ]
  },
  {
-  "titulo": "He-Man e os Mestres do Universo",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/276340",
-   "tv/3035"
-  ],
-  "ids": [
-   "VOD_SER_SC_1TLIQNSACD4",
-   "VOD_SER_SC_1TLIQNSACD4_1MD6TC"
-  ]
- },
- {
   "titulo": "Mistérios Animais",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -1086,30 +1026,6 @@
   "ids": [
    "VOD_SER_SC_247ICQ2Y7SB",
    "VOD_SER_SC_247ICQ2Y7SB_C5MPRJ"
-  ]
- },
- {
-  "titulo": "Promised Land",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/130980",
-   "tv/9929"
-  ],
-  "ids": [
-   "VOD_SER_SC_NIL787YPZU",
-   "VOD_SER_SC_NIL787YPZU_21F31E"
-  ]
- },
- {
-  "titulo": "Restaurantes no Fim do Mundo",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/202140",
-   "tv/202139"
-  ],
-  "ids": [
-   "VOD_SER_SC_1AY7QX2MNQE",
-   "VOD_SER_SC_1AY7QX2MNQE_SMHNWE"
   ]
  },
  {
@@ -1320,18 +1236,6 @@
   "ids": [
    "VOD_SER_SC_2BK25VEAKL1",
    "VOD_SER_SC_2BK25VEAKL1_1T1V8Z"
-  ]
- },
- {
-  "titulo": "PJ Masks Herois de Pijama",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/224022",
-   "tv/65417"
-  ],
-  "ids": [
-   "VOD_SER_SC_EXP9BHKMU1",
-   "VOD_SER_SC_EXP9BHKMU1_6YG8GS"
   ]
  }
 ]
