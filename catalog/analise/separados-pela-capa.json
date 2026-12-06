@@ -465,7 +465,7 @@
   "comoCard": "A Batalha de Shindisi",
   "motivo": "TMDB diferente",
   "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777329.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22252.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153771.mp4"
   ],
   "ids": [
@@ -726,7 +726,7 @@
   "motivo": "TMDB diferente",
   "links": [
    "https://nixplay.lat/movie/saimo-vods/221097/1495699.mp4",
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805579.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/308869.mp4"
   ],
   "ids": [
    "VOD_STU_SC_1MJ63B697M5"
@@ -7610,6 +7610,18 @@
   "ids": [
    "VOD_SER_SC_1EOTQGUZSRS",
    "VOD_SER_SC_1EOTQGUZSRS_2DQAK4"
+  ]
+ },
+ {
+  "titulo": "A Justiceira",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/294095",
+   "tv/88274"
+  ],
+  "ids": [
+   "VOD_SER_SC_1RGZT06M5GN",
+   "VOD_SER_SC_1RGZT06M5GN_2TEKGJ"
   ]
  },
  {
