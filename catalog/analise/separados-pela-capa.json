@@ -5009,7 +5009,7 @@
   "motivo": "TMDB diferente",
   "links": [
    "https://nixplay.lat/movie/saimo-vods/221097/399170.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/270774.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/285437.mp4"
   ],
   "ids": [
    "VOD_STU_SC_18381O5JVBU"
@@ -5117,6 +5117,19 @@
   ],
   "ids": [
    "VOD_STU_SC_24DXXR1ZRDI"
+  ]
+ },
+ {
+  "titulo": "Missão Resgate de Natal",
+  "ano": 2026,
+  "comoCard": "Missão Resgate de Natal",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1137888.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/310362.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_14ZR7IXYVET"
   ]
  },
  {
@@ -5328,6 +5341,19 @@
   ]
  },
  {
+  "titulo": "O Criadouro",
+  "ano": 2026,
+  "comoCard": "O Criadouro",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1496696.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/310355.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1OY58L7XTLE"
+  ]
+ },
+ {
   "titulo": "O Despertar do Mal",
   "ano": 2022,
   "comoCard": "O Despertar do Mal",
@@ -5338,6 +5364,19 @@
   ],
   "ids": [
    "VOD_STU_SC_2BFJ1ROSVLM"
+  ]
+ },
+ {
+  "titulo": "O Diário de um Banana no Natal: Apertem os Cintos",
+  "ano": 2026,
+  "comoCard": "O Diário de um Banana no Natal: Apertem os Cintos",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1519780.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/310356.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_9AWHMFTN6K"
   ]
  },
  {
@@ -5822,6 +5861,19 @@
   ]
  },
  {
+  "titulo": "Romance de Outro Mundo",
+  "ano": 2026,
+  "comoCard": "Romance de Outro Mundo",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1751598.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/310359.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1XKFPIO0ULF"
+  ]
+ },
+ {
   "titulo": "Saturday Night: A Noite que Mudou a Comédia",
   "ano": 2024,
   "comoCard": "Saturday Night A Noite que Mudou a Comédia",
@@ -5997,7 +6049,7 @@
   "motivo": "TMDB diferente",
   "links": [
    "https://nixplay.lat/movie/saimo-vods/221097/1664682.mp4",
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806281.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/309356.mp4"
   ],
   "ids": [
    "VOD_STU_SC_1SZLT43YD2L"
@@ -6014,6 +6066,19 @@
   ],
   "ids": [
    "VOD_STU_SC_1NUFDN70WSG"
+  ]
+ },
+ {
+  "titulo": "Terra à Deriva 2: Destino",
+  "ano": 2023,
+  "comoCard": "Terra à Deriva 2 Destino",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/842675.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/310352.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_FGRWX8XG0C"
   ]
  },
  {
@@ -6101,7 +6166,7 @@
   "motivo": "TMDB diferente",
   "links": [
    "https://nixplay.lat/movie/saimo-vods/221097/1505419.mp4",
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806750.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/309608.mp4"
   ],
   "ids": [
    "VOD_STU_SC_24JQ24X05SB"
@@ -6500,12 +6565,6 @@
   "comoCard": "Girl In The Basement",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/801335"
- },
- {
-  "titulo": "Wasabi",
-  "comoCard": "Rocky 4",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/2110"
  },
  {
   "titulo": "A Lenda de Beowulf",
