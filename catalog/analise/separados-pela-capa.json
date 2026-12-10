@@ -434,19 +434,6 @@
   ]
  },
  {
-  "titulo": "A Babá",
-  "ano": 2022,
-  "comoCard": "A Baba",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/419479.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/146765.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_293HSV2DE6B"
-  ]
- },
- {
   "titulo": "A Barraca do Beijo 3",
   "ano": 2021,
   "comoCard": "A Barraca do Beijo 3",
@@ -590,19 +577,6 @@
   ]
  },
  {
-  "titulo": "A Caminho de Casa",
-  "ano": 2019,
-  "comoCard": "A Caminho De Casa",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/572851.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153781.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_11MA94ATTZP"
-  ]
- },
- {
   "titulo": "A Caminho do Verão",
   "ano": 2022,
   "comoCard": "A Caminho do Verão",
@@ -668,19 +642,6 @@
   ]
  },
  {
-  "titulo": "A Chance",
-  "ano": 2019,
-  "comoCard": "A Chance",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/843840.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/71545.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_15CFH44STBB"
-  ]
- },
- {
   "titulo": "A Chefinha",
   "ano": 2019,
   "comoCard": "A Chefinha",
@@ -733,32 +694,6 @@
   ]
  },
  {
-  "titulo": "A Clínica",
-  "ano": 2023,
-  "comoCard": "A Clínica",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/57749.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/240088.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1NJNDS3CSPH"
-  ]
- },
- {
-  "titulo": "A Colmeia",
-  "ano": 2021,
-  "comoCard": "A Colmeia",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/639160.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153798.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_MSNXB0G7J8"
-  ]
- },
- {
   "titulo": "A Comissária da Morte",
   "ano": 2019,
   "comoCard": "A Comissária da Morte",
@@ -782,19 +717,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1JAH3FDGG3L"
-  ]
- },
- {
-  "titulo": "A Corrida",
-  "ano": 2022,
-  "comoCard": "A Corrida",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/884125.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/222997.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_77EW1VF0CE"
   ]
  },
  {
@@ -855,7 +777,7 @@
   "comoCard": "A Despedida",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/286052.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777616.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/536396.mp4"
   ],
   "ids": [
@@ -920,37 +842,11 @@
   "comoCard": "A Dupla Explosiva",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/6916.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/838197.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_FOGRR1UZJ2"
-  ]
- },
- {
-  "titulo": "A Dupla Explosiva",
-  "ano": 2022,
-  "comoCard": "A Dupla Explosiva",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/6916.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/838197.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153812.mp4"
   ],
   "ids": [
    "VOD_STU_SC_FOGRR1UZJ2"
-  ]
- },
- {
-  "titulo": "A Escalada",
-  "ano": 2017,
-  "comoCard": "A Escalada",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/421447.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/2483.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_27WW9YBUTI3"
   ]
  },
  {
@@ -1232,7 +1128,7 @@
   "comoCard": "A Good Person",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/749807.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775002.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153858.mp4"
   ],
   "ids": [
@@ -1448,19 +1344,6 @@
   ]
  },
  {
-  "titulo": "A Luta",
-  "ano": 2021,
-  "comoCard": "A Luta",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/595327.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/921.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_J8LIPFYIKN"
-  ]
- },
- {
   "titulo": "A Luta de uma Vida",
   "ano": 2022,
   "comoCard": "A Luta de uma Vida",
@@ -1503,19 +1386,6 @@
   ],
   "ids": [
    "VOD_STU_SC_8FMXPOQB0S"
-  ]
- },
- {
-  "titulo": "A Mãe",
-  "ano": 2022,
-  "comoCard": "A Mãe",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/764522.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153893.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_W2WYNAQ2JT"
   ]
  },
  {
@@ -1589,7 +1459,7 @@
   "comoCard": "A Máquina Infernal",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/846807.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784757.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153892.mp4"
   ],
   "ids": [
@@ -1602,7 +1472,7 @@
   "comoCard": "A Megera Domada",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/25560.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775090.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153884.mp4"
   ],
   "ids": [
@@ -1646,19 +1516,6 @@
   ],
   "ids": [
    "VOD_STU_SC_2E7L2LS4J4A"
-  ]
- },
- {
-  "titulo": "A Morte Pede Carona",
-  "ano": 1986,
-  "comoCard": "A Morte Pede Carona",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/9542.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/152714.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_NFEILSBVCG"
   ]
  },
  {
@@ -1763,19 +1620,6 @@
   ],
   "ids": [
    "VOD_STU_SC_2E2VOGZI947"
-  ]
- },
- {
-  "titulo": "A Nuvem",
-  "ano": 2021,
-  "comoCard": "A Nuvem",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/661930.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/776490.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_L55DH2W17M"
   ]
  },
  {
@@ -2052,19 +1896,6 @@
   ]
  },
  {
-  "titulo": "A Última Esperança da Terra",
-  "ano": 2022,
-  "comoCard": "A Última Esperança da Terra",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803349.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/258704.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_Y3EG0KWYFO"
-  ]
- },
- {
   "titulo": "A Última Exorcista",
   "ano": 2020,
   "comoCard": "A Última Exorcista",
@@ -2213,20 +2044,7 @@
   "comoCard": "A Vida é Agora",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/711475.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/763148.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_78AYBRU855"
-  ]
- },
- {
-  "titulo": "A Vida é Agora",
-  "ano": 2021,
-  "comoCard": "A Vida é Agora",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/711475.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/763148.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153937.mp4"
   ],
   "ids": [
@@ -2356,20 +2174,7 @@
   "comoCard": "Abandonada",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/398200.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/880841.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_10PD7AE7FKZ"
-  ]
- },
- {
-  "titulo": "Abandonada",
-  "ano": 2022,
-  "comoCard": "Abandonada",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/398200.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/880841.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153957.mp4"
   ],
   "ids": [
@@ -2954,7 +2759,7 @@
   "comoCard": "Almas Gêmeas",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/892509.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775317.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154015.mp4"
   ],
   "ids": [
@@ -3063,19 +2868,6 @@
   ],
   "ids": [
    "VOD_STU_SC_VO8NCBNR59"
-  ]
- },
- {
-  "titulo": "Americana",
-  "ano": 2025,
-  "comoCard": "Americana",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1478754.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/934456.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2C7Y2SWKNDV"
   ]
  },
  {
@@ -3214,7 +3006,7 @@
   "comoCard": "Amor Além do Tempo",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1385142.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775177.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154041.mp4"
   ],
   "ids": [
@@ -3638,19 +3430,6 @@
   ]
  },
  {
-  "titulo": "Antes do Fim do Mundo",
-  "ano": 2025,
-  "comoCard": "Antes do Fim do Mundo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795910.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1013301.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_R63LPBWD"
-  ]
- },
- {
   "titulo": "Anything for Jackson",
   "ano": 2020,
   "comoCard": "Anything for Jackson",
@@ -3859,19 +3638,6 @@
   ]
  },
  {
-  "titulo": "Armadilha Mortal",
-  "ano": 2016,
-  "comoCard": "Armadilha Mortal",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1338972.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/402771.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1MQKZS8IK9K"
-  ]
- },
- {
   "titulo": "Armstrong",
   "ano": 2019,
   "comoCard": "Armstrong",
@@ -3973,19 +3739,6 @@
   ],
   "ids": [
    "VOD_STU_SC_19YKCQE82XK"
-  ]
- },
- {
-  "titulo": "Às Cegas",
-  "ano": 2020,
-  "comoCard": "Às Cegas",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1075919.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/733156.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1FM8IULJ4XZ"
   ]
  },
  {
@@ -4275,19 +4028,6 @@
   ]
  },
  {
-  "titulo": "Assassino",
-  "ano": 2023,
-  "comoCard": "Assassino",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/921355.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/259451.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_M3866YCWXA"
-  ]
- },
- {
   "titulo": "Assento Quente",
   "ano": 2022,
   "comoCard": "Assento Quente",
@@ -4462,7 +4202,7 @@
   "comoCard": "Ava",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/453354.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803453.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154403.mp4"
   ],
   "ids": [
@@ -4626,19 +4366,6 @@
   ]
  },
  {
-  "titulo": "Beauty",
-  "ano": 2022,
-  "comoCard": "Beauty",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/667642.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/14553.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_24QKKS1Q6ZU"
-  ]
- },
- {
   "titulo": "Bem-vindo à Selva",
   "ano": 2003,
   "comoCard": "Bem vindo a Selva",
@@ -4691,19 +4418,6 @@
   ]
  },
  {
-  "titulo": "Blink",
-  "ano": 2024,
-  "comoCard": "Blink",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1340168.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/252251.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_19BZ9S62H3U"
-  ]
- },
- {
   "titulo": "Bob Esponja: Acampamento do Terror",
   "ano": 2024,
   "comoCard": "Bob Esponja Acampamento do Terror",
@@ -4740,19 +4454,6 @@
   ],
   "ids": [
    "VOD_STU_SC_C16FPPMVVA"
-  ]
- },
- {
-  "titulo": "Bunker",
-  "ano": 2023,
-  "comoCard": "Bunker",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1032666.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/252853.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_739K42PUTE"
   ]
  },
  {
@@ -4795,19 +4496,6 @@
   ]
  },
  {
-  "titulo": "Caindo na Real",
-  "ano": 2024,
-  "comoCard": "Caindo na Real",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1249160.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/254379.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_ER50YO77TI"
-  ]
- },
- {
   "titulo": "Calígula: O Corte Final",
   "ano": 2024,
   "comoCard": "Calígula: O Corte Final",
@@ -4818,19 +4506,6 @@
   ],
   "ids": [
    "VOD_STU_SC_28Q58WEOPOS"
-  ]
- },
- {
-  "titulo": "Cercados",
-  "ano": 2023,
-  "comoCard": "Cercados",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/771439.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/759584.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_LI6PYEJSU8"
   ]
  },
  {
@@ -4886,19 +4561,6 @@
   ]
  },
  {
-  "titulo": "Conan",
-  "ano": 1997,
-  "comoCard": "Conan",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/119423.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/9387.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1ZQ3Y0IEJY"
-  ]
- },
- {
   "titulo": "Confusão Temporal do Bob Esponja e do Patrick",
   "ano": 2025,
   "comoCard": "Confusão Temporal do Bob Esponja e do Patrick",
@@ -4909,19 +4571,6 @@
   ],
   "ids": [
    "VOD_STU_SC_L0Z2O0D5RJ"
-  ]
- },
- {
-  "titulo": "Controle",
-  "ano": 2023,
-  "comoCard": "Controle",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1152830.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1145490.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_K3WKOAAT85"
   ]
  },
  {
@@ -4948,19 +4597,6 @@
   ],
   "ids": [
    "VOD_STU_SC_HO8PNPTQQ1"
-  ]
- },
- {
-  "titulo": "Correndo Por Um Sonho",
-  "ano": 2019,
-  "comoCard": "Correndo Por Um Sonho",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/487291.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/507990.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_18I8SRL5GL9"
   ]
  },
  {
@@ -5016,32 +4652,6 @@
   ]
  },
  {
-  "titulo": "Desterro",
-  "ano": 2021,
-  "comoCard": "Desterro",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/914601.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/656531.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_UVVYDHKZ3T"
-  ]
- },
- {
-  "titulo": "Diablo",
-  "ano": 2025,
-  "comoCard": "Diablo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1569260.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/263721.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_172408WS7DK"
-  ]
- },
- {
   "titulo": "Diabolique",
   "ano": 1996,
   "comoCard": "Diabolique",
@@ -5055,19 +4665,6 @@
   ]
  },
  {
-  "titulo": "Difícil de Matar",
-  "ano": 1990,
-  "comoCard": "Difícil de Matar",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/9569.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/244997.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_16BO2A4422D"
-  ]
- },
- {
   "titulo": "Distúrbio",
   "ano": 2018,
   "comoCard": "Disturbio",
@@ -5078,19 +4675,6 @@
   ],
   "ids": [
    "VOD_STU_SC_AW0X4K2S0X"
-  ]
- },
- {
-  "titulo": "Dogman",
-  "ano": 2023,
-  "comoCard": "Dogman",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1187474.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/944401.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_78FYFI8D8W"
   ]
  },
  {
@@ -5117,19 +4701,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1AYLXNSY0TO"
-  ]
- },
- {
-  "titulo": "É Tempo de Amar",
-  "ano": 2021,
-  "comoCard": "É Tempo de Amar",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/820696.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/872842.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_CYBB4U2SDE"
   ]
  },
  {
@@ -5169,58 +4740,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1KDZ6NPNOFA"
-  ]
- },
- {
-  "titulo": "Em Busca da Vitória",
-  "ano": 2019,
-  "comoCard": "Em Busca da Vitória",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/30069.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/608813.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_VD716TAJTX"
-  ]
- },
- {
-  "titulo": "Em Nome da Honra",
-  "ano": 2023,
-  "comoCard": "Em Nome da Honra",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/18670.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/958219.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_S3ZPURQ9N1"
-  ]
- },
- {
-  "titulo": "Em Seu Lugar",
-  "ano": 2005,
-  "comoCard": "Em seu lugar",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/11931.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/285399.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_TFDTZ4NWCA"
-  ]
- },
- {
-  "titulo": "Emergência",
-  "ano": 2022,
-  "comoCard": "Emergência",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/819309.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1028884.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1MIGJDW38G6"
   ]
  },
  {
@@ -5276,45 +4795,6 @@
   ]
  },
  {
-  "titulo": "Extinção",
-  "ano": 2018,
-  "comoCard": "Extinção",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/515589.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/429415.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_FIZGZTB73O"
-  ]
- },
- {
-  "titulo": "Faces da Morte",
-  "ano": 1978,
-  "comoCard": "Faces da Morte",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/12237.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/266630.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_5U1JIT10UE"
-  ]
- },
- {
-  "titulo": "Fallen",
-  "ano": 2022,
-  "comoCard": "Fallen",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/918356.mp4?lang=leg",
-   "https://nixplay.lat/movie/saimo-vods/221097/9411.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_BQPJPT0GY2"
-  ]
- },
- {
   "titulo": "Família Craft em Uma Aventura das Arábias",
   "ano": 2021,
   "comoCard": "Família Craft em Uma Aventura das Arábias",
@@ -5328,32 +4808,6 @@
   ]
  },
  {
-  "titulo": "Fanático",
-  "ano": 2019,
-  "comoCard": "Fanático",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/509853.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/731339.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_QN82C0N7ZN"
-  ]
- },
- {
-  "titulo": "Filhas, Deu Ruim!",
-  "ano": 2026,
-  "comoCard": "Filhas, Deu Ruim!",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1363988.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1628448.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_3O5X825I0G"
-  ]
- },
- {
   "titulo": "Futuro Futuro",
   "ano": 2026,
   "comoCard": "Futuro Futuro",
@@ -5364,19 +4818,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1G3EENQ2JQ3"
-  ]
- },
- {
-  "titulo": "Genesis",
-  "ano": 2018,
-  "comoCard": "Gênesis",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/463325.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/6061.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1FPWNZBK96X"
   ]
  },
  {
@@ -5403,19 +4844,6 @@
   ],
   "ids": [
    "VOD_STU_SC_AUOYKTCEJN"
-  ]
- },
- {
-  "titulo": "Halloween",
-  "ano": 2018,
-  "comoCard": "Halloween",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/424139.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/948.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_25FV5SLSRY9"
   ]
  },
  {
@@ -5468,19 +4896,6 @@
   ],
   "ids": [
    "VOD_STU_SC_4ZO9Y0CCDO"
-  ]
- },
- {
-  "titulo": "Indomáveis",
-  "ano": 2021,
-  "comoCard": "Indomáveis",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/889975.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/744.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2AVI0JN4EDF"
   ]
  },
  {
@@ -5549,32 +4964,6 @@
   ]
  },
  {
-  "titulo": "Junior",
-  "ano": 1994,
-  "comoCard": "Junior",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/307130.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/6280.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_18NP5UPG0S5"
-  ]
- },
- {
-  "titulo": "Júpiter",
-  "ano": 2022,
-  "comoCard": "Júpiter",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/892921.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/99711.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_HEF00LLSH5"
-  ]
- },
- {
   "titulo": "Justiça em Chamas",
   "ano": 2019,
   "comoCard": "Justica Em Chamas",
@@ -5611,32 +5000,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1KF20QSHTBA"
-  ]
- },
- {
-  "titulo": "Ligações Perigosas",
-  "ano": 2022,
-  "comoCard": "Ligações Perigosas",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/968739.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/859.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_ILONH6WUAM"
-  ]
- },
- {
-  "titulo": "Lively vs Baldoni: Escândalo em Hollywood",
-  "ano": 2025,
-  "comoCard": "Lively vs Baldoni: Escândalo em Hollywood",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1518193.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1457986.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_GPUARHGO5X"
   ]
  },
  {
@@ -5679,19 +5042,6 @@
   ]
  },
  {
-  "titulo": "Madrinha",
-  "ano": 2017,
-  "comoCard": "Madrinha",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/458842.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/55721.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_275BS444HXH"
-  ]
- },
- {
   "titulo": "Mamãe!",
   "ano": 2022,
   "comoCard": "Mamãe",
@@ -5702,32 +5052,6 @@
   ],
   "ids": [
    "VOD_STU_SC_K2M4IQ6AAI"
-  ]
- },
- {
-  "titulo": "Mantis",
-  "ano": 2025,
-  "comoCard": "Mantis",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1498658.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1267319.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1JMOIQC83IR"
-  ]
- },
- {
-  "titulo": "Mare nostrum",
-  "ano": 1948,
-  "comoCard": "Mare nostrum",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/448116.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/551306.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_155J1VLDXHH"
   ]
  },
  {
@@ -5754,19 +5078,6 @@
   ],
   "ids": [
    "VOD_STU_SC_IS8CYEDU59"
-  ]
- },
- {
-  "titulo": "Minha Casa",
-  "ano": 2023,
-  "comoCard": "Minha Casa",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1104771.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/703451.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1YYL4XJXWFX"
   ]
  },
  {
@@ -5835,32 +5146,6 @@
   ]
  },
  {
-  "titulo": "Monster",
-  "ano": 2023,
-  "comoCard": "Monster",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782829.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1050035.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2BRNBYS3J2D"
-  ]
- },
- {
-  "titulo": "Monstro",
-  "ano": 2018,
-  "comoCard": "Monstro",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/505389.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/156172.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_WI2EOBIFXR"
-  ]
- },
- {
   "titulo": "Monty Python - O Sentido da Vida",
   "ano": 1983,
   "comoCard": "Monty Python - O Sentido da Vida",
@@ -5871,19 +5156,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1JFB8E07ZYO"
-  ]
- },
- {
-  "titulo": "Mosul",
-  "ano": 2019,
-  "comoCard": "Mosul",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/594082.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/618219.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1KV2GVY6HNP"
   ]
  },
  {
@@ -5926,32 +5198,6 @@
   ]
  },
  {
-  "titulo": "Na Mira",
-  "ano": 2022,
-  "comoCard": "Na Mira",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/916964.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/634528.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_26WGYGC4UZP"
-  ]
- },
- {
-  "titulo": "Não Estamos Sós",
-  "ano": 2021,
-  "comoCard": "Não Estamos Sós",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1023751.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/282345.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2BFUTUWQY0G"
-  ]
- },
- {
   "titulo": "Não Fale o Mal",
   "ano": 2024,
   "comoCard": "Não Fale o Mal",
@@ -5988,6 +5234,19 @@
   ],
   "ids": [
    "VOD_STU_SC_1ZWM7CAF1HJ"
+  ]
+ },
+ {
+  "titulo": "Nasce uma Estrela",
+  "ano": 2018,
+  "comoCard": "Nasce Uma Estrela",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/332562.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/239734.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_29MLFUPUU71"
   ]
  },
  {
@@ -6035,7 +5294,7 @@
   "comoCard": "Nós",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/719030.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785431.mp4",
    "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805598.mp4"
   ],
   "ids": [
@@ -6053,45 +5312,6 @@
   ],
   "ids": [
    "VOD_STU_SC_LM4PE5RP7K"
-  ]
- },
- {
-  "titulo": "O Abismo",
-  "ano": 2023,
-  "comoCard": "O Abismo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1053544.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/2756.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_5IPZOXGWK8"
-  ]
- },
- {
-  "titulo": "O Abrigo",
-  "ano": 2011,
-  "comoCard": "O Abrigo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/64720.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/38541.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1OROKCTM8E1"
-  ]
- },
- {
-  "titulo": "O Amigo",
-  "ano": 2025,
-  "comoCard": "O Amigo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1186563.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1182088.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_Z5Q5RSOGV0"
   ]
  },
  {
@@ -6147,19 +5367,6 @@
   ]
  },
  {
-  "titulo": "O Diário",
-  "ano": 2024,
-  "comoCard": "O Diário",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1359153.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/248980.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_24A69R5SUP"
-  ]
- },
- {
   "titulo": "O Diário de um Banana no Natal: Apertem os Cintos",
   "ano": 2026,
   "comoCard": "O Diário de um Banana no Natal: Apertem os Cintos",
@@ -6170,19 +5377,6 @@
   ],
   "ids": [
    "VOD_STU_SC_9AWHMFTN6K"
-  ]
- },
- {
-  "titulo": "O Espelho",
-  "ano": 2015,
-  "comoCard": "O Espelho",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/365134.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/65151.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_11IR65SBTFD"
   ]
  },
  {
@@ -6204,7 +5398,7 @@
   "comoCard": "O Juramento",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/530157.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776539.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/346658.mp4"
   ],
   "ids": [
@@ -6243,7 +5437,7 @@
   "comoCard": "O Resgate",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/59145.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785674.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/246348.mp4"
   ],
   "ids": [
@@ -6261,19 +5455,6 @@
   ],
   "ids": [
    "VOD_STU_SC_OQ206VUJ3T"
-  ]
- },
- {
-  "titulo": "O Tesouro de Natal",
-  "ano": 2024,
-  "comoCard": "O Tesouro de Natal",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1325912.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/279226.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_MYSU3AGFIE"
   ]
  },
  {
@@ -6342,32 +5523,6 @@
   ]
  },
  {
-  "titulo": "O Último Jogo",
-  "ano": 2021,
-  "comoCard": "O Último Jogo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/848067.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/800545.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1NXWGTZ0J3Q"
-  ]
- },
- {
-  "titulo": "Obsessão",
-  "ano": 2026,
-  "comoCard": "Obsessao",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1107551.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/301150.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_LSICOVS549"
-  ]
- },
- {
   "titulo": "Oh... Canada",
   "ano": 2024,
   "comoCard": "Oh, Canadá",
@@ -6378,19 +5533,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1H4X3Z53RD3"
-  ]
- },
- {
-  "titulo": "Olho por Olho",
-  "ano": 1996,
-  "comoCard": "Olho por Olho",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/17182.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1199869.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_A2ULHWHCFH"
   ]
  },
  {
@@ -6485,19 +5627,6 @@
   ]
  },
  {
-  "titulo": "Ouro Negro",
-  "ano": 2009,
-  "comoCard": "Ouro Negro",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/26339.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/65182.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_XNKE8ADSHL"
-  ]
- },
- {
   "titulo": "Outra Alma",
   "ano": 2018,
   "comoCard": "Outra Alma",
@@ -6529,7 +5658,7 @@
   "comoCard": "Paranóia",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/268853.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/8271.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/287561.mp4"
   ],
   "ids": [
@@ -6547,32 +5676,6 @@
   ],
   "ids": [
    "VOD_STU_SC_WISHGGPAF0"
-  ]
- },
- {
-  "titulo": "Pelé",
-  "ano": 2021,
-  "comoCard": "Pele",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/785976.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/17462.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1U2KOJLDVL8"
-  ]
- },
- {
-  "titulo": "Perdida",
-  "ano": 2023,
-  "comoCard": "Perdida",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/977592.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/159594.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_8AAC016ZP1"
   ]
  },
  {
@@ -6607,7 +5710,7 @@
   "comoCard": "Pinóquio",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/413518.mp4",
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085588.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/1248723.mp4"
   ],
   "ids": [
@@ -6646,7 +5749,7 @@
   "comoCard": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4"
   ],
   "ids": [
@@ -6719,19 +5822,6 @@
   ]
  },
  {
-  "titulo": "Quem Está Aí",
-  "ano": 2022,
-  "comoCard": "Quem Está Aí",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/986718.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/249680.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2E6VPGCB0YM"
-  ]
- },
- {
   "titulo": "Rastros do Além",
   "ano": 2018,
   "comoCard": "Rastros Do Alem",
@@ -6742,84 +5832,6 @@
   ],
   "ids": [
    "VOD_STU_SC_NIVV9AZ91C"
-  ]
- },
- {
-  "titulo": "Red Sonja",
-  "ano": 2025,
-  "comoCard": "Red Sonja",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/13494.mp4?lang=leg",
-   "https://nixplay.lat/movie/saimo-vods/221097/9626.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_FQ4LSUHEF5"
-  ]
- },
- {
-  "titulo": "Refugio",
-  "ano": 2020,
-  "comoCard": "Refúgio",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1098537.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/99724.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2DXJK46BE14"
-  ]
- },
- {
-  "titulo": "Renegados",
-  "ano": 2012,
-  "comoCard": "Renegados",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/288269.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/44018.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_T6APF24ZPY"
-  ]
- },
- {
-  "titulo": "Respire",
-  "ano": 2024,
-  "comoCard": "Respire",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1276279.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/720321.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1M8FVOB9XG3"
-  ]
- },
- {
-  "titulo": "Ride",
-  "ano": 2024,
-  "comoCard": "Ride",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1279642.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/268318.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1JBY2QRJ1IC"
-  ]
- },
- {
-  "titulo": "Rise",
-  "ano": 2022,
-  "comoCard": "Rise",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/759054.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/126377.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1Y4XHHYWA6D"
   ]
  },
  {
@@ -6862,19 +5874,6 @@
   ]
  },
  {
-  "titulo": "Ruídos",
-  "ano": 2025,
-  "comoCard": "Ruídos",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1500337.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1194963.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_15H9K1OVXAJ"
-  ]
- },
- {
   "titulo": "Saturday Night: A Noite que Mudou a Comédia",
   "ano": 2024,
   "comoCard": "Saturday Night A Noite que Mudou a Comédia",
@@ -6911,32 +5910,6 @@
   ],
   "ids": [
    "VOD_STU_SC_2DCHU1I7X5F"
-  ]
- },
- {
-  "titulo": "Sem Limites",
-  "ano": 2011,
-  "comoCard": "Sem Limites",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/51876.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/293699.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1GJBKC8NGWM"
-  ]
- },
- {
-  "titulo": "Sempre Você",
-  "ano": 2019,
-  "comoCard": "Sempre Você",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/576762.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/511022.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1781C5BZT1V"
   ]
  },
  {
@@ -6992,19 +5965,6 @@
   ]
  },
  {
-  "titulo": "Silêncio",
-  "ano": 2016,
-  "comoCard": "Silêncio",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1394314.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/284255.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2GJE216QZJJ"
-  ]
- },
- {
   "titulo": "Sobrevivendo ao Paraíso: Contos de Famílias",
   "ano": 2022,
   "comoCard": "Sobrevivendo ao Paraíso Contos de Famílias",
@@ -7015,32 +5975,6 @@
   ],
   "ids": [
    "VOD_STU_SC_2AFF7VN7TAQ"
-  ]
- },
- {
-  "titulo": "SOL",
-  "ano": 2020,
-  "comoCard": "SOL",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/713482.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/613339.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1MO0V17AZHV"
-  ]
- },
- {
-  "titulo": "Sonhos",
-  "ano": 2025,
-  "comoCard": "Sonhos",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1455278.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1134463.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1LT0SJ5I8CJ"
   ]
  },
  {
@@ -7067,19 +6001,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1HSKDN987XT"
-  ]
- },
- {
-  "titulo": "Strangers",
-  "ano": 2024,
-  "comoCard": "Strangers",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1326878.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/994108.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_A3ES19MG8I"
   ]
  },
  {
@@ -7135,19 +6056,6 @@
   ]
  },
  {
-  "titulo": "Tempo",
-  "ano": 2021,
-  "comoCard": "Tempo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/892976.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/631843.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_244OIH2WXPD"
-  ]
- },
- {
   "titulo": "Terminal Sul: Luta por Liberdade",
   "ano": 2019,
   "comoCard": "Terminal Sul Luta por Liberdade",
@@ -7184,32 +6092,6 @@
   ],
   "ids": [
    "VOD_STU_SC_KQ8ZBKRB9X"
-  ]
- },
- {
-  "titulo": "Terror Online",
-  "ano": 2017,
-  "comoCard": "Terror Online",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/375542.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/380565.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1UT0T4UCBJN"
-  ]
- },
- {
-  "titulo": "The House",
-  "ano": 2022,
-  "comoCard": "The House",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/926899.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/289032.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_22BT09BJH9N"
   ]
  },
  {
@@ -7252,19 +6134,6 @@
   ]
  },
  {
-  "titulo": "Todos os Meus Amigos Estão Mortos",
-  "ano": 2024,
-  "comoCard": "Todos os Meus Amigos Estão Mortos",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1090323.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/283171.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2CAIDGU3CTH"
-  ]
- },
- {
   "titulo": "Tróia",
   "ano": 2004,
   "comoCard": "Tróia",
@@ -7291,19 +6160,6 @@
   ]
  },
  {
-  "titulo": "Trust",
-  "ano": 2025,
-  "comoCard": "Trust",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1479404.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1244953.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_UPTLJQZB91"
-  ]
- },
- {
   "titulo": "Turma da Mônica Jovem: Incertezas",
   "ano": 2025,
   "comoCard": "Turma da Mônica Jovem Incertezas",
@@ -7327,19 +6183,6 @@
   ],
   "ids": [
    "VOD_STU_SC_10OZ1PZS83M"
-  ]
- },
- {
-  "titulo": "Um Grito de Socorro",
-  "ano": 2013,
-  "comoCard": "Um Grito de Socorro",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/193418.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/9759.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_27N3YOLCRFN"
   ]
  },
  {
@@ -7408,6 +6251,19 @@
   ]
  },
  {
+  "titulo": "Velozes & Furiosos 10",
+  "ano": 2023,
+  "comoCard": "Velozes & Furiosos 10",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/385687.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/152027.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_29VPFFCO456"
+  ]
+ },
+ {
   "titulo": "Vicentina Pede Desculpas",
   "ano": 2026,
   "comoCard": "Vicentina Pede Desculpas",
@@ -7418,19 +6274,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1DY8IAZZWM9"
-  ]
- },
- {
-  "titulo": "Vidas à Deriva",
-  "ano": 2023,
-  "comoCard": "Vidas à Deriva",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1030564.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/296404.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_189ETFEZ85"
   ]
  },
  {
@@ -7525,19 +6368,6 @@
   ]
  },
  {
-  "titulo": "Americana",
-  "ano": 2025,
-  "comoCard": "Americana",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1478754.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54481.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2C7Y2SWKNDV"
-  ]
- },
- {
   "titulo": "Batman O Longo Dia das Bruxas - Parte 2",
   "ano": 2021,
   "comoCard": "Batman O Longo Dia das Bruxas - Parte 2",
@@ -7548,19 +6378,6 @@
   ],
   "ids": [
    "VOD_STU_SC_21L952YB90Z"
-  ]
- },
- {
-  "titulo": "Extinção",
-  "ano": 2018,
-  "comoCard": "Extinção",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/515589.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55835.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_FIZGZTB73O"
   ]
  },
  {
@@ -7607,32 +6424,6 @@
   "tmdb": "movie/1516698"
  },
  {
-  "titulo": "Obsessão",
-  "ano": 2026,
-  "comoCard": "Obsessao",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1107551.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307692.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_LSICOVS549"
-  ]
- },
- {
-  "titulo": "Pele",
-  "ano": 2021,
-  "comoCard": "Pele",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/785976.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58028.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1U2KOJLDVL8"
-  ]
- },
- {
   "titulo": "Super Mario Bros. O Filme",
   "ano": 2023,
   "comoCard": "Super Mario Bros.: O Filme",
@@ -7643,32 +6434,6 @@
   ],
   "ids": [
    "VOD_STU_SC_3DAWSQVAAM"
-  ]
- },
- {
-  "titulo": "Tempo",
-  "ano": 2021,
-  "comoCard": "Tempo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/892976.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58721.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_244OIH2WXPD"
-  ]
- },
- {
-  "titulo": "Velozes & Furiosos 10",
-  "ano": 2023,
-  "comoCard": "Velozes & Furiosos 10",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/152027.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59199.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_29VPFFCO456"
   ]
  },
  {
@@ -7697,12 +6462,6 @@
   "tmdb": "movie/592656"
  },
  {
-  "titulo": "Celular Um Grito de Socorro",
-  "comoCard": "Um Grito de Socorro",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/9759"
- },
- {
   "titulo": "D'Artagnan - O 4º Mosqueteiro",
   "ano": 2022,
   "comoCard": "D Artagnan - O 4 Mosqueteiro",
@@ -7726,45 +6485,6 @@
   ],
   "ids": [
    "VOD_STU_SC_153AXRZHI4D"
-  ]
- },
- {
-  "titulo": "Diablo",
-  "ano": 2025,
-  "comoCard": "Diablo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1569260.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3282.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_172408WS7DK"
-  ]
- },
- {
-  "titulo": "Dogman",
-  "ano": 2023,
-  "comoCard": "Dogman",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1187474.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3342.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_78FYFI8D8W"
-  ]
- },
- {
-  "titulo": "Em Busca da Vitória",
-  "ano": 2019,
-  "comoCard": "Em Busca da Vitória",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/30069.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251419.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_VD716TAJTX"
   ]
  },
  {
@@ -7798,35 +6518,10 @@
   "tmdb": "movie/296523"
  },
  {
-  "titulo": "Mantis",
-  "ano": 2025,
-  "comoCard": "Mantis",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1498658.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4854.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1JMOIQC83IR"
-  ]
- },
- {
   "titulo": "MIB Homens de Preto II",
   "comoCard": "MIB Homens de Preto 2",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/608"
- },
- {
-  "titulo": "Na Mira do Perigo",
-  "comoCard": "Na Mira",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/634528"
- },
- {
-  "titulo": "o Bárbaro",
-  "comoCard": "Conan",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/9387"
  },
  {
   "titulo": "O Último Herói",
@@ -7866,12 +6561,6 @@
   "tmdb": "movie/649401"
  },
  {
-  "titulo": "Top Gun Ases indomaveis",
-  "comoCard": "Indomáveis",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/744"
- },
- {
   "titulo": "Torturada Pelo Próprio Pai",
   "comoCard": "Girl In The Basement",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -7897,36 +6586,10 @@
   ]
  },
  {
-  "titulo": "Anastasia",
-  "ano": 1997,
-  "comoCard": "Anastasia",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/55349.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8620.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_X0T1J7LXSG"
-  ]
- },
- {
   "titulo": "Dia e Noite",
   "comoCard": "Bola na Rede",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/40619"
- },
- {
-  "titulo": "Gigantes",
-  "ano": 2024,
-  "comoCard": "Gigantes",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1354124.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9561.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1R4MWUE89WK"
-  ]
  },
  {
   "titulo": "Porco Rosso O Último Herói Romântico",
@@ -7940,7 +6603,7 @@
   "comoCard": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4",
    "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4"
   ],
   "ids": [
@@ -7979,19 +6642,6 @@
   "tmdb": "movie/2690"
  },
  {
-  "titulo": "Junior",
-  "ano": 1994,
-  "comoCard": "Junior",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/307130.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15819.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_18NP5UPG0S5"
-  ]
- },
- {
   "titulo": "Limbo Entre O Ceu E O Inferno",
   "comoCard": "Limbo",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -8002,19 +6652,6 @@
   "comoCard": "Mark, Mary + Some Other People",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/820923"
- },
- {
-  "titulo": "O Último Jogo",
-  "ano": 2021,
-  "comoCard": "O Último Jogo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/848067.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/18127.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1NXWGTZ0J3Q"
-  ]
  },
  {
   "titulo": "Sintonia de Amor",
@@ -8056,10 +6693,10 @@
  {
   "titulo": "A Caminho de Casa",
   "ano": 2019,
-  "comoCard": "A Caminho De Casa",
+  "comoCard": "A Caminho de Casa",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/572851.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153781.mp4",
    "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22280.mp4"
   ],
   "ids": [
@@ -8130,19 +6767,6 @@
   "tmdb": "movie/34750"
  },
  {
-  "titulo": "Desterro",
-  "ano": 2021,
-  "comoCard": "Desterro",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/914601.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25297.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_UVVYDHKZ3T"
-  ]
- },
- {
   "titulo": "Espanglês",
   "comoCard": "Bem Vindo à Selva",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -8195,19 +6819,6 @@
   "comoCard": "El albergue",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/786"
- },
- {
-  "titulo": "Silêncio",
-  "ano": 2016,
-  "comoCard": "Silêncio",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1394314.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31635.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2GJE216QZJJ"
-  ]
  },
  {
   "titulo": "Sobre Meninos e Lobos",
@@ -8337,10 +6948,10 @@
   "tmdb": "movie/649401"
  },
  {
-  "titulo": "Para Sempre Você",
-  "comoCard": "Sempre Você",
+  "titulo": "Oscar Shaw",
+  "comoCard": "Oscar",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/511022"
+  "tmdb": "movie/1601243"
  },
  {
   "titulo": "Rattle & Roll Evil Origins",
@@ -8349,29 +6960,10 @@
   "tmdb": "movie/1510795"
  },
  {
-  "titulo": "Ruídos",
-  "ano": 2025,
-  "comoCard": "Ruídos",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1500337.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99648.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_15H9K1OVXAJ"
-  ]
- },
- {
   "titulo": "Shadow In The Cloud",
   "comoCard": "Uma Sombra na Nuvem",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/675327"
- },
- {
-  "titulo": "The Marksman",
-  "comoCard": "Na Mira",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/634528"
  },
  {
   "titulo": "The Professor",
@@ -8428,19 +7020,6 @@
   "tmdb": "movie/2734"
  },
  {
-  "titulo": "A Vida é Agora",
-  "ano": 2021,
-  "comoCard": "A Vida é Agora",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/711475.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41259.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_78AYBRU855"
-  ]
- },
- {
   "titulo": "As Cores do Amor",
   "ano": 2021,
   "comoCard": "As Cores do Amor",
@@ -8486,19 +7065,6 @@
   ]
  },
  {
-  "titulo": "Monster",
-  "ano": 2023,
-  "comoCard": "Monster",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782829.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44953.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2BRNBYS3J2D"
-  ]
- },
- {
   "titulo": "Noite Interminável",
   "comoCard": "The Chain",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -8539,19 +7105,6 @@
   "comoCard": "The Curse Of Audrey Earnshaw",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/688343"
- },
- {
-  "titulo": "Abandonada",
-  "ano": 2022,
-  "comoCard": "Abandonada",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/398200.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47490.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_10PD7AE7FKZ"
-  ]
  },
  {
   "titulo": "Distúrbio",
@@ -8624,10 +7177,10 @@
  {
   "titulo": "A Caminho De Casa",
   "ano": 2019,
-  "comoCard": "A Caminho De Casa",
+  "comoCard": "A Caminho de Casa",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/572851.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153781.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/508763.mp4"
   ],
   "ids": [
@@ -8856,19 +7409,6 @@
   ]
  },
  {
-  "titulo": "Anastasia",
-  "ano": 1997,
-  "comoCard": "Anastasia",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/55349.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/9444.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_X0T1J7LXSG"
-  ]
- },
- {
   "titulo": "As Aventuras de Tadeo e a Tábua de Esmeralda",
   "ano": 2022,
   "comoCard": "As Aventuras de Tadeo e a Tábua de Esmeralda",
@@ -8914,19 +7454,6 @@
   "tmdb": "movie/39961"
  },
  {
-  "titulo": "Gigantes",
-  "ano": 2024,
-  "comoCard": "Gigantes",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1354124.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/945013.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1R4MWUE89WK"
-  ]
- },
- {
   "titulo": "Guardiões",
   "comoCard": "A Origem dos Guardioes",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -8963,19 +7490,6 @@
   "comoCard": "As Aventuras De Shadybug e Claw Noir",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/1147400"
- },
- {
-  "titulo": "O Legado",
-  "ano": 2020,
-  "comoCard": "O Legado",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/696007.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/1098643.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1C7IVF4M6E7"
-  ]
  },
  {
   "titulo": "O Rei",
@@ -9059,18 +7573,6 @@
   "ids": [
    "VOD_SER_SC_1TJE1Z1NB7E",
    "VOD_SER_SC_1TJE1Z1NB7E_IZJNMP"
-  ]
- },
- {
-  "titulo": "Trillion Game",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/229302",
-   "tv/240125"
-  ],
-  "ids": [
-   "VOD_SER_SC_AUPCQUHEGV",
-   "VOD_SER_SC_AUPCQUHEGV_29X6DV"
   ]
  },
  {
@@ -9167,6 +7669,114 @@
   "ids": [
    "VOD_SER_SC_1EOTQGUZSRS",
    "VOD_SER_SC_1EOTQGUZSRS_2DQAK4"
+  ]
+ },
+ {
+  "titulo": "A Madrasta",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/13093",
+   "tv/326225"
+  ],
+  "ids": [
+   "VOD_SER_SC_J4ZCP5ZWMW",
+   "VOD_SER_SC_J4ZCP5ZWMW_TKI4X6"
+  ]
+ },
+ {
+  "titulo": "A Promessa",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/212907",
+   "tv/252373"
+  ],
+  "ids": [
+   "VOD_SER_SC_1WQ29PCOG61",
+   "VOD_SER_SC_1WQ29PCOG61_G6UVW0"
+  ]
+ },
+ {
+  "titulo": "As Pupilas do Senhor Reitor",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/282232",
+   "tv/282166"
+  ],
+  "ids": [
+   "VOD_SER_SC_11EY6OYW2O4",
+   "VOD_SER_SC_11EY6OYW2O4_AKPVT7"
+  ]
+ },
+ {
+  "titulo": "Chiquititas",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/58566",
+   "tv/19348"
+  ],
+  "ids": [
+   "VOD_SER_SC_1J5IIDH6O7X",
+   "VOD_SER_SC_1J5IIDH6O7X_1N6I7W"
+  ]
+ },
+ {
+  "titulo": "Guerra dos Sexos",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/48892",
+   "tv/45776"
+  ],
+  "ids": [
+   "VOD_SER_SC_1792YYCLYH9",
+   "VOD_SER_SC_1792YYCLYH9_N5I1B8"
+  ]
+ },
+ {
+  "titulo": "Mulheres de Areia",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/5576",
+   "tv/282658"
+  ],
+  "ids": [
+   "VOD_SER_SC_2ESQX2E7QTQ",
+   "VOD_SER_SC_2ESQX2E7QTQ_1I5L1V"
+  ]
+ },
+ {
+  "titulo": "O Profeta",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/46125",
+   "tv/282236"
+  ],
+  "ids": [
+   "VOD_SER_SC_5JAXJBA6QA",
+   "VOD_SER_SC_5JAXJBA6QA_1Z5TRJ"
+  ]
+ },
+ {
+  "titulo": "Rubí - Rubi",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/98387",
+   "tv/12961"
+  ],
+  "ids": [
+   "VOD_SER_SC_2BML5PS9HK9",
+   "VOD_SER_SC_2BML5PS9HK9_LPK1V8"
+  ]
+ },
+ {
+  "titulo": "Sinhá Moça",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/117815",
+   "tv/42915"
+  ],
+  "ids": [
+   "VOD_SER_SC_FKJ8WX4SUT",
+   "VOD_SER_SC_FKJ8WX4SUT_2CR0HG"
   ]
  },
  {
@@ -9326,18 +7936,6 @@
   ]
  },
  {
-  "titulo": "Magnum",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/198178",
-   "tv/734"
-  ],
-  "ids": [
-   "VOD_SER_SC_105JPF0Z43R",
-   "VOD_SER_SC_105JPF0Z43R_2CCUKO"
-  ]
- },
- {
   "titulo": "Mistérios Animais",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -9347,18 +7945,6 @@
   "ids": [
    "VOD_SER_SC_247ICQ2Y7SB",
    "VOD_SER_SC_247ICQ2Y7SB_C5MPRJ"
-  ]
- },
- {
-  "titulo": "Paraíso",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/58142",
-   "tv/282339"
-  ],
-  "ids": [
-   "VOD_SER_SC_29ZKWSONSWU",
-   "VOD_SER_SC_29ZKWSONSWU_1ULWLA"
   ]
  },
  {
@@ -9656,6 +8242,18 @@
   ]
  },
  {
+  "titulo": "O Bem Amado",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/193424",
+   "tv/40817"
+  ],
+  "ids": [
+   "VOD_SER_SC_234ET1WZBBE",
+   "VOD_SER_SC_234ET1WZBBE_1N6XG6"
+  ]
+ },
+ {
   "titulo": "MasterChef+",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -9668,15 +8266,15 @@
   ]
  },
  {
-  "titulo": "COBRA",
+  "titulo": "Os Caca Fantasmas",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/2906",
-   "tv/96567"
+   "tv/272522",
+   "tv/2286"
   ],
   "ids": [
-   "VOD_SER_SC_1KF2VFGQOEU",
-   "VOD_SER_SC_1KF2VFGQOEU_1PW8KE"
+   "VOD_SER_SC_18AZNDO3SKU",
+   "VOD_SER_SC_18AZNDO3SKU_9N7RRM"
   ]
  },
  {
