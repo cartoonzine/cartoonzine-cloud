@@ -16,7 +16,7 @@
  {
   "titulo": "Heroína",
   "ano": 2026,
-  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74339.mp4",
+  "link": "https://nixplay.lat/movie/saimo-vods/221097/121961.mp4",
   "capa": "https://image.tmdb.org/t/p/w342/sLjm1n06TuQnwT0XJp9YcvIMq44.jpg",
   "origem": "Filmes (Studio) · Sidechain",
   "motivo": "mesmo TMDB",
@@ -1593,6 +1593,20 @@
    "titulo": "O Legado do Apocalipse",
    "linkPrincipal": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807110.mp4",
    "capa": "https://image.tmdb.org/t/p/w500/svNNsHrcPqqq4cRfQ0Xs0MyrlOn.jpg"
+  }
+ },
+ {
+  "titulo": "Pretty Guardian Sailor Moon Eternal: O Filme - Parte 1",
+  "ano": 2021,
+  "link": "https://nixplay.lat/movie/saimo-vods/221097/618851.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/9wcMrvKvvwrsJaNtraMUUb7q0yE.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_GW8K7O0M6K",
+   "titulo": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
+   "linkPrincipal": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/9wcMrvKvvwrsJaNtraMUUb7q0yE.jpg"
   }
  },
  {
@@ -7434,6 +7448,20 @@
   }
  },
  {
+  "titulo": "Evangelion 3.0+1.01 A Esperança",
+  "ano": 2021,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9491.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/byBVuczDbbJpOHIkEqJNxTDxr5N.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_IBU4R5BAKJ",
+   "titulo": "Evangelion: 3.0+1.0 A Esperança",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/283566.mp4",
+   "capa": "https://image.tmdb.org/t/p/w500/byBVuczDbbJpOHIkEqJNxTDxr5N.jpg"
+  }
+ },
+ {
   "titulo": "Evangelion Death (True)²",
   "ano": 1998,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9495.mp4",
@@ -7735,10 +7763,10 @@
   "origem": "Filmes (Studio) · Sidechain",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
-   "id": "VOD_STU_SC_1NTOA6HMP9Z",
-   "titulo": "Pretty Guardian Sailor Moon Eternal: O Filme - Parte 1",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/618851.mp4",
-   "capa": "https://image.tmdb.org/t/p/w500/9wcMrvKvvwrsJaNtraMUUb7q0yE.jpg"
+   "id": "VOD_STU_SC_GW8K7O0M6K",
+   "titulo": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
+   "linkPrincipal": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/9wcMrvKvvwrsJaNtraMUUb7q0yE.jpg"
   }
  },
  {
