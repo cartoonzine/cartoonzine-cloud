@@ -1689,19 +1689,6 @@
   ]
  },
  {
-  "titulo": "A Última Ceia",
-  "ano": 2001,
-  "comoCard": "A Última Ceia",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1365.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/295635.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1R2NR7GDZQS"
-  ]
- },
- {
   "titulo": "A Última Chamada",
   "ano": 2020,
   "comoCard": "A Última Chamada",
@@ -3735,7 +3722,20 @@
   "comoCard": "Até o Limite",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/4421.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/979924.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/4421.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_14RAKS9ERD4"
+  ]
+ },
+ {
+  "titulo": "Até o Limite",
+  "ano": 2022,
+  "comoCard": "Até o Limite",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/979924.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154399.mp4"
   ],
   "ids": [
@@ -3925,6 +3925,19 @@
   ]
  },
  {
+  "titulo": "Carrie: A Estranha",
+  "ano": 2013,
+  "comoCard": "Carrie A Estranha",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/133805.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/7340.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_RVPSTTIN8S"
+  ]
+ },
+ {
   "titulo": "Chão",
   "ano": 2019,
   "comoCard": "Chão",
@@ -3964,6 +3977,19 @@
   ]
  },
  {
+  "titulo": "Dinheiro Fácil",
+  "ano": 2023,
+  "comoCard": "Dinheiro Fácil",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/792293.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/239494.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_2ANNIMIBNYQ"
+  ]
+ },
+ {
   "titulo": "Escape Room",
   "ano": 2019,
   "comoCard": "Escape Room",
@@ -3974,6 +4000,19 @@
   ],
   "ids": [
    "VOD_STU_SC_TXXYXOPTH"
+  ]
+ },
+ {
+  "titulo": "Invencível",
+  "ano": 2014,
+  "comoCard": "Invencível",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/227306.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/765897.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1LD0UX6ZYHB"
   ]
  },
  {
@@ -4029,6 +4068,19 @@
   ]
  },
  {
+  "titulo": "O Último Refúgio",
+  "ano": 2024,
+  "comoCard": "O Último Refúgio",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1123278.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1319951.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_26K7G8VS1SE"
+  ]
+ },
+ {
   "titulo": "Os Cavaleiros do Zodíaco - Saint Seiya: O Começo",
   "ano": 2023,
   "comoCard": "Os Cavaleiros do Zodíaco - Saint Seiya: O Começo",
@@ -4078,6 +4130,19 @@
   ],
   "ids": [
    "VOD_STU_SC_1DIVJL6NLMU"
+  ]
+ },
+ {
+  "titulo": "Santuário",
+  "ano": 2023,
+  "comoCard": "Santuário",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1353703.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/870518.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1KR9C2GCI6E"
   ]
  },
  {
@@ -4847,6 +4912,12 @@
   "tmdb": "movie/1278666"
  },
  {
+  "titulo": "40 Acres",
+  "comoCard": "O Último Refúgio",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1319951"
+ },
+ {
   "titulo": "A Última Noite",
   "ano": 2021,
   "comoCard": "A Última Noite",
@@ -5011,19 +5082,6 @@
   "tmdb": "movie/769749"
  },
  {
-  "titulo": "Até o Limite",
-  "ano": 2022,
-  "comoCard": "Até o Limite",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/4421.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43998.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_14RAKS9ERD4"
-  ]
- },
- {
   "titulo": "Caçadores",
   "comoCard": "Ternos Caçadores",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5052,6 +5110,19 @@
   "comoCard": "Pânico 6",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/259072"
+ },
+ {
+  "titulo": "Santuário",
+  "ano": 2023,
+  "comoCard": "Santuário",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1353703.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45952.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1KR9C2GCI6E"
+  ]
  },
  {
   "titulo": "#SemSaída",
