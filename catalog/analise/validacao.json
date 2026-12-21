@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-20T20:57:37.159Z",
+  "geradoEm": "2026-12-21T03:10:20.337Z",
   "modo": "relatorio",
   "aviso": "ok = a nuvem conseguiu abrir o começo do conteúdo a partir de um servidor nos EUA. Não garante que toca em todo aparelho/região.",
   "cicloSuspeito": false,
@@ -34,10 +34,10 @@
     "limiteLinks": 3000
   },
   "links": {
-    "links": 2077,
+    "links": 2146,
     "testados": 0,
     "doCache": 0,
-    "pulados": 2077,
+    "pulados": 2146,
     "ok": 0,
     "falhou": 0,
     "protegido": 0,

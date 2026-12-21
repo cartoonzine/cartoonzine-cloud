@@ -48,6 +48,18 @@
   ]
  },
  {
+  "titulo": "絶愛",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/209219"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_1D0ZWI"
+  ]
+ },
+ {
   "titulo": "隠の王",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -2474,7 +2486,7 @@
   "comoCard": "Almas Gêmeas",
   "motivo": "TMDB diferente",
   "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775317.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/892509.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154015.mp4"
   ],
   "ids": [
@@ -4047,7 +4059,7 @@
   "comoCard": "O Juramento",
   "motivo": "TMDB diferente",
   "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776539.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/530157.mp4",
    "https://nixplay.lat/movie/saimo-vods/221097/346658.mp4"
   ],
   "ids": [
@@ -4060,7 +4072,7 @@
   "comoCard": "O Resgate",
   "motivo": "TMDB diferente",
   "links": [
-   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785674.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/59145.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/246348.mp4"
   ],
   "ids": [
@@ -4078,6 +4090,19 @@
   ],
   "ids": [
    "VOD_STU_SC_26K7G8VS1SE"
+  ]
+ },
+ {
+  "titulo": "Olho por Olho",
+  "ano": 1996,
+  "comoCard": "Olho por Olho",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/17182.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1199869.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_A2ULHWHCFH"
   ]
  },
  {
@@ -4099,7 +4124,7 @@
   "comoCard": "Paranóia",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/8271.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/268853.mp4",
    "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/287561.mp4"
   ],
   "ids": [
@@ -4130,6 +4155,32 @@
   ],
   "ids": [
    "VOD_STU_SC_1DIVJL6NLMU"
+  ]
+ },
+ {
+  "titulo": "Refugio",
+  "ano": 2020,
+  "comoCard": "Refúgio",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1098537.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/99724.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_2DXJK46BE14"
+  ]
+ },
+ {
+  "titulo": "Renegados",
+  "ano": 2012,
+  "comoCard": "Renegados",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/288269.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/44018.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_T6APF24ZPY"
   ]
  },
  {
@@ -4208,19 +4259,6 @@
   ],
   "ids": [
    "VOD_STU_SC_29WMNB458UI"
-  ]
- },
- {
-  "titulo": "Velozes & Furiosos 10",
-  "ano": 2023,
-  "comoCard": "Velozes & Furiosos 10",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/385687.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/152027.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_29VPFFCO456"
   ]
  },
  {
@@ -4352,6 +4390,19 @@
   ],
   "ids": [
    "VOD_STU_SC_3DAWSQVAAM"
+  ]
+ },
+ {
+  "titulo": "Velozes & Furiosos 10",
+  "ano": 2023,
+  "comoCard": "Velozes & Furiosos 10",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/152027.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59199.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_29VPFFCO456"
   ]
  },
  {
@@ -5552,6 +5603,19 @@
   "tmdb": "movie/1147400"
  },
  {
+  "titulo": "O Legado",
+  "ano": 2020,
+  "comoCard": "O Legado",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/696007.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/1098643.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1C7IVF4M6E7"
+  ]
+ },
+ {
   "titulo": "O Rei",
   "comoCard": "O Rei Leão",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5574,6 +5638,18 @@
   "comoCard": "Vida de Inseto",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/9487"
+ },
+ {
+  "titulo": "Alma Gêmea",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/258063",
+   "tv/16120"
+  ],
+  "ids": [
+   "VOD_SER_SC_1RE5MYJD97W",
+   "VOD_SER_SC_1RE5MYJD97W_2C086N"
+  ]
  },
  {
   "titulo": "Fall in You",
@@ -5633,6 +5709,18 @@
   "ids": [
    "VOD_SER_SC_1TJE1Z1NB7E",
    "VOD_SER_SC_1TJE1Z1NB7E_IZJNMP"
+  ]
+ },
+ {
+  "titulo": "Trillion Game",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/229302",
+   "tv/240125"
+  ],
+  "ids": [
+   "VOD_SER_SC_AUPCQUHEGV",
+   "VOD_SER_SC_AUPCQUHEGV_29X6DV"
   ]
  },
  {
@@ -5765,6 +5853,18 @@
   "ids": [
    "VOD_SER_SC_11EY6OYW2O4",
    "VOD_SER_SC_11EY6OYW2O4_AKPVT7"
+  ]
+ },
+ {
+  "titulo": "Café com Aroma de Mulher",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/124124",
+   "tv/16961"
+  ],
+  "ids": [
+   "VOD_SER_SC_YMPE1F0HA0",
+   "VOD_SER_SC_YMPE1F0HA0_IRAF9D"
   ]
  },
  {
@@ -5912,6 +6012,18 @@
   ]
  },
  {
+  "titulo": "Eden",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/129536",
+   "tv/92584"
+  ],
+  "ids": [
+   "VOD_SER_SC_5PGMGFQUJN",
+   "VOD_SER_SC_5PGMGFQUJN_1LGIFN"
+  ]
+ },
+ {
   "titulo": "Forever Love",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5960,6 +6072,18 @@
   ]
  },
  {
+  "titulo": "Magnum",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/198178",
+   "tv/734"
+  ],
+  "ids": [
+   "VOD_SER_SC_105JPF0Z43R",
+   "VOD_SER_SC_105JPF0Z43R_2CCUKO"
+  ]
+ },
+ {
   "titulo": "Mistérios Animais",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5969,6 +6093,18 @@
   "ids": [
    "VOD_SER_SC_247ICQ2Y7SB",
    "VOD_SER_SC_247ICQ2Y7SB_C5MPRJ"
+  ]
+ },
+ {
+  "titulo": "Paraíso",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/58142",
+   "tv/282339"
+  ],
+  "ids": [
+   "VOD_SER_SC_29ZKWSONSWU",
+   "VOD_SER_SC_29ZKWSONSWU_1ULWLA"
   ]
  },
  {
@@ -6242,15 +6378,15 @@
   ]
  },
  {
-  "titulo": "O Bem Amado",
+  "titulo": "Homicidio",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/193424",
-   "tv/40817"
+   "tv/248126",
+   "tv/4464"
   ],
   "ids": [
-   "VOD_SER_SC_234ET1WZBBE",
-   "VOD_SER_SC_234ET1WZBBE_1N6XG6"
+   "VOD_SER_SC_2BK25VEAKL1",
+   "VOD_SER_SC_2BK25VEAKL1_1T1V8Z"
   ]
  },
  {
@@ -6275,6 +6411,18 @@
   "ids": [
    "VOD_SER_SC_18AZNDO3SKU",
    "VOD_SER_SC_18AZNDO3SKU_9N7RRM"
+  ]
+ },
+ {
+  "titulo": "COBRA",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/2906",
+   "tv/96567"
+  ],
+  "ids": [
+   "VOD_SER_SC_1KF2VFGQOEU",
+   "VOD_SER_SC_1KF2VFGQOEU_1PW8KE"
   ]
  },
  {
