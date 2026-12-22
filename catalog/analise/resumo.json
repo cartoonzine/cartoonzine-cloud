@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T13:51:59.008Z",
+  "geradoEm": "2026-12-21T23:57:29.537Z",
   "modo": "desligado",
   "opcoes": {
     "modo": "desligado",
@@ -8,11 +8,11 @@
     "tituloLimpo": true
   },
   "explicacao": "sem filtro de cópias (o mesmo TMDB ainda vira 1 card)",
-  "filmesNasFontes": 32512,
-  "cardsDeFilmesNoApp": 30301,
-  "retirados": 2210,
+  "filmesNasFontes": 32422,
+  "cardsDeFilmesNoApp": 30213,
+  "retirados": 2208,
   "porMotivo": {
-    "mesmo TMDB": 2210
+    "mesmo TMDB": 2208
   },
   "separados": 582,
   "separadosPorMotivo": {
