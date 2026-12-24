@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T04:10:14.124Z",
+  "geradoEm": "2026-12-24T13:00:04.714Z",
   "modo": "desligado",
   "opcoes": {
     "modo": "desligado",
@@ -8,16 +8,16 @@
     "tituloLimpo": true
   },
   "explicacao": "sem filtro de cópias (o mesmo TMDB ainda vira 1 card)",
-  "filmesNasFontes": 32609,
-  "cardsDeFilmesNoApp": 30393,
-  "retirados": 2215,
+  "filmesNasFontes": 32611,
+  "cardsDeFilmesNoApp": 30390,
+  "retirados": 2218,
   "porMotivo": {
-    "mesmo TMDB": 2215
+    "mesmo TMDB": 2218
   },
-  "separados": 577,
+  "separados": 585,
   "separadosPorMotivo": {
-    "série homônima: TMDB diferente": 57,
-    "TMDB diferente": 379,
-    "TMDB achado pelo nome, título e ano não batem": 141
+    "série homônima: TMDB diferente": 68,
+    "TMDB diferente": 374,
+    "TMDB achado pelo nome, título e ano não batem": 143
   }
 }
