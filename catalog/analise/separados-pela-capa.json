@@ -4344,19 +4344,6 @@
   ]
  },
  {
-  "titulo": "Horácio",
-  "ano": 2019,
-  "comoCard": "Horácio",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/253671.mp4",
-   "https://nixplay.lat/movie/saimo-vods/221097/593637.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_19GPBDE0JK7"
-  ]
- },
- {
   "titulo": "Invencível",
   "ano": 2014,
   "comoCard": "Invencível",
@@ -4894,12 +4881,6 @@
   "tmdb": "movie/855"
  },
  {
-  "titulo": "Homem-Aranha",
-  "comoCard": "Homem-Aranha / Homem Aranha",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/557"
- },
- {
   "titulo": "Indiana Jones e os Caçadores da Arca Perdida",
   "comoCard": "Caçadores",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5062,12 +5043,6 @@
   "comoCard": "School Dance - Desventuras Escolares",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/2690"
- },
- {
-  "titulo": "Lilo & Stitch",
-  "comoCard": "Lilo e Stitch",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/552524"
  },
  {
   "titulo": "Limbo Entre O Ceu E O Inferno",
@@ -5487,19 +5462,6 @@
   "comoCard": "Você Nunca Me Encontrará",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/1117321"
- },
- {
-  "titulo": "Horácio",
-  "ano": 2019,
-  "comoCard": "Horácio",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/253671.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38337.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_19GPBDE0JK7"
-  ]
  },
  {
   "titulo": "O Menino no Espelho",

@@ -784,6 +784,20 @@
   }
  },
  {
+  "titulo": "Lilo e Stitch",
+  "ano": 2002,
+  "link": "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/21066.mp4",
+  "capa": "https://image.tmdb.org/t/p/w342/bLQN6DUNYN4NVzSY3Q53JwBRlgV.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_WY9C0P9A14",
+   "titulo": "Lilo & Stitch",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/552524.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/bLQN6DUNYN4NVzSY3Q53JwBRlgV.jpg"
+  }
+ },
+ {
   "titulo": "Livestream from Hell",
   "ano": 2026,
   "link": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801829.mp4",
@@ -5404,6 +5418,20 @@
   }
  },
  {
+  "titulo": "Homem-Aranha",
+  "ano": 2002,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4081.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/RbZQL5hXmydecu82UHw9ZGyytB.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_1FNYCWPLD7W",
+   "titulo": "Homem-Aranha / Homem Aranha",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/557.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/2WIwz0qJpnVAiofTAhrmhbKxuvE.jpg"
+  }
+ },
+ {
   "titulo": "Horizonte Profundo",
   "ano": 2016,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4112.mp4",
@@ -8071,9 +8099,9 @@
   "origem": "Filmes (Studio) · Sidechain",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
-   "id": "VOD_STU_SC_15IRN2R75NM",
-   "titulo": "Lilo e Stitch",
-   "linkPrincipal": "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/21066.mp4",
+   "id": "VOD_STU_SC_WY9C0P9A14",
+   "titulo": "Lilo & Stitch",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/552524.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/bLQN6DUNYN4NVzSY3Q53JwBRlgV.jpg"
   }
  },
