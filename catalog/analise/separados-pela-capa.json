@@ -12,6 +12,78 @@
   ]
  },
  {
+  "titulo": "トランスフォーマー スーパーリンク",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/75911"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_17R0C1"
+  ]
+ },
+ {
+  "titulo": "坂本ですが？",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/65944"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_2AHA5A"
+  ]
+ },
+ {
+  "titulo": "百日成王",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/326844"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_1D78QT"
+  ]
+ },
+ {
+  "titulo": "絶愛",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/209219"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_1D0ZWI"
+  ]
+ },
+ {
+  "titulo": "隠の王",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/10085",
+   "tv/37529"
+  ],
+  "ids": [
+   "LIV_ANI_SC_1UNWBDOU10P",
+   "LIV_ANI_SC_1UNWBDOU10P_2GJOT3"
+  ]
+ },
+ {
+  "titulo": "Hana Kimi",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/254492",
+   "tv/7030"
+  ],
+  "ids": [
+   "LIV_ANI_SC_199AAI48EH3",
+   "LIV_ANI_SC_199AAI48EH3_2GNTVF"
+  ]
+ },
+ {
   "titulo": "a Aranha",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -36,15 +108,16 @@
   ]
  },
  {
-  "titulo": "DuckTales Os Caçadores de Aventuras",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/72350",
-   "tv/720"
+  "titulo": "Aya e a Bruxa",
+  "ano": 2021,
+  "comoCard": "Aya e a Bruxa",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/683127.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154408.mp4"
   ],
   "ids": [
-   "VOD_CRT_SC_LH8P7B6STU",
-   "VOD_CRT_SC_LH8P7B6STU_1F1G8P"
+   "VOD_STU_SC_E8NMGX77OM"
   ]
  },
  {
@@ -347,19 +420,6 @@
   ]
  },
  {
-  "titulo": "A Abelhinha Maya e O Ovo Dourado",
-  "ano": 2021,
-  "comoCard": "A Abelhinha Maya e O Ovo Dourado",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/681260.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153766.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2DR1VT4758K"
-  ]
- },
- {
   "titulo": "A Barraca do Beijo 3",
   "ano": 2021,
   "comoCard": "A Barraca do Beijo 3",
@@ -474,19 +534,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1Z8JWE5BG05"
-  ]
- },
- {
-  "titulo": "A Caminho de Casa",
-  "ano": 2019,
-  "comoCard": "A Caminho De Casa",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/508763.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153781.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_11MA94ATTZP"
   ]
  },
  {
@@ -750,19 +797,6 @@
   ]
  },
  {
-  "titulo": "A Elefanta do Mágico",
-  "ano": 2023,
-  "comoCard": "A Elefanta do Mágico",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/776835.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153814.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1ZB88D0WFK4"
-  ]
- },
- {
   "titulo": "A Escola do Bem e do Mal",
   "ano": 2022,
   "comoCard": "A Escola do Bem e do Mal",
@@ -812,32 +846,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1UAJTPKWVFW"
-  ]
- },
- {
-  "titulo": "A Família Mitchell e a Revolta das Máquinas",
-  "ano": 2021,
-  "comoCard": "A Família Mitchell e a Revolta das Máquinas",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/501929.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153824.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_KR6RXRWWRM"
-  ]
- },
- {
-  "titulo": "A Família Noel",
-  "ano": 2020,
-  "comoCard": "A Família Noel",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/767896.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153821.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_7OIHI0MI3Y"
   ]
  },
  {
@@ -893,32 +901,6 @@
   ]
  },
  {
-  "titulo": "A Fera",
-  "ano": 2022,
-  "comoCard": "A Fera",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/130079.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153829.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_17HO5XSY9TR"
-  ]
- },
- {
-  "titulo": "A Fera do Mar",
-  "ano": 2022,
-  "comoCard": "A Fera do Mar",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/560057.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153831.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_24L181SQ8ZE"
-  ]
- },
- {
   "titulo": "A Filha do Rei",
   "ano": 2022,
   "comoCard": "A Filha do Rei",
@@ -929,19 +911,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1RTI42YUCO3"
-  ]
- },
- {
-  "titulo": "A Fita Cassete",
-  "ano": 2021,
-  "comoCard": "A Fita Cassete",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/292299.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153833.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_22ZCXZ3HTXI"
   ]
  },
  {
@@ -1075,19 +1044,6 @@
   ]
  },
  {
-  "titulo": "A Grande Aventura de Blue na Cidade",
-  "ano": 2022,
-  "comoCard": "A Grande Aventura de Blue na Cidade",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/939210.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153862.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1LRGHQ438XT"
-  ]
- },
- {
   "titulo": "A Guerra do Amanhã",
   "ano": 2021,
   "comoCard": "A Guerra do Amanhã",
@@ -1179,19 +1135,6 @@
   ]
  },
  {
-  "titulo": "A Jogada de Chang",
-  "ano": 2023,
-  "comoCard": "A Jogada de Chang",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/151173.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153848.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1D28Y2EY2K8"
-  ]
- },
- {
   "titulo": "A Jornada de Jhalki",
   "ano": 2019,
   "comoCard": "A Jornada de Jhalki",
@@ -1202,32 +1145,6 @@
   ],
   "ids": [
    "VOD_STU_SC_WEF4YYHJ9W"
-  ]
- },
- {
-  "titulo": "A Jornada de Vivo",
-  "ano": 2021,
-  "comoCard": "A Jornada de Vivo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/449406.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153852.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_H2W0Z210T2"
-  ]
- },
- {
-  "titulo": "A Jornada Mágica de Emily",
-  "ano": 2020,
-  "comoCard": "A Jornada Mágica de Emily",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/734624.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153866.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1W78B7AHIY2"
   ]
  },
  {
@@ -1306,19 +1223,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1N13G1NT9PZ"
-  ]
- },
- {
-  "titulo": "A Liga de Monstros",
-  "ano": 2021,
-  "comoCard": "A Liga de Monstros",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/598331.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153871.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_QM4ALUXUZ3"
   ]
  },
  {
@@ -1718,19 +1622,6 @@
   ]
  },
  {
-  "titulo": "A Princesa Encantada - O Reino da Música",
-  "ano": 2019,
-  "comoCard": "A Princesa Encantada - O Reino da Música",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/605829.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153912.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_14KC27K0HU"
-  ]
- },
- {
   "titulo": "A Profecia do Mal",
   "ano": 2023,
   "comoCard": "A Profecia do Mal",
@@ -1754,19 +1645,6 @@
   ],
   "ids": [
    "VOD_STU_SC_QRMD69HTL3"
-  ]
- },
- {
-  "titulo": "A Sabiá Sabiazinha",
-  "ano": 2021,
-  "comoCard": "A Sabiá Sabiazinha",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/649928.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153919.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_3YVJWPT26B"
   ]
  },
  {
@@ -1962,19 +1840,6 @@
   ],
   "ids": [
    "VOD_STU_SC_RQ9JLFUC54"
-  ]
- },
- {
-  "titulo": "A Ursa Polar",
-  "ano": 2022,
-  "comoCard": "A Ursa Polar",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/927070.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153934.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1BIPQI5ZFEY"
   ]
  },
  {
@@ -2209,19 +2074,6 @@
   ],
   "ids": [
    "VOD_STU_SC_RE5714VP0N"
-  ]
- },
- {
-  "titulo": "Acampamento em Família",
-  "ano": 2022,
-  "comoCard": "Acampamento em Família",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/846528.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153964.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1NZY04MUKXN"
   ]
  },
  {
@@ -2794,19 +2646,6 @@
   ],
   "ids": [
    "VOD_STU_SC_VO8NCBNR59"
-  ]
- },
- {
-  "titulo": "American Underdog: A História de Kurt Warner",
-  "ano": 2021,
-  "comoCard": "American Underdog A História de Kurt Warner",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/673309.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154030.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_24P7J8PBMHJ"
   ]
  },
  {
@@ -3590,32 +3429,6 @@
   ]
  },
  {
-  "titulo": "As Aventuras de Stinky Dog",
-  "ano": 2020,
-  "comoCard": "As aventuras de stinky dog",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/700066.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154119.mp4"
-  ],
-  "ids": [
-   "VOD_CRT_SC_1PSM8K1WFWU"
-  ]
- },
- {
-  "titulo": "As Cores do Amor",
-  "ano": 2021,
-  "comoCard": "As Cores do Amor",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/810223.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154120.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_UFYEJ2GOMM"
-  ]
- },
- {
   "titulo": "As Donas do Pedaço",
   "ano": 2021,
   "comoCard": "As Donas do Pedaço",
@@ -3730,19 +3543,6 @@
   ],
   "ids": [
    "VOD_STU_SC_16AK6BCK6HO"
-  ]
- },
- {
-  "titulo": "As Múmias e o Anel Perdido",
-  "ano": 2023,
-  "comoCard": "As Múmias e o Anel Perdido",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/816904.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154363.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1H2B5CXXTTS"
   ]
  },
  {
@@ -4136,19 +3936,6 @@
   ]
  },
  {
-  "titulo": "Aya e a Bruxa",
-  "ano": 2021,
-  "comoCard": "Aya e a Bruxa",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/683127.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154408.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_E8NMGX77OM"
-  ]
- },
- {
   "titulo": "Azor",
   "ano": 2021,
   "comoCard": "Azor",
@@ -4258,8 +4045,8 @@
   "comoCard": "Chão",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/577024.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/42053.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/42053.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/577024.mp4"
   ],
   "ids": [
    "VOD_STU_SC_1V7L7NCNDOK"
@@ -4354,19 +4141,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1LD0UX6ZYHB"
-  ]
- },
- {
-  "titulo": "Leo",
-  "ano": 2023,
-  "comoCard": "Leo",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1075794.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/173060.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_2AN30Z0EZQ8"
   ]
  },
  {
@@ -4557,8 +4331,8 @@
   "comoCard": "Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/42486.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/42486.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/784500.mp4"
   ],
   "ids": [
    "VOD_STU_SC_GW8K7O0M6K"
@@ -4604,13 +4378,13 @@
   ]
  },
  {
-  "titulo": "Super Mario Bros.: O Filme",
+  "titulo": "Super Mario Bros O Filme",
   "ano": 2023,
-  "comoCard": "Super Mario Bros O Filme",
+  "comoCard": "Super Mario Bros.: O Filme",
   "motivo": "TMDB diferente",
   "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/502356.mp4",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/151595.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/151595.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/502356.mp4"
   ],
   "ids": [
    "VOD_STU_SC_3DAWSQVAAM"
@@ -4695,6 +4469,19 @@
   ]
  },
  {
+  "titulo": "A Fera",
+  "ano": 2022,
+  "comoCard": "A Fera",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153829.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54024.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_17HO5XSY9TR"
+  ]
+ },
+ {
   "titulo": "A Mansão",
   "ano": 2021,
   "comoCard": "A Mansão",
@@ -4708,6 +4495,12 @@
   ]
  },
  {
+  "titulo": "A Última Casa",
+  "comoCard": "A casa",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1284041"
+ },
+ {
   "titulo": "Adão Negro",
   "ano": 2022,
   "comoCard": "Adão Negro",
@@ -4718,19 +4511,6 @@
   ],
   "ids": [
    "VOD_STU_SC_1ZVCNCCL02V"
-  ]
- },
- {
-  "titulo": "Aladdin",
-  "ano": 2019,
-  "comoCard": "Aladdin",
-  "motivo": "TMDB diferente",
-  "links": [
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154002.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54403.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_1DQ9VX82A8L"
   ]
  },
  {
@@ -4794,12 +4574,6 @@
   "tmdb": "movie/776503"
  },
  {
-  "titulo": "O Rei Leão",
-  "comoCard": "O Rei",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/8587"
- },
- {
   "titulo": "O Último Duelo",
   "ano": 2021,
   "comoCard": "O Último Duelo",
@@ -4817,6 +4591,19 @@
   "comoCard": "Nascer",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/1516698"
+ },
+ {
+  "titulo": "Super Mario Bros. O Filme",
+  "ano": 2023,
+  "comoCard": "Super Mario Bros.: O Filme",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/151595.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58680.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_3DAWSQVAAM"
+  ]
  },
  {
   "titulo": "Alvo Numero Um",
@@ -4905,12 +4692,6 @@
   "tmdb": "movie/608"
  },
  {
-  "titulo": "Na Natureza Selvagem",
-  "comoCard": "Selvagem",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/5915"
- },
- {
   "titulo": "O Recepcionista",
   "comoCard": "The Night Clerk",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -4953,10 +4734,17 @@
   "tmdb": "movie/801335"
  },
  {
-  "titulo": "A Origem dos Guardioes",
-  "comoCard": "Guardiões",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/81188"
+  "titulo": "A Sabiá Sabiazinha",
+  "ano": 2021,
+  "comoCard": "A Sabiá Sabiazinha",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153919.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8520.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_3YVJWPT26B"
+  ]
  },
  {
   "titulo": "Agência Secreta de Controle de Magias",
@@ -4972,40 +4760,22 @@
   ]
  },
  {
-  "titulo": "As Aventuras De Shadybug e Claw Noir",
-  "comoCard": "Miraculous World: Paris, As Aventuras De Shadybug e Claw Noir",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/1147400"
- },
- {
   "titulo": "Dia e Noite",
   "comoCard": "Bola na Rede",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/40619"
  },
  {
-  "titulo": "Em Busca do Vale Encantado XIII A União dos Amigos",
-  "comoCard": "Em Busca do Vale Encantado 13",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/39961"
- },
- {
-  "titulo": "Vida de Inseto",
-  "comoCard": "VIDA",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/9487"
- },
- {
-  "titulo": "As Aventuras de Tadeo e a Tábua de Esmeralda",
-  "ano": 2022,
-  "comoCard": "As Aventuras de Tadeo e a Tábua de Esmeralda",
+  "titulo": "Pretty Guardian Sailor Moon Eternal O Filme - Parte 2",
+  "ano": 2021,
+  "comoCard": "Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2",
   "motivo": "TMDB diferente",
   "links": [
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154118.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11926.mp4"
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/42486.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10972.mp4"
   ],
   "ids": [
-   "VOD_STU_SC_S4YGZ25G1X"
+   "VOD_STU_SC_GW8K7O0M6K"
   ]
  },
  {
@@ -5113,6 +4883,19 @@
   ]
  },
  {
+  "titulo": "A Caminho de Casa",
+  "ano": 2019,
+  "comoCard": "A Caminho de Casa",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153781.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22280.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_11MA94ATTZP"
+  ]
+ },
+ {
   "titulo": "A Escolha",
   "ano": 2018,
   "comoCard": "A Escolha",
@@ -5130,6 +4913,32 @@
   "comoCard": "Bunker",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/501624"
+ },
+ {
+  "titulo": "A Última Chamada",
+  "ano": 2020,
+  "comoCard": "A Última Chamada",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777610.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23269.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_FPX52M0QHR"
+  ]
+ },
+ {
+  "titulo": "American Underdog A História de Kurt Warner",
+  "ano": 2021,
+  "comoCard": "American Underdog: A História de Kurt Warner",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154030.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23567.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_24P7J8PBMHJ"
+  ]
  },
  {
   "titulo": "Ataque dos Cães",
@@ -5155,12 +4964,6 @@
   "comoCard": "The Way Back",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/49009"
- },
- {
-  "titulo": "Downton Abbey O Grande Final",
-  "comoCard": "Grand Finale",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/1289936"
  },
  {
   "titulo": "Espanglês",
@@ -5191,12 +4994,6 @@
   "comoCard": "O Celular",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/824"
- },
- {
-  "titulo": "O Jardim Secreto",
-  "comoCard": "The Secret Garden",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/11236"
  },
  {
   "titulo": "O Lobo de Wall Street",
@@ -5337,6 +5134,19 @@
   "tmdb": "movie/2164"
  },
  {
+  "titulo": "A Última Noite",
+  "ano": 2021,
+  "comoCard": "A Última Noite",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/1429.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/252.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_24FP8NM4YO2"
+  ]
+ },
+ {
   "titulo": "¡Casa Bonita Mi Amor!",
   "comoCard": "Casa Amor",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5347,19 +5157,6 @@
   "comoCard": "O Último Refúgio",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/1319951"
- },
- {
-  "titulo": "A Última Noite",
-  "ano": 2021,
-  "comoCard": "A Última Noite",
-  "motivo": "TMDB diferente",
-  "links": [
-   "https://nixplay.lat/movie/saimo-vods/221097/1429.mp4",
-   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300999.mp4"
-  ],
-  "ids": [
-   "VOD_STU_SC_24FP8NM4YO2"
-  ]
  },
  {
   "titulo": "Angel Face",
@@ -5486,6 +5283,19 @@
   "comoCard": "Overcomer",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "movie/527776"
+ },
+ {
+  "titulo": "As Cores do Amor",
+  "ano": 2021,
+  "comoCard": "As Cores do Amor",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154120.mp4",
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41543.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_UFYEJ2GOMM"
+  ]
  },
  {
   "titulo": "Quando Encontrei Você",
@@ -5616,6 +5426,479 @@
   "tmdb": "movie/14784"
  },
  {
+  "titulo": "A Abelhinha Maya e O Ovo Dourado",
+  "ano": 2021,
+  "comoCard": "A Abelhinha Maya e O Ovo Dourado",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37239.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153766.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_2DR1VT4758K"
+  ]
+ },
+ {
+  "titulo": "A Caminho De Casa",
+  "ano": 2019,
+  "comoCard": "A Caminho de Casa",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153781.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/508763.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_11MA94ATTZP"
+  ]
+ },
+ {
+  "titulo": "A Elefanta do Mágico",
+  "ano": 2023,
+  "comoCard": "A Elefanta do Mágico",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8354.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153814.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1ZB88D0WFK4"
+  ]
+ },
+ {
+  "titulo": "A Família Mitchell e a Revolta das Máquinas",
+  "ano": 2021,
+  "comoCard": "A Família Mitchell e a Revolta das Máquinas",
+  "motivo": "TMDB diferente",
+  "links": [
+   "https://nixplay.lat/movie/saimo-vods/221097/501929.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153824.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_KR6RXRWWRM"
+  ]
+ },
+ {
+  "titulo": "A Família Noel",
+  "ano": 2020,
+  "comoCard": "A Família Noel",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33424.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153821.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_7OIHI0MI3Y"
+  ]
+ },
+ {
+  "titulo": "A Fera",
+  "ano": 2022,
+  "comoCard": "A Fera",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153829.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/130079.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_17HO5XSY9TR"
+  ]
+ },
+ {
+  "titulo": "A Fera do Mar",
+  "ano": 2022,
+  "comoCard": "A Fera do Mar",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8400.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153831.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_24L181SQ8ZE"
+  ]
+ },
+ {
+  "titulo": "A Fita Cassete",
+  "ano": 2021,
+  "comoCard": "A Fita Cassete",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54044.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153833.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_22ZCXZ3HTXI"
+  ]
+ },
+ {
+  "titulo": "A Grande Aventura de Blue na Cidade",
+  "ano": 2022,
+  "comoCard": "A Grande Aventura de Blue na Cidade",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53046.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153862.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1LRGHQ438XT"
+  ]
+ },
+ {
+  "titulo": "A Jogada de Chang",
+  "ano": 2023,
+  "comoCard": "A Jogada de Chang",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54125.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153848.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1D28Y2EY2K8"
+  ]
+ },
+ {
+  "titulo": "A Jornada de Vivo",
+  "ano": 2021,
+  "comoCard": "A Jornada de Vivo",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/12551.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153852.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_H2W0Z210T2"
+  ]
+ },
+ {
+  "titulo": "A Jornada Mágica de Emily",
+  "ano": 2020,
+  "comoCard": "A Jornada Mágica de Emily",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33457.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153866.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1W78B7AHIY2"
+  ]
+ },
+ {
+  "titulo": "A Liga de Monstros",
+  "ano": 2021,
+  "comoCard": "A Liga de Monstros",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8454.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153871.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_QM4ALUXUZ3"
+  ]
+ },
+ {
+  "titulo": "A Princesa Encantada - O Reino da Música",
+  "ano": 2019,
+  "comoCard": "A Princesa Encantada - O Reino da Música",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37254.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153912.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_14KC27K0HU"
+  ]
+ },
+ {
+  "titulo": "A Sabiá Sabiazinha",
+  "ano": 2021,
+  "comoCard": "A Sabiá Sabiazinha",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153919.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/649928.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_3YVJWPT26B"
+  ]
+ },
+ {
+  "titulo": "A Ursa Polar",
+  "ano": 2022,
+  "comoCard": "A Ursa Polar",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54316.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153934.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1BIPQI5ZFEY"
+  ]
+ },
+ {
+  "titulo": "Acampamento em Família",
+  "ano": 2022,
+  "comoCard": "Acampamento em Família",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/12858.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153964.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1NZY04MUKXN"
+  ]
+ },
+ {
+  "titulo": "Aladdin",
+  "ano": 2019,
+  "comoCard": "Aladdin",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54403.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154002.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1DQ9VX82A8L"
+  ]
+ },
+ {
+  "titulo": "American Underdog A História de Kurt Warner",
+  "ano": 2021,
+  "comoCard": "American Underdog: A História de Kurt Warner",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154030.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/673309.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_24P7J8PBMHJ"
+  ]
+ },
+ {
+  "titulo": "As Aventuras de Tadeo e a Tábua de Esmeralda",
+  "ano": 2022,
+  "comoCard": "As Aventuras de Tadeo e a Tábua de Esmeralda",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11926.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154118.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_S4YGZ25G1X"
+  ]
+ },
+ {
+  "titulo": "As Cores do Amor",
+  "ano": 2021,
+  "comoCard": "As Cores do Amor",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154120.mp4",
+   "https://nixplay.lat/movie/saimo-vods/221097/810223.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_UFYEJ2GOMM"
+  ]
+ },
+ {
+  "titulo": "As Múmias e o Anel Perdido",
+  "ano": 2023,
+  "comoCard": "As Múmias e o Anel Perdido",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8755.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/154363.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_1H2B5CXXTTS"
+  ]
+ },
+ {
+  "titulo": "Em Busca do Vale Encantado 13",
+  "comoCard": "Em Busca do Vale Encantado XIII A União dos Amigos",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/39961"
+ },
+ {
+  "titulo": "Guardiões",
+  "comoCard": "A Origem dos Guardioes",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/81188"
+ },
+ {
+  "titulo": "Leo",
+  "ano": 2023,
+  "comoCard": "Leo",
+  "motivo": "TMDB diferente",
+  "links": [
+   "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9854.mp4",
+   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/173060.mp4"
+  ],
+  "ids": [
+   "VOD_STU_SC_2AN30Z0EZQ8"
+  ]
+ },
+ {
+  "titulo": "Miraculous World: Paris, As Aventuras De Shadybug e Claw Noir",
+  "comoCard": "As Aventuras De Shadybug e Claw Noir",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/1147400"
+ },
+ {
+  "titulo": "O Rei",
+  "comoCard": "O Rei Leão",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/8587"
+ },
+ {
+  "titulo": "Selvagem",
+  "comoCard": "Na Natureza Selvagem",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/5915"
+ },
+ {
+  "titulo": "The Secret Garden",
+  "comoCard": "O Jardim Secreto",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/11236"
+ },
+ {
+  "titulo": "VIDA",
+  "comoCard": "Vida de Inseto",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "movie/9487"
+ },
+ {
+  "titulo": "Alma Gêmea",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/258063",
+   "tv/16120"
+  ],
+  "ids": [
+   "VOD_SER_SC_1RE5MYJD97W",
+   "VOD_SER_SC_1RE5MYJD97W_2C086N"
+  ]
+ },
+ {
+  "titulo": "Felicidade",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/135340",
+   "tv/88070"
+  ],
+  "ids": [
+   "VOD_SER_SC_1NKULFN9KWW",
+   "VOD_SER_SC_1NKULFN9KWW_16EEJX"
+  ]
+ },
+ {
+  "titulo": "My Boss",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/234147",
+   "tv/315165"
+  ],
+  "ids": [
+   "VOD_SER_SC_ITK6XARSAR",
+   "VOD_SER_SC_ITK6XARSAR_QCSQFO"
+  ]
+ },
+ {
+  "titulo": "O Sucessor",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/297263",
+   "tv/82516"
+  ],
+  "ids": [
+   "VOD_SER_SC_18CAVP3VU72",
+   "VOD_SER_SC_18CAVP3VU72_1QQ3PI"
+  ]
+ },
+ {
+  "titulo": "The Missing Piece",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/317308",
+   "tv/327005"
+  ],
+  "ids": [
+   "VOD_SER_SC_1TJE1Z1NB7E",
+   "VOD_SER_SC_1TJE1Z1NB7E_IZJNMP"
+  ]
+ },
+ {
+  "titulo": "Yu Yu Hakusho",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/121659",
+   "tv/30669"
+  ],
+  "ids": [
+   "VOD_SER_SC_2FADQSBNU7Z",
+   "VOD_SER_SC_2FADQSBNU7Z_1X7TS1"
+  ]
+ },
+ {
+  "titulo": "가족관계증명서",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/312583",
+   "tv/320406"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_2FNDAR"
+  ]
+ },
+ {
+  "titulo": "エイジハラスメント",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/312583",
+   "tv/67363"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_1N66E5"
+  ]
+ },
+ {
+  "titulo": "隐身的名字",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/312583",
+   "tv/270857"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_1CLR98"
+  ]
+ },
+ {
+  "titulo": "颜不由心",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/312583",
+   "tv/316675"
+  ],
+  "ids": [
+   "VOD_SER_SC_1UNWBDOU10P",
+   "VOD_SER_SC_1UNWBDOU10P_117IVC"
+  ]
+ },
+ {
+  "titulo": "Arnold",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/2410",
+   "tv/226135"
+  ],
+  "ids": [
+   "VOD_SER_SC_U8JDN0TDOJ",
+   "VOD_SER_SC_U8JDN0TDOJ_1NGZ3X"
+  ]
+ },
+ {
   "titulo": "Monster High",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5625,18 +5908,6 @@
   "ids": [
    "VOD_SER_SC_1EOTQGUZSRS",
    "VOD_SER_SC_1EOTQGUZSRS_2DQAK4"
-  ]
- },
- {
-  "titulo": "3%",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/68467",
-   "tv/71922"
-  ],
-  "ids": [
-   "VOD_SER_SC_17NMS8LJ9C",
-   "VOD_SER_SC_17NMS8LJ9C_ECM064"
   ]
  },
  {
@@ -5652,18 +5923,6 @@
   ]
  },
  {
-  "titulo": "A Princesa Guerreira",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/4616",
-   "tv/136506"
-  ],
-  "ids": [
-   "VOD_SER_SC_4D7JKWSQTQ",
-   "VOD_SER_SC_4D7JKWSQTQ_20R60G"
-  ]
- },
- {
   "titulo": "A Promessa",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5673,6 +5932,90 @@
   "ids": [
    "VOD_SER_SC_1WQ29PCOG61",
    "VOD_SER_SC_1WQ29PCOG61_G6UVW0"
+  ]
+ },
+ {
+  "titulo": "As Pupilas do Senhor Reitor",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/282232",
+   "tv/282166"
+  ],
+  "ids": [
+   "VOD_SER_SC_11EY6OYW2O4",
+   "VOD_SER_SC_11EY6OYW2O4_AKPVT7"
+  ]
+ },
+ {
+  "titulo": "Chiquititas",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/58566",
+   "tv/19348"
+  ],
+  "ids": [
+   "VOD_SER_SC_1J5IIDH6O7X",
+   "VOD_SER_SC_1J5IIDH6O7X_1N6I7W"
+  ]
+ },
+ {
+  "titulo": "Guerra dos Sexos",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/48892",
+   "tv/45776"
+  ],
+  "ids": [
+   "VOD_SER_SC_1792YYCLYH9",
+   "VOD_SER_SC_1792YYCLYH9_N5I1B8"
+  ]
+ },
+ {
+  "titulo": "Mulheres de Areia",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/5576",
+   "tv/282658"
+  ],
+  "ids": [
+   "VOD_SER_SC_2ESQX2E7QTQ",
+   "VOD_SER_SC_2ESQX2E7QTQ_1I5L1V"
+  ]
+ },
+ {
+  "titulo": "O Profeta",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/46125",
+   "tv/282236"
+  ],
+  "ids": [
+   "VOD_SER_SC_5JAXJBA6QA",
+   "VOD_SER_SC_5JAXJBA6QA_1Z5TRJ"
+  ]
+ },
+ {
+  "titulo": "Sinhá Moça",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/117815",
+   "tv/42915"
+  ],
+  "ids": [
+   "VOD_SER_SC_FKJ8WX4SUT",
+   "VOD_SER_SC_FKJ8WX4SUT_2CR0HG"
+  ]
+ },
+ {
+  "titulo": "A Princesa Guerreira",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/4616",
+   "tv/136506"
+  ],
+  "ids": [
+   "VOD_SER_SC_4D7JKWSQTQ",
+   "VOD_SER_SC_4D7JKWSQTQ_20R60G"
   ]
  },
  {
@@ -5700,42 +6043,6 @@
   ]
  },
  {
-  "titulo": "Alma Gêmea",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/258063",
-   "tv/16120"
-  ],
-  "ids": [
-   "VOD_SER_SC_1RE5MYJD97W",
-   "VOD_SER_SC_1RE5MYJD97W_2C086N"
-  ]
- },
- {
-  "titulo": "Arnold",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/2410",
-   "tv/226135"
-  ],
-  "ids": [
-   "VOD_SER_SC_U8JDN0TDOJ",
-   "VOD_SER_SC_U8JDN0TDOJ_1NGZ3X"
-  ]
- },
- {
-  "titulo": "As Pupilas do Senhor Reitor",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/282232",
-   "tv/282166"
-  ],
-  "ids": [
-   "VOD_SER_SC_11EY6OYW2O4",
-   "VOD_SER_SC_11EY6OYW2O4_AKPVT7"
-  ]
- },
- {
   "titulo": "Bang Bang",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5745,18 +6052,6 @@
   "ids": [
    "VOD_SER_SC_HHMZOJ7L6Q",
    "VOD_SER_SC_HHMZOJ7L6Q_1U677K"
-  ]
- },
- {
-  "titulo": "Chiquititas",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/58566",
-   "tv/19348"
-  ],
-  "ids": [
-   "VOD_SER_SC_1J5IIDH6O7X",
-   "VOD_SER_SC_1J5IIDH6O7X_1N6I7W"
   ]
  },
  {
@@ -5781,18 +6076,6 @@
   "ids": [
    "VOD_SER_SC_1CD2O1WL9WG",
    "VOD_SER_SC_1CD2O1WL9WG_20XR83"
-  ]
- },
- {
-  "titulo": "Felicidade",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/135340",
-   "tv/88070"
-  ],
-  "ids": [
-   "VOD_SER_SC_1NKULFN9KWW",
-   "VOD_SER_SC_1NKULFN9KWW_16EEJX"
   ]
  },
  {
@@ -5832,18 +6115,6 @@
   ]
  },
  {
-  "titulo": "Guerra dos Sexos",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/48892",
-   "tv/45776"
-  ],
-  "ids": [
-   "VOD_SER_SC_1792YYCLYH9",
-   "VOD_SER_SC_1792YYCLYH9_N5I1B8"
-  ]
- },
- {
   "titulo": "Mistérios Animais",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5856,78 +6127,6 @@
   ]
  },
  {
-  "titulo": "Mulheres de Areia",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/5576",
-   "tv/282658"
-  ],
-  "ids": [
-   "VOD_SER_SC_2ESQX2E7QTQ",
-   "VOD_SER_SC_2ESQX2E7QTQ_1I5L1V"
-  ]
- },
- {
-  "titulo": "My Boss",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/234147",
-   "tv/315165"
-  ],
-  "ids": [
-   "VOD_SER_SC_ITK6XARSAR",
-   "VOD_SER_SC_ITK6XARSAR_QCSQFO"
-  ]
- },
- {
-  "titulo": "My Love",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/62565",
-   "tv/327593"
-  ],
-  "ids": [
-   "VOD_SER_SC_13IAFMS8GOP",
-   "VOD_SER_SC_13IAFMS8GOP_1U2H8J"
-  ]
- },
- {
-  "titulo": "O Profeta",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/46125",
-   "tv/282236"
-  ],
-  "ids": [
-   "VOD_SER_SC_5JAXJBA6QA",
-   "VOD_SER_SC_5JAXJBA6QA_1Z5TRJ"
-  ]
- },
- {
-  "titulo": "O Sucessor",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/297263",
-   "tv/82516"
-  ],
-  "ids": [
-   "VOD_SER_SC_18CAVP3VU72",
-   "VOD_SER_SC_18CAVP3VU72_1QQ3PI"
-  ]
- },
- {
-  "titulo": "Primavera Azul",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/62602",
-   "tv/319600"
-  ],
-  "ids": [
-   "VOD_SER_SC_1WI5P5CYR10",
-   "VOD_SER_SC_1WI5P5CYR10_1SO4DC"
-  ]
- },
- {
   "titulo": "Pure",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5937,18 +6136,6 @@
   "ids": [
    "VOD_SER_SC_NFD54MUO7M",
    "VOD_SER_SC_NFD54MUO7M_APOCTX"
-  ]
- },
- {
-  "titulo": "Ragnarok",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/45615",
-   "tv/91557"
-  ],
-  "ids": [
-   "VOD_SER_SC_2EOUICXSVNB",
-   "VOD_SER_SC_2EOUICXSVNB_2A65OJ"
   ]
  },
  {
@@ -5976,18 +6163,6 @@
   ]
  },
  {
-  "titulo": "Sinhá Moça",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/117815",
-   "tv/42915"
-  ],
-  "ids": [
-   "VOD_SER_SC_FKJ8WX4SUT",
-   "VOD_SER_SC_FKJ8WX4SUT_2CR0HG"
-  ]
- },
- {
   "titulo": "Taken",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -5997,42 +6172,6 @@
   "ids": [
    "VOD_SER_SC_2E7P2B57RSO",
    "VOD_SER_SC_2E7P2B57RSO_XNVEE2"
-  ]
- },
- {
-  "titulo": "Teletubbies",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/200900",
-   "tv/1682"
-  ],
-  "ids": [
-   "VOD_SER_SC_1URDBQXQP58",
-   "VOD_SER_SC_1URDBQXQP58_2E6LLE"
-  ]
- },
- {
-  "titulo": "The Fire",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/156688",
-   "tv/285992"
-  ],
-  "ids": [
-   "VOD_SER_SC_24UQI0SE3VZ",
-   "VOD_SER_SC_24UQI0SE3VZ_2BDLMJ"
-  ]
- },
- {
-  "titulo": "The Missing Piece",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/317308",
-   "tv/327005"
-  ],
-  "ids": [
-   "VOD_SER_SC_1TJE1Z1NB7E",
-   "VOD_SER_SC_1TJE1Z1NB7E_IZJNMP"
   ]
  },
  {
@@ -6060,18 +6199,6 @@
   ]
  },
  {
-  "titulo": "Yu Yu Hakusho",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/121659",
-   "tv/30669"
-  ],
-  "ids": [
-   "VOD_SER_SC_2FADQSBNU7Z",
-   "VOD_SER_SC_2FADQSBNU7Z_1X7TS1"
-  ]
- },
- {
   "titulo": "Zero",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -6081,18 +6208,6 @@
   "ids": [
    "VOD_SER_SC_8X15KC3R77",
    "VOD_SER_SC_8X15KC3R77_29B6II"
-  ]
- },
- {
-  "titulo": "가족관계증명서",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/320406"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_2FNDAR"
   ]
  },
  {
@@ -6108,54 +6223,6 @@
   ]
  },
  {
-  "titulo": "イナズマイレブンGO",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/45140",
-   "tv/274705"
-  ],
-  "ids": [
-   "VOD_SER_SC_16CUMA24CRZ",
-   "VOD_SER_SC_16CUMA24CRZ_16R86H"
-  ]
- },
- {
-  "titulo": "エイジハラスメント",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/67363"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_1N66E5"
-  ]
- },
- {
-  "titulo": "トランスフォーマー ギャラクシーフォース",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/10085"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_1QWK30"
-  ]
- },
- {
-  "titulo": "トランスフォーマー スーパーリンク",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/75911"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_17R0C1"
-  ]
- },
- {
   "titulo": "兰香如故·花胜秋宴",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -6165,90 +6232,6 @@
   "ids": [
    "VOD_SER_SC_1UNWBDOU10P",
    "VOD_SER_SC_1UNWBDOU10P_1L8Y30"
-  ]
- },
- {
-  "titulo": "坂本ですが？",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/65944"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_2AHA5A"
-  ]
- },
- {
-  "titulo": "無敵超人ザンボット3",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/68467",
-   "tv/45095"
-  ],
-  "ids": [
-   "VOD_SER_SC_17NMS8LJ9C",
-   "VOD_SER_SC_17NMS8LJ9C_14D8SR"
-  ]
- },
- {
-  "titulo": "百日成王",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/326844"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_1D78QT"
-  ]
- },
- {
-  "titulo": "絶愛",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/209219"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_1D0ZWI"
-  ]
- },
- {
-  "titulo": "隐身的名字",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/270857"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_1CLR98"
-  ]
- },
- {
-  "titulo": "隠の王",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/37529"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_2GJOT3"
-  ]
- },
- {
-  "titulo": "颜不由心",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/312583",
-   "tv/316675"
-  ],
-  "ids": [
-   "VOD_SER_SC_1UNWBDOU10P",
-   "VOD_SER_SC_1UNWBDOU10P_117IVC"
   ]
  },
  {
@@ -6390,18 +6373,6 @@
   ]
  },
  {
-  "titulo": "Go",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/45140",
-   "tv/62569"
-  ],
-  "ids": [
-   "VOD_SER_SC_16CUMA24CRZ",
-   "VOD_SER_SC_16CUMA24CRZ_FFBFDF"
-  ]
- },
- {
   "titulo": "Heartbreak High Onde Tudo Acontece",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -6423,18 +6394,6 @@
   "ids": [
    "VOD_SER_SC_2BK25VEAKL1",
    "VOD_SER_SC_2BK25VEAKL1_1T1V8Z"
-  ]
- },
- {
-  "titulo": "PJ Masks Herois de Pijama",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/224022",
-   "tv/65417"
-  ],
-  "ids": [
-   "VOD_SER_SC_EXP9BHKMU1",
-   "VOD_SER_SC_EXP9BHKMU1_6YG8GS"
   ]
  },
  {
