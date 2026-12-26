@@ -179,7 +179,7 @@
       "nome": "TVzine - Canais (Saimo)",
       "tipo": "tvzine_worker",
       "prefixoId": "TV",
-      "url": "https://raw.githubusercontent.com/cartoonzine/sm-scraper-bridge/refs/heads/main/listas/canais_sm.json"
+      "url": ""
     },
     {
       "nome": "TVzine - Canais",
