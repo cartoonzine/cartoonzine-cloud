@@ -1,89 +1,5 @@
 [
  {
-  "titulo": "Orange",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/66958",
-   "tv/1424"
-  ],
-  "ids": [
-   "LIV_ANI_SC_25PDF4XNW91",
-   "LIV_ANI_SC_25PDF4XNW91_2BN374"
-  ]
- },
- {
-  "titulo": "トランスフォーマー スーパーリンク",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/10085",
-   "tv/75911"
-  ],
-  "ids": [
-   "LIV_ANI_SC_1UNWBDOU10P",
-   "LIV_ANI_SC_1UNWBDOU10P_17R0C1"
-  ]
- },
- {
-  "titulo": "坂本ですが？",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/10085",
-   "tv/65944"
-  ],
-  "ids": [
-   "LIV_ANI_SC_1UNWBDOU10P",
-   "LIV_ANI_SC_1UNWBDOU10P_2AHA5A"
-  ]
- },
- {
-  "titulo": "百日成王",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/10085",
-   "tv/326844"
-  ],
-  "ids": [
-   "LIV_ANI_SC_1UNWBDOU10P",
-   "LIV_ANI_SC_1UNWBDOU10P_1D78QT"
-  ]
- },
- {
-  "titulo": "絶愛",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/10085",
-   "tv/209219"
-  ],
-  "ids": [
-   "LIV_ANI_SC_1UNWBDOU10P",
-   "LIV_ANI_SC_1UNWBDOU10P_1D0ZWI"
-  ]
- },
- {
-  "titulo": "隠の王",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/10085",
-   "tv/37529"
-  ],
-  "ids": [
-   "LIV_ANI_SC_1UNWBDOU10P",
-   "LIV_ANI_SC_1UNWBDOU10P_2GJOT3"
-  ]
- },
- {
-  "titulo": "Hana Kimi",
-  "motivo": "série homônima: TMDB diferente",
-  "tmdb": [
-   "tv/254492",
-   "tv/7030"
-  ],
-  "ids": [
-   "LIV_ANI_SC_199AAI48EH3",
-   "LIV_ANI_SC_199AAI48EH3_2GNTVF"
-  ]
- },
- {
   "titulo": "a Aranha",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
@@ -4047,19 +3963,6 @@
   ]
  },
  {
-  "titulo": "Com Amor, Ted Bundy",
-  "ano": 2026,
-  "comoCard": "Com Amor, Ted Bundy",
-  "motivo": "TMDB diferente",
-  "links": [
-   "magnet:?xt=urn:btih:obys7rm77m5i7rrbs3np6c2m6rmcamfj&dn=ComAmorTedBundy.2026.1080p.WEB-DL.x264.DUAL.2.0&tr=udptracker.opentrackr.org1337announce",
-   "http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/310004.mp4"
-  ],
-  "ids": [
-   "VOD_TOR_21E1BE7JKAL"
-  ]
- },
- {
   "titulo": "D'Artagnan - O 4º Mosqueteiro",
   "ano": 2022,
   "comoCard": "D Artagnan - O 4 Mosqueteiro",
@@ -5251,12 +5154,6 @@
   "tmdb": "movie/673159"
  },
  {
-  "titulo": "No.1 Sentai Gozyuger vs. Boonboomger",
-  "comoCard": "No 1 Sentai Gozyuger",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/1613789"
- },
- {
   "titulo": "Oscar Shaw",
   "comoCard": "Oscar",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5847,12 +5744,6 @@
   "tmdb": "tv/61859"
  },
  {
-  "titulo": "Agente 86",
-  "comoCard": "86",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/4455"
- },
- {
   "titulo": "Largados Pelados e Congelados",
   "comoCard": "Largados e Pelados A Tribo",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -6303,172 +6194,112 @@
   "tmdb": "tv/14424"
  },
  {
-  "titulo": "Mulheres de Areia",
+  "titulo": "A Princesa Guerreira",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/5576",
-   "tv/282658"
+   "tv/4616",
+   "tv/136506"
   ],
   "ids": [
-   "VOD_SER_SC_2ESQX2E7QTQ",
-   "VOD_SER_SC_2ESQX2E7QTQ_1I5L1V"
+   "VOD_SER_SC_4D7JKWSQTQ",
+   "VOD_SER_SC_4D7JKWSQTQ_20R60G"
   ]
  },
  {
-  "titulo": "O Profeta",
+  "titulo": "A Vida dos Santos",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/46125",
-   "tv/282236"
+   "tv/103731",
+   "tv/312919"
   ],
   "ids": [
-   "VOD_SER_SC_5JAXJBA6QA",
-   "VOD_SER_SC_5JAXJBA6QA_1Z5TRJ"
+   "VOD_SER_SC_8100VNQL50",
+   "VOD_SER_SC_8100VNQL50_ET86OE"
   ]
  },
  {
-  "titulo": "Sinhá Moça",
+  "titulo": "Além da Imaginação",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/117815",
-   "tv/42915"
+   "tv/16399",
+   "tv/6357"
   ],
   "ids": [
-   "VOD_SER_SC_FKJ8WX4SUT",
-   "VOD_SER_SC_FKJ8WX4SUT_2CR0HG"
+   "VOD_SER_SC_1K80XNUXWK2",
+   "VOD_SER_SC_1K80XNUXWK2_1SFC59"
   ]
  },
  {
-  "titulo": "100 Days Wild",
-  "comoCard": "Desafio Selvagem 100 Dias no Alasca",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/109476"
+  "titulo": "Bang Bang",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/1418",
+   "tv/28577"
+  ],
+  "ids": [
+   "VOD_SER_SC_HHMZOJ7L6Q",
+   "VOD_SER_SC_HHMZOJ7L6Q_1U677K"
+  ]
  },
  {
-  "titulo": "A Guerra do Vietnã",
-  "comoCard": "Ponto de Virada A Guerra do Vietna",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/286788"
+  "titulo": "Dilema",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/258640",
+   "tv/81940"
+  ],
+  "ids": [
+   "VOD_SER_SC_208SZ46RMPU",
+   "VOD_SER_SC_208SZ46RMPU_NVTOSA"
+  ]
  },
  {
-  "titulo": "Aquaman King of Atlantis",
-  "comoCard": "Aquaman Rei de Atlântida",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/98137"
+  "titulo": "Doctor Who",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/239770",
+   "tv/57243"
+  ],
+  "ids": [
+   "VOD_SER_SC_1CD2O1WL9WG",
+   "VOD_SER_SC_1CD2O1WL9WG_20XR83"
+  ]
  },
  {
-  "titulo": "Brasil",
-  "comoCard": "Avenida Brasil",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/45815"
+  "titulo": "Forever",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/81317",
+   "tv/60726"
+  ],
+  "ids": [
+   "VOD_SER_SC_1BGQ7E4EKYE",
+   "VOD_SER_SC_1BGQ7E4EKYE_1AY4FQ"
+  ]
  },
  {
-  "titulo": "Brave New World",
-  "comoCard": "Admirável Mundo Novo",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/93289"
+  "titulo": "Fúria",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/287238",
+   "tv/280880"
+  ],
+  "ids": [
+   "VOD_SER_SC_YJ8FKM3LNK",
+   "VOD_SER_SC_YJ8FKM3LNK_12MWK9"
+  ]
  },
  {
-  "titulo": "Casos Bizarros",
-  "comoCard": "Sala de Emergencia Casos Bizarros",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/157851"
- },
- {
-  "titulo": "Justified",
-  "comoCard": "Justificado",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/1436"
- },
- {
-  "titulo": "Lobo Adolescente",
-  "comoCard": "Teen Wolf",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/34524"
- },
- {
-  "titulo": "MasterChef+",
-  "comoCard": "Masterchef EUA",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/40290"
- },
- {
-  "titulo": "Medium",
-  "comoCard": "A Paranormal",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/36"
- },
- {
-  "titulo": "Normal",
-  "comoCard": "Normal People",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/89905"
- },
- {
-  "titulo": "O Segredo do Rancho Skinwalker",
-  "comoCard": "O Rancho",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/101359"
- },
- {
-  "titulo": "Os",
-  "comoCard": "Os Simpsons",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/456"
- },
- {
-  "titulo": "Por Que Voce E Assim",
-  "comoCard": "Por Que Voce",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/118945"
- },
- {
-  "titulo": "Scream",
-  "comoCard": "Scream Queens",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/62046"
- },
- {
-  "titulo": "Taken",
-  "comoCard": "Busca Implacável",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/68006"
- },
- {
-  "titulo": "The Closer",
-  "comoCard": "Divisão Criminal",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/1450"
- },
- {
-  "titulo": "The L Word Geração Q",
-  "comoCard": "The L Word Generation Q",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/89630"
- },
- {
-  "titulo": "The Loud House",
-  "comoCard": "The House",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/68073"
- },
- {
-  "titulo": "You Me Her",
-  "comoCard": "Eu Tu E Ela",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/66008"
- },
- {
-  "titulo": "MacGyver - Profissão Perigo",
-  "comoCard": "MacGyver",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/2875"
- },
- {
-  "titulo": "Páginas da Vida - Páginas da Vida",
-  "comoCard": "Paginas da Vida",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/42789"
+  "titulo": "Goosebumps",
+  "motivo": "série homônima: TMDB diferente",
+  "tmdb": [
+   "tv/157004",
+   "tv/5835"
+  ],
+  "ids": [
+   "VOD_SER_SC_SE6SQZ0ALJ",
+   "VOD_SER_SC_SE6SQZ0ALJ_270X87"
+  ]
  },
  {
   "titulo": "Mistérios Animais",
@@ -6591,141 +6422,27 @@
   ]
  },
  {
-  "titulo": "4X4 Sob Medida S01E02",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E03",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E04",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E05",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E06",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E07",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E08",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E09",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S01E10",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E01",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E02",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E03",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E04",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E05",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E06",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E07",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E08",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E09",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "4X4 Sob Medida S02E10",
-  "comoCard": "4X4 Sob Medida S01E01",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/209303"
- },
- {
-  "titulo": "Operacao Fronteira Estados Unidos",
+  "titulo": "Heartbreak High Onde Tudo Acontece",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/255519",
-   "tv/227144"
+   "tv/158154",
+   "tv/12998"
   ],
   "ids": [
-   "VOD_SER_SC_VXQO1OWJ9U",
-   "VOD_SER_SC_VXQO1OWJ9U_1UZ4B1"
+   "VOD_SER_SC_1VHB11GNB1U",
+   "VOD_SER_SC_1VHB11GNB1U_5Q4ATS"
   ]
  },
  {
-  "titulo": "Veterinarios do Texas",
+  "titulo": "Homicidio",
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
-   "tv/241630",
-   "tv/66669"
+   "tv/248126",
+   "tv/4464"
   ],
   "ids": [
-   "VOD_SER_SC_9SDH2PPXUG",
-   "VOD_SER_SC_9SDH2PPXUG_29WZWG"
+   "VOD_SER_SC_2BK25VEAKL1",
+   "VOD_SER_SC_2BK25VEAKL1_1T1V8Z"
   ]
  },
  {
@@ -6787,12 +6504,6 @@
    "VOD_SER_SC_XVMSZFBRCC",
    "VOD_SER_SC_XVMSZFBRCC_1F3N04"
   ]
- },
- {
-  "titulo": "Alta Fidelidade",
-  "comoCard": "High Fidelity",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/96734"
  },
  {
   "titulo": "Candy Uma História de Paixão e Crime",
