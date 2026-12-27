@@ -6804,20 +6804,6 @@
   }
  },
  {
-  "titulo": "Quem é Essa",
-  "ano": 2024,
-  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19052.mp4",
-  "capa": "https://image.tmdb.org/t/p/w500/bLXnFlXzMsMOZMvLMzl9k5YtNM1.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_1WN2FME0E7T",
-   "titulo": "Quem é Essa",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1235913.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/bLXnFlXzMsMOZMvLMzl9k5YtNM1.jpg"
-  }
- },
- {
   "titulo": "Quero-te Tanto!",
   "ano": 2019,
   "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19099.mp4",
@@ -23832,7 +23818,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/227.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/i3jbmcy0tpJHRr1S6ZZwYvXdbUr.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_15T0OE4OX53",
@@ -23846,7 +23832,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/617.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/yd4fsf0d91UbPlEjTE0cCUuwQ5Z.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_VV6MBX63JB",
@@ -23860,7 +23846,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/784.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/r0jN6nED1OfEVDrSuOI2B0kW6z9.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_2DXQS8YVB2V",
@@ -23874,7 +23860,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/1334.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/sKaZoPFqxWYhUJf1u9OaHXwQkK.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_YFLZN86FWC",
@@ -23888,7 +23874,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8497.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/15yxaoXDWKinS5M1ksRFpkUSTms.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1VNKCB2YZVN",
@@ -23902,7 +23888,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8500.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/vS70MWKvCb6bT9kYj8OTmumcsWq.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1Y84CB0M2W9",
@@ -23916,7 +23902,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8510.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/erj7cX8aa1jndO9HlmoyRcJNLQL.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1OAGKM9IFZ7",
@@ -23930,7 +23916,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8535.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/7JvbZKJSHUYfgWDEQeFXY79OsEk.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1P7N8QDCT25",
@@ -23944,7 +23930,7 @@
   "ano": 2021,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8589.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/AfpVPdrdEKci7xOCAmH0uuBBt9w.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_HBBQBQQRJY",
@@ -23958,7 +23944,7 @@
   "ano": 2025,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8598.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/6Buo27SaY1tHBVLiHyUKiBS0X5B.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_KE4A92L8I9",
@@ -23972,7 +23958,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10075.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/dgV65oFNPlJXsWfKFwvx7e0uIsG.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_27XE9QCMI0W",
@@ -23986,7 +23972,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8740.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1A3ZS44IBXP",
@@ -24000,7 +23986,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8779.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/nmiO3ZsCQkDIlshkyqx44jzRWmq.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1C2WHENKDV1",
@@ -24014,7 +24000,7 @@
   "ano": 2023,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8807.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/cLGD16hh6F57kbaLSMoNrzSKyv3.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2B594BT24RU",
@@ -24028,7 +24014,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10305.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/sWtQGC6IiLL5ApDgFRAdBkH51K2.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_SYQ6KM8JJU",
@@ -24042,7 +24028,7 @@
   "ano": 2019,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10340.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/jZ26NKAFwPQLsBn6Y61gfeGYBup.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2GI960N1GWJ",
@@ -24056,7 +24042,7 @@
   "ano": 2024,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8941.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/3sAvC8TeXkAMdDQQj1b1IFFCUhp.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_186QOVK1RBA",
@@ -24070,7 +24056,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8952.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/aaxTlygMSwywNvJT9BaZ59yFNv2.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "LIV_ANI_SC_1W4KC8HOEGE",
@@ -24084,7 +24070,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10347.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/eOTMp8oqnQEzOyZimCjun4UFVVU.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1NWGP4F4HXG",
@@ -24098,7 +24084,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10306.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/wRKzSp3u0SWqs4dihRttb8rJ1FW.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_29LFUQM2VTV",
@@ -24112,7 +24098,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9057.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/fXi1o6FnNMpcP29FVbuxFyYPXrN.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_11NZAT3GLV5",
@@ -24126,7 +24112,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9082.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/uXNxrbSMthnctxvbfiFZL2fzy79.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1JEXK79ZIB3",
@@ -24140,7 +24126,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9113.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/pYR4PNiekGZTpzdf2RwX37YYGtn.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_1LNAI7EJCG4",
@@ -24154,7 +24140,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9207.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/awUOcWMgjHcKwhVzz5xbZBaXEfo.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "LIV_ANI_SC_AUOS9XUZ96",
@@ -24168,7 +24154,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9365.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/6ayQpRaaJdGimfyWzspmzbCXbC9.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1OD86O1G1GT",
@@ -24182,7 +24168,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9380.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/wtdOlHpGDoMtAopJ6xmaKYwhxEp.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2B8FJV7RTFP",
@@ -24196,7 +24182,7 @@
   "ano": 2026,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9398.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/k3BdjZWuw2TFOsYzFeb46M7FgNh.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1JV083DJ53S",
@@ -24210,7 +24196,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9507.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/qbc5D6xEuYzqxxOuzyHOav2SgrW.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1PQ9H12EBH4",
@@ -24224,7 +24210,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9528.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/mzWb2cy7iHqqYkG526YLppEEmvP.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1XJ3AIUFQIU",
@@ -24238,7 +24224,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/9530.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/crBJLtDQxZbf4RYDGRVBnCCjAM5.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1ARYAOHXZUG",
@@ -24252,7 +24238,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/4019.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/baEhAWjyazKnvteIeO4HQskN3yj.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_2FFRGXDMSKC",
@@ -24266,7 +24252,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/4648.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/mREc0h6fpGRQ3OEfiWqD9TfudaC.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_OHZT7B0IE5",
@@ -24280,7 +24266,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5096.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/tDFSYOVUmDVkEBjfxZs59r2qSo4.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1RQZG0L3AIV",
@@ -24294,7 +24280,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5494.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/6PRMRP01jpnC7HcyA1Yj93GRE6a.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2AH70A78BLY",
@@ -24308,7 +24294,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5497.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/7dPclxuZH0imw9G8uBhPuDUC6ix.jpg",
-  "origem": "Séries · Sidechain · parte 1/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2F1UEC2N3YH",
@@ -24322,7 +24308,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/8128.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/8ax0RRZm9q2hpY0urbFGYQ8qzaU.jpg",
-  "origem": "Séries · Sidechain · parte 2/11",
+  "origem": "Séries · Sidechain · parte 1/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_L3A8930KEX",
@@ -24336,7 +24322,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/7282.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/1B47AOwnURMftWUGmhGEe5kRZrq.jpg",
-  "origem": "Séries · Sidechain · parte 2/11",
+  "origem": "Séries · Sidechain · parte 2/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_CXRX8N8KXQ",
@@ -24350,7 +24336,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5606.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/fNAhBhWxEB6ZIPx4wSB9Ke2B1bP.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 2/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_29PAISMZEID",
@@ -24364,7 +24350,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5627.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/gircpRVePVrMkl173xs180N2dUC.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 2/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2ADNKM74SDQ",
@@ -24378,7 +24364,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10106.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/lhpktdRyK7W9ZDxwUyKD2xtTT0e.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 2/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_15XT4RCXI9K",
@@ -24392,7 +24378,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5630.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/fb7VS43lRRM0jgkohzD0fDOmdVG.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 2/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_ZDTBXMJ3ZP",
@@ -24406,7 +24392,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5632.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/mnnIKvYOGO0U1YZSLmzSsPhqqVi.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 2/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1K1V4S2A1K5",
@@ -24420,7 +24406,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5668.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/5vIhRqO4qWlETGbVGuJtjm44JQO.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1IFTD49D5LU",
@@ -24434,7 +24420,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5678.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/jnWn3erhjUIV9gJujypBNoBHqbL.jpg",
-  "origem": "Séries · Sidechain · parte 3/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_BUHZMVCU46",
@@ -24448,7 +24434,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5697.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/e4IRdU0jsXwowMkCwHS0cXUCqQ7.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_ZCCMC2HSG6",
@@ -24462,7 +24448,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5712.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/fuM7MWRoqqECloXEwB7VEm0XL7A.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_27Z6ZGUFHTM",
@@ -24476,7 +24462,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/5728.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/2EL1WCNW8d9ksteRcJOt2LcLGLd.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_2R8UT0D2DT",
@@ -24490,7 +24476,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/6109.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/AhllURgLD729iJYAZJRP2YvaUf6.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_1310SC2F839",
@@ -24504,7 +24490,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/6331.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/sG7ZTkHHN4kilnySdZf9eVvw5mn.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_7OOUN9PVQ9",
@@ -24518,7 +24504,7 @@
   "ano": null,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/6357.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/cOPlN7s32Unwh0ZveLB54z6glBQ.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
+  "origem": "Séries · Sidechain · parte 3/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_STU_SC_2B00E8LZ0GV",
@@ -24528,53 +24514,11 @@
   }
  },
  {
-  "titulo": "4x20: Quick Hits S01E02 4x20: Quick Hits S01E02",
-  "ano": 2026,
-  "link": "https://nixplay.lat/series/saimo-vods/221097/319039/1/2.mp4",
-  "capa": "https://image.tmdb.org/t/p/w342/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_SER_SC_YXMAZQE63U",
-   "titulo": "4x20: Quick Hits S01E01 4x20: Quick Hits S01E01",
-   "linkPrincipal": "https://nixplay.lat/series/saimo-vods/221097/319039/1/1.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg"
-  }
- },
- {
-  "titulo": "4x20: Quick Hits S01E03 4x20: Quick Hits S01E03",
-  "ano": 2026,
-  "link": "https://nixplay.lat/series/saimo-vods/221097/319039/1/3.mp4",
-  "capa": "https://image.tmdb.org/t/p/w342/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_SER_SC_YXMAZQE63U",
-   "titulo": "4x20: Quick Hits S01E01 4x20: Quick Hits S01E01",
-   "linkPrincipal": "https://nixplay.lat/series/saimo-vods/221097/319039/1/1.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg"
-  }
- },
- {
-  "titulo": "4x20: Quick Hits S01E04 4x20: Quick Hits S01E04",
-  "ano": 2026,
-  "link": "https://nixplay.lat/series/saimo-vods/221097/319039/1/4.mp4",
-  "capa": "https://image.tmdb.org/t/p/w342/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg",
-  "origem": "Séries · Sidechain · parte 4/11",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_SER_SC_YXMAZQE63U",
-   "titulo": "4x20: Quick Hits S01E01 4x20: Quick Hits S01E01",
-   "linkPrincipal": "https://nixplay.lat/series/saimo-vods/221097/319039/1/1.mp4",
-   "capa": "https://image.tmdb.org/t/p/w342/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg"
-  }
- },
- {
   "titulo": "O Segredo de Feriha",
   "ano": 2011,
   "link": "http://zjo.lat:80/series/LinhaZed099183u/Acesso.Full-SemVazar/10135.mp4",
   "capa": "https://image.tmdb.org/t/p/w500/dZ9Trd5zlg6AnmR443KfKCJzzxX.jpg",
-  "origem": "Séries · Sidechain · parte 11/11",
+  "origem": "Séries · Sidechain · parte 9/9",
   "motivo": "mesmo TMDB",
   "juntadoEm": {
    "id": "VOD_SER_SC_1NUUK7TOQMC",
