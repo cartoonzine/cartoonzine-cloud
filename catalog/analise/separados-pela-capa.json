@@ -5870,12 +5870,6 @@
   "tmdb": "tv/3934"
  },
  {
-  "titulo": "Contos",
-  "comoCard": "Contos Futurísticos",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/213359"
- },
- {
   "titulo": "Entre Laços",
   "comoCard": "Disney Entre Laços",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5919,9 +5913,9 @@
  },
  {
   "titulo": "Gold Land",
-  "comoCard": "Terra das Oportunidades",
+  "comoCard": "Terra do Ouro",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/965649"
+  "tmdb": "tv/278113"
  },
  {
   "titulo": "Pride and Prejudice",
