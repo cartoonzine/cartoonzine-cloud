@@ -4538,12 +4538,6 @@
   "tmdb": "movie/714669"
  },
  {
-  "titulo": "Blink",
-  "comoCard": "Blink [26203]",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "movie/26203"
- },
- {
   "titulo": "Colisão Acidente ou Homicídio",
   "comoCard": "Colisão",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5876,12 +5870,6 @@
   "tmdb": "tv/115304"
  },
  {
-  "titulo": "Fúria",
-  "comoCard": "Estado de Furia",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/280880"
- },
- {
   "titulo": "Lendas da Marvel",
   "comoCard": "da Marvel",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -5928,12 +5916,6 @@
   "comoCard": "Reino Selvagem",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
   "tmdb": "tv/301991"
- },
- {
-  "titulo": "Renascendo Como Novato",
-  "comoCard": "O Novato Renascido",
-  "motivo": "TMDB achado pelo nome, título e ano não batem",
-  "tmdb": "tv/299365"
  },
  {
   "titulo": "Seu Homem",
@@ -5994,11 +5976,11 @@
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
    "tv/234147",
-   "tv/315165"
+   "tv/275947"
   ],
   "ids": [
    "VOD_SER_SC_ITK6XARSAR",
-   "VOD_SER_SC_ITK6XARSAR_QCSQFO"
+   "VOD_SER_SC_ITK6XARSAR_135E1W"
   ]
  },
  {
@@ -6482,6 +6464,12 @@
   "tmdb": "tv/118945"
  },
  {
+  "titulo": "Rubí",
+  "comoCard": "Rubí - Rubi",
+  "motivo": "TMDB achado pelo nome, título e ano não batem",
+  "tmdb": "tv/98387"
+ },
+ {
   "titulo": "Scream",
   "comoCard": "Scream Queens",
   "motivo": "TMDB achado pelo nome, título e ano não batem",
@@ -6636,11 +6624,11 @@
   "motivo": "série homônima: TMDB diferente",
   "tmdb": [
    "tv/287238",
-   "tv/280880"
+   "tv/130219"
   ],
   "ids": [
    "VOD_SER_SC_YJ8FKM3LNK",
-   "VOD_SER_SC_YJ8FKM3LNK_12MWK9"
+   "VOD_SER_SC_YJ8FKM3LNK_1HEAF6"
   ]
  },
  {

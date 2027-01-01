@@ -42,20 +42,6 @@
   }
  },
  {
-  "titulo": "Barbie O Quebra-Nozes",
-  "ano": 2026,
-  "link": "http://zjo.lat:80/movie/LinhaZed099183u/Acesso.Full-SemVazar/2105670.",
-  "capa": "https://image.tmdb.org/t/p/w500/qVtMMzazs31nTcD9UDtDqHAPGvg.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_1SUVL9UP19N",
-   "titulo": "Barbie em O Qubera-Nozes",
-   "linkPrincipal": "http://zjo.lat:80/movie/LinhaZed099183u/Acesso.Full-SemVazar/2109301.",
-   "capa": "https://image.tmdb.org/t/p/w500/qVtMMzazs31nTcD9UDtDqHAPGvg.jpg"
-  }
- },
- {
   "titulo": "Heroína",
   "ano": 2026,
   "link": "https://nixplay.lat/movie/saimo-vods/221097/121961.mp4",
@@ -2629,6 +2615,20 @@
    "titulo": "Bihter Uma Paixao Proibida",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1078642.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/jfn5p0uC7cuxQSLvBNSWWQ7Iz6j.jpg"
+  }
+ },
+ {
+  "titulo": "Blink",
+  "ano": 1994,
+  "link": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/54948.mp4",
+  "capa": "https://image.tmdb.org/t/p/w500/s39CrhEQBuPXjUK7QA7LtFMkQgK.jpg",
+  "origem": "Filmes (Studio) · Sidechain",
+  "motivo": "mesmo TMDB",
+  "juntadoEm": {
+   "id": "VOD_STU_SC_1HK43Q88HWT",
+   "titulo": "Blink [26203]",
+   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/26203.mp4",
+   "capa": "https://image.tmdb.org/t/p/w342/w8w7QbN4gyX4tL2nvenS7Xh44su.jpg"
   }
  },
  {
@@ -31231,20 +31231,6 @@
    "titulo": "Desencontros de Natal",
    "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/1360780.mp4",
    "capa": "https://image.tmdb.org/t/p/w342/q5p5jKr95vX36BP37IG44tcUDjU.jpg"
-  }
- },
- {
-  "titulo": "Paralelos",
-  "ano": 2024,
-  "link": "http://zjo.lat:80/movie/LinhaZed099183u/Acesso.Full-SemVazar/2107965.",
-  "capa": "https://image.tmdb.org/t/p/w500/5JUpfLFjMWl8xH9YbwaIgdSjY02.jpg",
-  "origem": "Filmes (Studio) · Sidechain",
-  "motivo": "mesmo TMDB",
-  "juntadoEm": {
-   "id": "VOD_STU_SC_1TPW9B6C90A",
-   "titulo": "Parallel",
-   "linkPrincipal": "https://nixplay.lat/movie/saimo-vods/221097/876911.mp4?lang=leg",
-   "capa": "https://image.tmdb.org/t/p/w342/4RQ2xOgRjw00ge7f2srg3bBAwZp.jpg"
   }
  },
  {
