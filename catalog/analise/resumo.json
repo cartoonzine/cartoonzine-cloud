@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T04:06:10.805Z",
+  "geradoEm": "2027-01-02T12:50:46.804Z",
   "modo": "desligado",
   "opcoes": {
     "modo": "desligado",
@@ -14,10 +14,10 @@
   "porMotivo": {
     "mesmo TMDB": 2329
   },
-  "separados": 665,
+  "separados": 666,
   "separadosPorMotivo": {
     "série homônima: TMDB diferente": 60,
     "TMDB diferente": 380,
-    "TMDB achado pelo nome, título e ano não batem": 225
+    "TMDB achado pelo nome, título e ano não batem": 226
   }
 }
